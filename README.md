@@ -262,6 +262,7 @@
 - 🟢 **[Podcast to Notion](https://github.com/JinghaoZhao/podcast-to-notion-skill)** — Local-first Apple Silicon podcast pipeline (Senko CoreML + MLX Qwen3-ASR, ~75× real-time, zero API keys) with Podwise-style EN-ZH bilingual Notion MCP sync. `macOS · Skill + Notion MCP`
 - 🔵 **[Mearl](https://github.com/mearlhq/mearl)** — Open-source (`Apache-2.0`) local CLI, Skill, and optional MCP server letting Antigravity reuse signed-in Chrome tabs/cookies (extension or CDP), live-mock APIs, and control desktop apps and phones via providers. `Cross-Platform · Skill + CLI + MCP`
 - 🔵 **[Screenhawk](https://github.com/trollwick/screenhawk)** — `MIT` Antigravity plugin connecting Screenhawk's hosted OAuth MCP and a skill, so the agent starts pages from designed templates and components as HTML/CSS or React + Tailwind code, with design tokens and motion. Free plan available. `MCP + Skill`
+- 🟢 **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen's `Apache-2.0` framework for writing videos as HTML, CSS and JavaScript and rendering them to MP4 locally with headless Chrome and FFmpeg. Skills install for Antigravity with `npx skills add heygen-com/hyperframes`; the usage note is opt-out. `Cross-Platform · Skills + CLI`
 
 ---
 
