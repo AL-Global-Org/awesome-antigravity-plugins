@@ -263,6 +263,8 @@
 - 🟢 **[Podcast to Notion](https://github.com/JinghaoZhao/podcast-to-notion-skill)** — Apple Silicon 本地播客转写技能（Senko CoreML + MLX Qwen3-ASR，零 API Key），支持小宇宙与中英紫底双语 Notion MCP 同步。`macOS · Skill + Notion MCP`
 - 🔵 **[Mearl](https://github.com/mearlhq/mearl)** — 开源（`Apache-2.0`）本地 CLI、Skill 与可选 MCP 服务，让 Antigravity 复用已登录 Chrome 标签页与 Cookie，支持抓包、实时 Mock 与桌面/手机 Provider 扩展。`Cross-Platform · Skill + CLI + MCP`
 - 🔵 **[Screenhawk](https://github.com/trollwick/screenhawk)** — `MIT` 开源插件，通过 OAuth 连接 Screenhawk 托管 MCP 并附带 Skill，让智能体从设计好的页面模板与组件起步，获取 HTML/CSS 或 React + Tailwind 代码、设计令牌与动效；提供免费方案。`MCP + Skill`
+- 🔵 **[antigravity-computer-use](https://github.com/TanNguyen234/antigravity-computer-use)** — 桌面端 `cua-driver` 封装（63→36 工具），内置 UIA/UWP/越南语输入法指南、三层 `PreToolUse` 安全拦截与本地编译 Win32 玻璃边框。`Windows · MCP + Hooks + Skill`
+- 🔵 **[antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use)** — 复用真实 Chrome 登录态的 CDP 封装（63→21 工具），支持四通道路由、`semantic_v2` 快照压缩、标签页边框与 URL 安全拦截。`跨平台 · MCP + Hooks + Skill`
 
 ---
 

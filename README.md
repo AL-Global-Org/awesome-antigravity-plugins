@@ -263,6 +263,8 @@
 - 🟢 **[Podcast to Notion](https://github.com/JinghaoZhao/podcast-to-notion-skill)** — Local-first Apple Silicon podcast pipeline (Senko CoreML + MLX Qwen3-ASR, ~75× real-time, zero API keys) with Podwise-style EN-ZH bilingual Notion MCP sync. `macOS · Skill + Notion MCP`
 - 🔵 **[Mearl](https://github.com/mearlhq/mearl)** — Open-source (`Apache-2.0`) local CLI, Skill, and optional MCP server letting Antigravity reuse signed-in Chrome tabs/cookies (extension or CDP), live-mock APIs, and control desktop apps and phones via providers. `Cross-Platform · Skill + CLI + MCP`
 - 🔵 **[Screenhawk](https://github.com/trollwick/screenhawk)** — `MIT` Antigravity plugin connecting Screenhawk's hosted OAuth MCP and a skill, so the agent starts pages from designed templates and components as HTML/CSS or React + Tailwind code, with design tokens and motion. Free plan available. `MCP + Skill`
+- 🔵 **[antigravity-computer-use](https://github.com/TanNguyen234/antigravity-computer-use)** — Desktop-only `cua-driver` wrapper (63-to-36 tools) with UIA/UWP/Vietnamese-IME playbooks, 3-tier `PreToolUse` gate (incl. QuickJS hotkey blocks), and locally compiled Win32 glass border. `Windows · MCP + Hooks + Skill`
+- 🔵 **[antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use)** — Real-Chrome CDP wrapper (63-to-21 tools) using `existing-profile` cookies, auto `semantic_v2` snapshot compaction, 4-lane router, tab-scoped Win32 border, and URL/domain guardrails. `Cross-Platform · MCP + Hooks + Skill`
 
 ---
 
