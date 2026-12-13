@@ -36,6 +36,8 @@ Before opening a Pull Request or Issue, please verify that the project meets the
    ```
    *(Optional: pass `--check-links` to verify live HTTP reachability of external URLs.)*
 
+The website reads both READMEs directly. For a local preview, run `python3 scripts/build_site.py` and follow the [directory guide](./DESIGN.md#local-preview). The build writes generated pages to `dist/`.
+
 ---
 
 ## 中文投稿简明规范
@@ -43,6 +45,8 @@ Before opening a Pull Request or Issue, please verify that the project meets the
 1. **双语同节同序**：请在 [`README.md`](./README.md) 与 [`README_CN.md`](./README_CN.md) 对应一级分类及 `###` 子分类下的**完全相同位置**同步补充英文与简体中文条目；若与已有插件同名，请补充作者后缀 `(\`github-handle\`)`。
 2. **单行精炼格式与安全图标**：行首标注权限与安全等级图标（`🟢` 标准沙箱扩展、`🔵` CDP 注入 / 系统级 GUI / 远程网关 / 多账号切换、`🟡` 客户端改包补丁或含预编译二进制、`🛡️` 官方认证；完整分级与 `S000`–`S005` / `A001`–`A008` 自动巡检规则详见 [`SECURITY.md`](./SECURITY.md#安全策略与权限分级规范简体中文)），使用 ` — `（前后各留一个半角空格）连接名称与客观简介，破折号后的简介加标签长度控制在英文 **≤ 300 字符**、中文 **≤ 180 字符**；正文内不使用 `**加粗**` 或主观宣传用语（如「高人气」「最强」「终极」），句末统一保留**单个**反引号形态标签（如 `` `macOS · Aux Pane Sidecar + Skill` ``）。
 3. **本地一键校验**：提交前运行 `python3 scripts/validate.py`，确保双语章节级对齐、同名消歧、字数上限、标签规范与目录锚点 100% 通过校验。
+
+网页直接从两份 README 生成。运行 `python3 scripts/build_site.py` 后，可按[本地预览指南](./DESIGN.md#local-preview)查看中英文页面，生成的 `dist/` 无需提交。
 
 ---
 

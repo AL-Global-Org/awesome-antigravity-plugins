@@ -1,42 +1,43 @@
-# DESIGN.md — Awesome Antigravity Plugins (`#14` Retro Tactile Desktop OS)
+# Awesome Antigravity Plugins directory
 
-Synthesized with **Google Stitch 2.0** (`projects/12385559112261752094`, Style `#14` — *Retro Tactile Desktop OS*).
+The directory opens with a search box, the number of community and Marketplace entries, and the first page of results. The README and the web directory use the same pixel-art landscape. On the web, the image fragment `banner.svg#landscape` hides the caption so the heading and controls can adapt to the available space.
 
-## 1. Visual Philosophy & Aesthetic Direction
-A tactile, colorful modern-retro workstation desktop inspired by classic desktop windowing environments, Poolsuite, and PostHog:
-- **Zero Pitch-Black Surfaces**: Warm sage-putty dotted desktop wallpaper paired with sunlit cream OS application windows, brushed sage-ash titlebars, 3-dot traffic-light window controls, recessed monospace command inputs, and 3D beveled action buttons.
-- **Four-Color Retro-Pop Signal System**: Deep Workstation Teal (`primary`), Warm Mustard Ochre (`secondary`), Crimson Berry (`tertiary`), and Royal Cobalt (`royal`) provide immediate visual hierarchy across 200+ plugins and 5 security trust tiers (`🛡️` `🟢` `🔵` `🟡` `🔴`).
+## Local preview
 
-## 2. Semantic Color Tokens (WCAG AA Calibrated)
+Run these commands from the repository root with Python 3.12. The build uses the standard library.
 
-| Semantic CSS Variable | Tailwind Token | Hex / Value | Role & Contrast Notes |
-| :--- | :--- | :--- | :--- |
-| `--color-desktop-bg` | `desktop` | `#E6EAE5` | Tactile sage-putty OS desktop wallpaper canvas (switchable to Sand `#EFE8DC`, Pool `#DCEAF2`, or Plum Dusk `#26213A`) |
-| `--color-surface` | `surface` | `#FFFEF9` | Primary OS window body canvas (warm ivory cream; contrast `14.8:1` vs `--color-text`) |
-| `--color-surface-low` | `surface-low` | `#F0F5F2` | Nested plugin card & recessed input surface |
-| `--color-surface-high` | `surface-high` | `#E4E9E7` | Window titlebar & Finder chrome header |
-| `--color-border` | `border-os` | `#BCC9C6` | Crisp `1.5px` structural window & bevel border |
-| `--color-border-strong` | `border-strong` | `#171D1C` | High-contrast tactile active/bevel edge |
-| `--color-text` | `ink` | `#171D1C` | Primary espresso-pine ink (`14.8:1` on `--color-surface`) |
-| `--color-text-muted` | `ink-muted` | `#3D4947` | Secondary metadata & body copy (`8.6:1` on `--color-surface`) |
-| `--color-primary` | `primary` | `#00685F` | Retro Workstation Teal primary CTA & active tab (`6.6:1` with `#FFFFFF`) |
-| `--color-primary-hover` | `primary-hover` | `#008378` | Hover state for primary beveled buttons |
-| `--color-primary-tint` | `primary-tint` | `#D6F7F2` | Verified / Official badge wash (`#00201D` text) |
-| `--color-secondary` | `secondary` | `#805600` | Warm Mustard Ochre CTA & telemetry accent (`6.4:1` with `#FFFFFF`) |
-| `--color-secondary-tint` | `secondary-tint` | `#FFDDB0` | Extended Bridge badge & highlight chip (`#281800` text) |
-| `--color-tertiary` | `tertiary` | `#BA0035` | Retro Crimson Berry accent & spotlight icon (`6.5:1` with `#FFFFFF`) |
-| `--color-tertiary-tint` | `tertiary-tint` | `#FFDADA` | Client Patcher badge & alert chip (`#40000C` text) |
-| `--color-royal` | `royal` | `#1D4ED8` | Royal Cobalt link & Sandboxed Core badge accent (`#DBEAFE` wash) |
+```sh
+python3 scripts/validate.py
+python3 scripts/build_site.py
+python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
+```
 
-## 3. Typography System
-- **Display & Window Chrome (`font-headline`)**: `"Space Grotesk"`, `"PingFang SC"`, `"Hiragino Sans GB"`, `"Microsoft YaHei"`, `sans-serif` (`600`–`700`, tight `-0.02em` tracking).
-- **Body Copy & Controls (`font-body`)**: `"Inter"`, `-apple-system`, `"PingFang SC"`, `"Microsoft YaHei"`, `sans-serif` (`400`–`600`).
-- **Registry IDs, CLI & System Clock (`font-mono`)**: `"JetBrains Mono"`, `ui-monospace`, `SFMono-Regular`, `monospace`.
+Open [English](http://127.0.0.1:8000/) or [简体中文](http://127.0.0.1:8000/zh/). Rebuild after editing the sources. GitHub Pages publishes `dist/` on pushes to `main`.
 
-## 4. Component Architecture
-1. **`TopMenuBar`**: Fixed `40px` workstation menu bar with brand launcher, section jump menus, interactive 4-preset OS Desktop Wallpaper switcher, `EN / 中文` toggle, system status indicators, and live clock.
-2. **`DesktopShortcuts`**: Left vertical desktop icon rail (`All_Plugins`, `UI_Sidecars`, `MCP_Apps`, `HUD_Island`, `Marketplace`, `Terminal.app`, `Submit.app`) mirrored as a horizontal launch strip on tablet/mobile.
-3. **`RegistryHeroWindow`**: Primary OS window with 3-dot traffic lights (interactive shade `-` and wide-screen `+` controls), 4 retro-pop telemetry counters, recessed `⌘K` search bar, capability pills, and Trust Tier filters.
-4. **`SpotlightWindow`**: 3-card native workbench showcase (`AGY Floating HUD`, `AGY Pin Projects`, `AGY Postman Studio`).
-5. **`FinderDirectoryWindow`**: 12-column split-pane Explorer with sticky 10-category folder tree on the left and 2-column nested plugin cards (with recessed copyable `git clone` / Catalog ID boxes and beveled `Install / Open` buttons) on the right.
-6. **`QuickstartWindow` & `SubmitDialogWindow`**: Dual-pane installation guide (`Package_Manager.app` + dark-phosphor `Terminal.app`) and interactive GitHub plugin submission launcher.
+## Project map
+
+| To change | Edit |
+| --- | --- |
+| Plugin entries, order, trust labels, descriptions | `README.md` and `README_CN.md` in matching positions |
+| Supported Markdown formats and plugin types | `scripts/catalog.py` |
+| Entry checks, table of contents and language parity | `scripts/validate.py` |
+| Category labels, cards, featured entries, metadata and output paths | `scripts/build_site.py` |
+| Page layout, bilingual text and guides | `site/index.html` |
+| Spacing, colors, responsive layouts | `site/directory.css` |
+| Search, filters, paging, bookmarks and dialogs | `site/directory.js` |
+| Illustrations and icons | `assets/banner.svg`, `site/favicon.svg`, `site/icons.svg` |
+
+For a new category, add both section headings and their table links, map the English heading in `CATEGORIES`, and update the submission form in `.github/ISSUE_TEMPLATE/submit-plugin.yml`. Keep the category key stable so saved search URLs keep working.
+
+## Interaction and layout
+
+- The static HTML contains every entry. JavaScript adds 24-item pages, a grid or list view, and full descriptions in a dialog. On smaller screens the category sidebar becomes a menu.
+- The template uses `{{English|简体中文}}` for paired labels and `$name` for values from the builder. Plugin data is escaped before insertion.
+- Search matches all space-separated words across both languages. Both pages classify plugin types from the English entry. The `q`, `category`, `type`, `tier`, `page` and `view` parameters travel with the language link.
+- Bookmarks use the repository URL or Marketplace ID and stay in the current browser. A link to the saved view opens the recipient's own bookmarks.
+- `⌘K`, `Ctrl+K` and `/` focus search. `Esc` closes the active dialog. Each trust label opens the same permissions guide. Flagged entries carry a warning and omit the copy action.
+- The palette uses warm paper `#f8f8f2`, dark ink `#232624` and orange `#ff773e`. Trust labels pair color with text. Pixel icons identify common plugin functions and share one inline SVG sprite.
+
+## Before publishing
+
+Check the initial view, a multi-word search, combined type and trust filters, a language switch, the empty state, a bookmarked item, and a Marketplace ID on narrow and wide screens. The pull request workflow validates both Markdown catalogs and builds both pages. `SITE_URL` and `GOOGLE_SITE_VERIFICATION` configure the public URLs and verification metadata.

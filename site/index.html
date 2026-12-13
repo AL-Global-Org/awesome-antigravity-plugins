@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <meta name="google-site-verification" content="$verification">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="$canonical">
+  <link rel="alternate" hreflang="en" href="$base/">
+  <link rel="alternate" hreflang="zh-CN" href="$base/zh/">
+  <link rel="alternate" hreflang="x-default" href="$base/">
+  <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Awesome Antigravity Plugins">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="$image">
+  <meta property="og:locale" content="$locale">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$title">
+  <meta name="twitter:description" content="$description">
+  <meta name="twitter:image" content="$image">
+  <link rel="stylesheet" href="${prefix}assets/directory.css">
+  <script defer src="${prefix}assets/directory.js"></script>
+  <script type="application/ld+json">$schema</script>
+</head>
+<body>
+  $icons
+  <header id="hero-window">
+    <nav class="wrap" aria-label="{{Main|主导航}}">
+      <a class="brand" href="./"><img src="${prefix}favicon.svg" width="36" height="36" alt="">Awesome Antigravity</a>
+      <div class="links" id="links">
+        <a class="current" href="#finder-window">{{Directory|插件目录}}</a>
+        <a href="#quickstart-window">{{Install guide|安装指南}}</a>
+        <a href="#security-banner">{{Trust levels|权限分级}}</a>
+        <a class="compact-link" href="$repo" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="compact-link" href="$repo/issues/new?template=submit-plugin.yml" target="_blank" rel="noopener">{{Submit plugin|提交插件}} ↗</a>
+      </div>
+      <a class="github" href="$repo" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg class="icon" aria-hidden="true"><use href="#github"/></svg><span>GitHub</span>
+      </a>
+      <a id="language" href="{{./zh/|../}}" lang="{{zh-CN|en}}">
+        <svg class="icon" aria-hidden="true"><use href="#globe"/></svg>{{中文|EN}}
+      </a>
+      <a class="submit" href="$repo/issues/new?template=submit-plugin.yml" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#plus"/></svg>{{Submit plugin|提交插件}}
+      </a>
+      <button class="menu enhanced" aria-label="{{Menu|菜单}}" aria-expanded="false" aria-controls="links">
+        <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="scene"></div>
+      <div class="wrap">
+        <h1>{{Plugin Directory|插件目录}}<span aria-hidden="true">_</span></h1>
+        <div class="stats">
+          <span><svg class="icon" aria-hidden="true"><use href="#box"/></svg><b>$total</b> {{plugins|款插件}}</span>
+          <span><svg class="icon" aria-hidden="true"><use href="#users"/></svg><b>$community</b> {{community|社区插件}}</span>
+          <span><svg class="icon" aria-hidden="true"><use href="#store"/></svg><b>$marketplace</b> {{marketplace|应用市场}}</span>
+        </div>
+        <label class="search enhanced">
+          <svg class="icon" aria-hidden="true"><use href="#magnifier"/></svg>
+          <input id="search" type="search" autocomplete="off" aria-keyshortcuts="Meta+k Control+k /"
+                 placeholder="{{Search plugins, authors, or tags…|搜索插件、作者或标签…}}" aria-label="{{Search plugins|搜索插件}}">
+          <kbd>⌘ K</kbd>
+        </label>
+      </div>
+    </div>
+    <div class="wrap directory" id="finder-window">
+      <aside class="enhanced">
+        <div class="side-label">{{Categories|分类浏览}}</div>
+        <button class="mobile-categories" aria-controls="categories" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="#layers"/></svg>
+          <span>{{All plugins|全部插件}}</span><small>$total</small><svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+        </button>
+        <nav id="categories" aria-label="{{Categories|分类}}">
+          <button data-category="" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg><span>{{All plugins|全部插件}}</span><small>$total</small></button>
+          $categories
+          <hr>
+          <button data-category="featured" id="spotlight-window"><svg class="icon" aria-hidden="true"><use href="#star"/></svg><span>{{Featured|精选工作台}}</span><small>$featured</small></button>
+          <button data-category="saved"><svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg><span>{{Saved|我的收藏}}</span><small>0</small></button>
+        </nav>
+      </aside>
+      <section class="results" aria-labelledby="heading">
+        <div class="toolbar">
+          <h2 aria-live="polite"><span id="heading">{{All plugins|全部插件}}</span> <small id="count">$total</small></h2>
+          <button class="reset" hidden>{{Clear filters|清空筛选}}</button>
+          <div class="filters enhanced">
+            <label>
+              <svg class="icon" aria-hidden="true"><use href="#layers"/></svg>
+              <select id="type" aria-label="{{Plugin type|插件类型}}"><option value="">{{All types|全部类型}}</option>$types</select>
+              <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+            </label>
+            <label>
+              <svg class="icon" aria-hidden="true"><use href="#shield"/></svg>
+              <select id="tier" aria-label="{{Trust level|权限等级}}"><option value="">{{All trust levels|全部权限}}</option>$tiers</select>
+              <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+            </label>
+            <div class="views">
+              <button data-view="grid" aria-label="{{Grid view|网格视图}}" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg></button>
+              <button data-view="list" aria-label="{{List view|列表视图}}" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#list"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <div class="cards">$cards</div>
+        <div id="empty" hidden>
+          <h3>{{No matching plugins|没有匹配的插件}}</h3>
+          <p>{{Try another keyword or clear the filters.|换个关键词或清空筛选后再试。}}</p>
+          <button class="reset submit">{{Show all plugins|浏览全部插件}}</button>
+        </div>
+        <nav class="pages" aria-label="{{Result pages|结果分页}}"></nav>
+      </section>
+    </div>
+    <section id="quickstart-window" class="guide wrap">
+      <h2>{{Install guide|安装指南}}</h2>
+      <h3>{{Marketplace extensions|应用市场扩展}}</h3>
+      <p>{{Copy the catalog ID from the plugin card. In Antigravity, open Customizations → Plugins and search for the ID.|复制插件卡片中的市场 ID，在 Antigravity 的 Customizations → Plugins 中搜索该 ID。}}</p>
+      <h3>{{Community plugins|社区插件}}</h3>
+      <p>{{Check the repository instructions and review permissions before running install scripts. For a plugin.json bundle, place the plugin folder in one of these locations.|先阅读仓库说明，检查权限后再运行安装脚本。含 plugin.json 的插件包可放在以下任一目录。}}</p>
+      <p>{{Current workspace|当前工作区}} <code>.agents/plugins/</code><br>{{All workspaces|全局}} <code>~/.gemini/config/plugins/</code></p>
+      <p>{{Enable the plugin in Customizations → Plugins or use|在 Customizations → Plugins 中启用插件，或执行}} <code>agy plugin enable &lt;dir&gt;</code></p>
+      <a href="$repo/blob/main/{{README.md#quick-install--plugin-anatomy|README_CN.md#快速安装指南与标准插件结构}}" target="_blank" rel="noopener">{{Plugin directory layout|插件目录结构}} ↗</a>
+    </section>
+    <section id="security-banner" class="guide wrap">
+      <h2>{{Trust levels|权限分级}}</h2>
+      <p>{{Each label describes a plugin’s source or access. Review its code and permissions before installation.|标签说明插件的来源或权限范围。请在安装前检查代码和所需权限。}}</p>
+      <dl>
+        <dt>{{Verified|官方认证}}</dt><dd>{{Google, verified vendors and Marketplace extensions.|Google、认证厂商及应用市场扩展。}}</dd>
+        <dt>{{Sandboxed|标准沙箱}}</dt><dd>{{Uses standard extension interfaces. Review hooks and MCP settings.|使用标准扩展接口，启用前检查钩子和 MCP 配置。}}</dd>
+        <dt>{{Extended|扩展桥接}}</dt><dd>{{May access other processes, the desktop, accounts or remote services.|可能操作其他进程、桌面、账号或远程服务。}}</dd>
+        <dt>{{Patcher / binary|补丁或二进制}}</dt><dd>{{Modifies local client files or ships binaries. Back up first.|修改本地客户端文件或包含二进制程序，先备份再操作。}}</dd>
+        <dt>{{Do not install|请勿安装}}</dt><dd>{{The repository is unreachable or awaiting security review.|仓库暂时不可用或正在等待安全复核。}}</dd>
+      </dl>
+      <a href="$repo/blob/main/SECURITY.md{{#security-policy--trust-architecture|#安全策略与权限分级规范简体中文}}" target="_blank" rel="noopener">{{Read the security policy|查看完整安全策略}} ↗</a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Awesome Antigravity Plugins · CC0</span>
+    <a href="$repo/blob/main/CONTRIBUTING.md">{{Contributing|贡献指南}} ↗</a>
+    <a href="#hero-window">{{Back to top|回到顶部}} ↑</a>
+  </footer>
+  <dialog aria-labelledby="dialog-title">
+    <button class="close" aria-label="{{Close|关闭}}">×</button>
+    <div class="body"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

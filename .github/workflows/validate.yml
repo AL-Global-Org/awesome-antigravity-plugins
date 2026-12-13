@@ -36,3 +36,5 @@ jobs:
           else
             python3 scripts/validate.py
           fi
+      - name: Build both directory pages
+        run: python3 scripts/build_site.py --out dist

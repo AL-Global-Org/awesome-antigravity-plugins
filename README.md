@@ -2,81 +2,45 @@
 
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity Sidecars, MCP Apps, HUDs, CLI Statuslines & Skills" />
 
-<h1>Awesome Antigravity Plugins</h1>
-
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/curated-270%2B%20plugins-6366f1.svg)](#contents)
+[![Plugins Curated](https://img.shields.io/badge/curated-270%2B%20plugins-f16b36.svg)](#contents)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
-[![PR Triage: Hourly](https://img.shields.io/badge/PR%20triage-hourly-0ea5e9.svg)](#security--trust-tiers)
-[![Security Scan: Daily](https://img.shields.io/badge/security%20scan-daily-22c55e.svg)](#security--trust-tiers)
-[![Security Policy](https://img.shields.io/badge/security-5--tier%20policy-0d9488.svg)](./SECURITY.md)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-10b981.svg)](./CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
-**English** · [简体中文](./README_CN.md) · [Web Directory](https://bitq-m.github.io/awesome-antigravity-plugins/) · [🛡️ Security Policy](./SECURITY.md)
+**English** · [简体中文](./README_CN.md) · [Search plugins](https://bitq-m.github.io/awesome-antigravity-plugins/) · [Submit a plugin](../../issues/new?template=submit-plugin.yml)
 
-*A curated, **security-audited** directory of open-source plugins, Auxiliary Pane UI sidecars, interactive MCP Apps, macOS/Desktop HUDs, CLI statuslines, multi-agent workflows, and official Marketplace extensions for **Google Antigravity (`agy` CLI & Antigravity 2.0 Desktop/IDE)**—every entry labeled with a **5-tier permission boundary** (`🛡️` `🟢` `🔵` `🟡` `🔴`) and continuously verified via **hourly PR security triage & daily commit-diff static audits**.*
+Community tools and Marketplace extensions for **Google Antigravity** on desktop, in the IDE and in the `agy` CLI.
 
 </div>
 
----
+## Contents
 
-> [!NOTE]
-> **What is an Antigravity Plugin?**
-> In Google Antigravity, a **plugin** (`plugin.json`) is a single namespaced bundle that installs, enables, and disables as one unit—combining **UI Sidecars** (`sidecars/`), **Interactive MCP Apps** (`ui://` resources rendered inline, in `aux_pane`, or full-page in `global`), **Skills** (`skills/<name>/SKILL.md`), **MCP Servers** (`mcp_config.json`), **Lifecycle Hooks** (`hooks.json`), **Rules** (`rules/AGENTS.md`), and **Subagents** (`agents/`).
+[Trust levels](#security--trust-tiers) · [Install a plugin](#quick-install--plugin-anatomy) · [Contribute](#contributing)
+
+| Category | Find a plugin for… |
+| :--- | :--- |
+| [Desktop UI](#desktop-ui-auxiliary-pane--huds) | [HUDs and voice](#native-huds-voice--workspace-launchers) · [Sidecars and MCP apps](#auxiliary-pane-workbenches--mcp-apps) · [Interface suites](#interface-suites--step-experience) |
+| [Usage and telemetry](#telemetry-context-window--statuslines) | [Desktop usage](#floating-huds-menu-bar--composer-monitors) · [MCP dashboards](#interactive-mcp-app-monitors) · [Sidecars](#auxiliary-pane-sidecars--telemetry-dashboards) · [IDE quotas](#antigravity-ide--vs-code-quota-panels) · [CLI status](#cli-statuslines-agy) |
+| [Workflows](#performance-memory-workflow--swarm-orchestration) | [Memory and sessions](#latency-context-guard-memory--session-hygiene) · [Agent teams](#spec-driven-workflows-swarm--deep-research) · [Cloud operations](#cloud-sre--personal-agent-assistants) |
+| [Automation](#browser-computer-use--creative-automation) | Control browsers, desktop apps and creative tools |
+| [Agent bridges](#cross-agent-bridges-acp--remote-control) | [Remote control](#mobile-companions--remote-messengers) · [Task delegation](#outbound-worker-delegation--harness-migration) · [ACP and MCP servers](#acp--mcp-servers--external-harness-providers) |
+| [Marketplace](#official--partner-marketplace-catalog) | [Google tools](#google-ecosystem-cloud--science) · [Databases and cloud](#databases-cloud--app-platforms) · [Testing and security](#observability-security-code-review--testing) · [Design and productivity](#design-productivity-search--business) |
+| [Skills and toolkits](#skill-suites--plugin-authoring-toolkits) | Find skill collections and build plugins |
+| [Environments](#environment--multi-account-managers) | Manage local settings and switch accounts |
+| [Themes and languages](#localization-themes--accessibility) | [Fonts and themes](#themes--typography) · [Language packs and RTL](#language-packs--rtl-layout) |
+| [Community](#ecosystem-trackers--community-websites) | Track releases, quotas and community guides |
 
 ## Security & Trust Tiers
 
-> [!IMPORTANT]
-> **🛡️ Security-First Curation — Hourly PR Triage & Daily Commit-Diff Audit**
-> Coding-agent extensions run inside local workspaces with potential shell, `MCP`, and prompt-rule access. Open Pull Requests undergo automated schema & security triage **every hour** (`S000`–`S005`), and all curated repositories undergo automated reachability, license, and static commit-diff scanning **every day** (`A001`–`A008` inspecting `hooks.json`, `mcp_config.json`, `install.sh`, `rules/`, and `SKILL.md` for pipe-to-shell RCE, obfuscation, credential reads, hardcoded secrets, hidden `BiDi` Unicode, and prompt injection). Zero tolerance for malware, credential harvesters, bypass exploits, or hidden telemetry—read the full [**Security Policy & Rule Matrix (`SECURITY.md`)**](./SECURITY.md).
+Check the icon beside each entry before installing. Plugins can run shell commands or start MCP servers in your workspace. See the [security policy](./SECURITY.md) for review rules and reporting.
 
-| Tier | Classification | Permission Boundary & Technical Scope | Safety Guidance |
-| :--- | :--- | :--- | :--- |
-| 🛡️ | **Official / Verified** | First-party Google, DeepMind, `gemini-cli-extensions`, verified vendor repos, and all Marketplace Catalog plugins. | One-click install via `Customizations → Plugins`. |
-| 🟢 | **Standard Sandboxed** | Source-auditable open-source bundle using official Antigravity surfaces (`plugin.json`, `SKILL.md`, `rules/`, `agents/`, `UI Sidecar`, `MCP App`, `statusLine`, `Hooks`, or local CLI/MCP)—zero `.asar` patching, zero host CDP injection, and zero precompiled binaries. | Recommended community baseline; review `hooks.json` & `mcp_config.json` before enabling. |
-| 🔵 | **Extended Scope / Bridge** | Open-source tools crossing broader process, OS, or network boundaries: runtime DevTools CDP UI injection (`--remote-debugging-*`, zero `.asar` modification), OS-level Computer Use, remote mobile/IM/cloud MCP gateways, or local multi-account auth switchers. | Verify accessed ports, OS accessibility permissions, external relays, or keychain storage. |
-| 🟡 | **Client Patcher / Binary** | Utilities that patch local client installation files (`app.asar` / `resources/app`, such as localization/theme patches) or bundle precompiled native executables (`.exe`, `.dll`, `.dylib`, `.so`) in Git. | Unofficial—always back up your installation and verify clean restore before updating. |
-| 🔴 | **Audit / Link Alert** | Repository currently unreachable (`404` / private) or flagged by the daily security scanner pending verification, remediation, or delisting. | **Do not install** while flagged `🔴`. |
-
----
-
-## Contents
-
-- [Security & Trust Tiers](#security--trust-tiers)
-
-- [Desktop UI, Auxiliary Pane & HUDs](#desktop-ui-auxiliary-pane--huds)
-  - [Native HUDs, Voice & Workspace Launchers](#native-huds-voice--workspace-launchers)
-  - [Auxiliary Pane Workbenches & MCP Apps](#auxiliary-pane-workbenches--mcp-apps)
-  - [Interface Suites & Step Experience](#interface-suites--step-experience)
-- [Telemetry, Context Window & Statuslines](#telemetry-context-window--statuslines)
-  - [Floating HUDs, Menu Bar & Composer Monitors](#floating-huds-menu-bar--composer-monitors)
-  - [Interactive MCP App Monitors](#interactive-mcp-app-monitors)
-  - [Auxiliary Pane Sidecars & Telemetry Dashboards](#auxiliary-pane-sidecars--telemetry-dashboards)
-  - [Antigravity IDE & VS Code Quota Panels](#antigravity-ide--vs-code-quota-panels)
-  - [CLI Statuslines (`agy`)](#cli-statuslines-agy)
-- [Performance, Memory, Workflow & Swarm Orchestration](#performance-memory-workflow--swarm-orchestration)
-  - [Latency, Context Guard, Memory & Session Hygiene](#latency-context-guard-memory--session-hygiene)
-  - [Spec-Driven Workflows, Swarm & Deep Research](#spec-driven-workflows-swarm--deep-research)
-  - [Cloud, SRE & Personal Agent Assistants](#cloud-sre--personal-agent-assistants)
-- [Browser, Computer Use & Creative Automation](#browser-computer-use--creative-automation)
-- [Cross-Agent Bridges, ACP & Remote Control](#cross-agent-bridges-acp--remote-control)
-  - [Mobile Companions & Remote Messengers](#mobile-companions--remote-messengers)
-  - [Outbound Worker Delegation & Harness Migration](#outbound-worker-delegation--harness-migration)
-  - [ACP / MCP Servers & External Harness Providers](#acp--mcp-servers--external-harness-providers)
-- [Official & Partner Marketplace Catalog](#official--partner-marketplace-catalog)
-  - [Google Ecosystem, Cloud & Science](#google-ecosystem-cloud--science)
-  - [Databases, Cloud & App Platforms](#databases-cloud--app-platforms)
-  - [Observability, Security, Code Review & Testing](#observability-security-code-review--testing)
-  - [Design, Productivity, Search & Business](#design-productivity-search--business)
-- [Skill Suites & Plugin Authoring Toolkits](#skill-suites--plugin-authoring-toolkits)
-- [Environment & Multi-Account Managers](#environment--multi-account-managers)
-- [Localization, Themes & Accessibility](#localization-themes--accessibility)
-  - [Themes & Typography](#themes--typography)
-  - [Language Packs & RTL Layout](#language-packs--rtl-layout)
-- [Ecosystem Trackers & Community Websites](#ecosystem-trackers--community-websites)
-- [Quick Install & Plugin Anatomy](#quick-install--plugin-anatomy)
-- [Contributing](#contributing)
+| Icon | Scope | Before installing |
+| :--- | :--- | :--- |
+| 🛡️ | Official or verified vendor | Check the publisher and Marketplace ID. |
+| 🟢 | Standard extension interfaces | Review hooks, rules and MCP configuration. |
+| 🔵 | Cross-process, OS or network access | Check ports, remote services and account permissions. |
+| 🟡 | Client patch or bundled binary | Back up your installation and check the restore steps. |
+| 🔴 | Unreachable or under review | **Do not install** while flagged. |
 
 ---
 
