@@ -256,7 +256,7 @@
 - 🟢 **[Antigravity Flow](https://github.com/WeZZard/antigravity-flow)** — Antigravity plugin for Google Flow creative generation powered by Antigravity's built-in browser subagent. `Browser + Skill`
 - 🔵 **[Computer Use AGY](https://github.com/Jayanyixing/computer-use-agy)** — Open-source (MIT) macOS Computer Use MCP server and Antigravity plugin for desktop GUI interaction. `macOS · MCP + Skill`
 - 🔵 **[Antigravity Cua Driver](https://github.com/WeZZard/antigravity-cua-driver)** — Background native GUI automation plugin across macOS, Windows, and Linux powered by Cua Driver. `Cross-Platform GUI`
-- 🛡️ **[Firecrawl Antigravity Plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin)** — Official Firecrawl plugin for clean web scraping, full-site crawling, and LLM-ready Markdown extraction. `Official · MCP + Skill`
+- 🛡️ **[Firecrawl Antigravity Plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin)** — Hosted Firecrawl MCP server and skills to search the web, read pages as Markdown, crawl sites and call [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) data providers. `Marketplace · MCP + Skill`
 - 🟢 **[Beast Search (`bs`)](https://github.com/priaansh-gupta/beast-search)** — Dual-licensed (`MIT`/`Apache-2.0`) Rust stealth web search, BoringSSL fetch, QuickJS-NG challenge solver, HTML-to-Markdown extractor, and lean 2-tool MCP plugin (`plugin.json` + `SKILL.md`). `Rust · MCP + Skill + CLI`
 - 🔵 **[Multisim Lab Kit (`multisim-lab-kit`)](https://github.com/pcchbdhwu/multisim-lab-kit)** — NI Multisim 14.0–14.3 EE lab automation plugin combining a 93-to-3 non-deadlocking MCP discovery shell, `#32770` virtual oscilloscope Dual-Trace & Lissajous vision verification, and fail-closed Win32 focus leases. `Windows · MCP + Skill`
 - 🔵 **[Mint](https://github.com/mintdotgg/mint-antigravity-plugin)** — MIT-licensed plugin connecting Mint's hosted OAuth MCP to browse projects, retrieve completed GLB files, and generate 3D models from text or images. Generation consumes Mint Credits. `MCP`
@@ -399,6 +399,7 @@
 | 🛡️ **Adspirer Analytics** | `antigravity-plugins-partners/plugin/adspirer-analytics` | Read-only marketing analytics reporting spend, conversions, CPA, and ROAS across ad platforms, GA4, and Search Console. |
 | 🛡️ **Stripe** | `antigravity-plugins-partners/plugin/stripe` | Manage products, prices, payment links, subscriptions, invoices, and Stripe docs via MCP. |
 | 🛡️ **Docusign** | `antigravity-plugins-partners/plugin/docusign` | Build and debug Docusign authentication, template-based eSignature envelopes, and status workflows. |
+| 🛡️ **Firecrawl** | `antigravity-plugins-partners/plugin/firecrawl` ([Repo](https://github.com/firecrawl/firecrawl-antigravity-plugin)) | Search the web, scrape pages into Markdown or structured data, interact with live pages, and call [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) data providers through hosted Firecrawl MCP. |
 
 ---
 

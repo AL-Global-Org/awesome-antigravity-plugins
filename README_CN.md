@@ -256,7 +256,7 @@
 - 🟢 **[Antigravity Flow](https://github.com/WeZZard/antigravity-flow)** — 基于 Antigravity 内置浏览器驱动 Google Flow 视频与创意生成工作流的插件。`Browser + Skill`
 - 🔵 **[Computer Use AGY](https://github.com/Jayanyixing/computer-use-agy)** — 基于 MIT 协议开源的 macOS Computer Use MCP 服务与 Antigravity 桌面操控插件。`macOS · MCP + Skill`
 - 🔵 **[Antigravity Cua Driver](https://github.com/WeZZard/antigravity-cua-driver)** — 基于 Cua Driver 的跨平台（macOS / Windows / Linux）后台原生 GUI 自动化插件。`Cross-Platform GUI`
-- 🛡️ **[Firecrawl Antigravity Plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin)** — Firecrawl 官方插件，为 Agent 提供高质量网页抓取、整站爬取与结构化 Markdown 提取能力。`Official · MCP + Skill`
+- 🛡️ **[Firecrawl Antigravity Plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin)** — 托管 Firecrawl MCP 与技能集：检索网页、将页面读取为 Markdown、爬取站点，并调用 [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) 数据提供方。`Marketplace · MCP + Skill`
 - 🟢 **[Beast Search (`bs`)](https://github.com/priaansh-gupta/beast-search)** — 双协议开源（`MIT`/`Apache-2.0`）原生 Rust 隐匿网页搜索、BoringSSL 抓取、QuickJS-NG 质询求解、Markdown 提取与轻量双工具 MCP 插件（`plugin.json` + `SKILL.md`）。`Rust · MCP + Skill + CLI`
 - 🔵 **[Multisim Lab Kit (`multisim-lab-kit`)](https://github.com/pcchbdhwu/multisim-lab-kit)** — 面向 NI Multisim 14.0–14.3 的电工电子实验插件，集成 93→3 零死锁 MCP 检索壳、`#32770` 虚拟示波器双踪与李萨如像素级核验及防抢焦 Win32 桌面租约。`Windows · MCP + Skill`
 - 🔵 **[Mint](https://github.com/mintdotgg/mint-antigravity-plugin)** — MIT 开源插件，通过 OAuth 连接 Mint 托管 MCP，可浏览项目、获取已完成的 GLB 文件，并根据文本或图片生成 3D 模型；生成会消耗 Mint Credits。`MCP`
@@ -399,6 +399,7 @@
 | 🛡️ **Adspirer Analytics** | `antigravity-plugins-partners/plugin/adspirer-analytics` | 纯只读营销数据分析插件，跨广告平台、GA4 与 Search Console 汇总消耗、转化率、CPA 与 ROAS。 |
 | 🛡️ **Stripe** | `antigravity-plugins-partners/plugin/stripe` | 通过官方 Stripe MCP 管理商品定价、支付链接、订阅账单、退款并检索最新支付文档。 |
 | 🛡️ **Docusign** | `antigravity-plugins-partners/plugin/docusign` | 提供 Docusign 认证接入、模板电子签署（Envelope）创建及状态排障开发技能。 |
+| 🛡️ **Firecrawl** | `antigravity-plugins-partners/plugin/firecrawl`（[源码](https://github.com/firecrawl/firecrawl-antigravity-plugin)） | 通过托管 Firecrawl MCP 检索网页、将页面抓取为 Markdown 或结构化数据、操作实时页面，并调用 [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) 数据提供方。 |
 
 ---
 
