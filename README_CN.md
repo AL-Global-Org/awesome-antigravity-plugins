@@ -268,6 +268,7 @@
 - 🔵 **[antigravity-computer-use](https://github.com/TanNguyen234/antigravity-computer-use)** — 桌面端 `cua-driver` 封装（63→36 工具），内置 UIA/UWP/越南语输入法指南、三层 `PreToolUse` 安全拦截与本地编译 Win32 玻璃边框。`Windows · MCP + Hooks + Skill`
 - 🔵 **[antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use)** — 复用真实 Chrome 登录态的 CDP 封装（63→21 工具），支持四通道路由、`semantic_v2` 快照压缩、标签页边框与 URL 安全拦截。`跨平台 · MCP + Hooks + Skill`
 - 🔵 **[Tellscreen](https://github.com/FlicLabs/tellscreen-mcp)** — MIT 许可插件与 `SKILL.md` 技能，连接托管版 Streamable HTTP MCP（`https://tellscreen.com/mcp`），将屏幕录屏（`.mov`/`.mp4`/`.webm`）、Loom 视频和 Bug 复现转换为带字幕、界面位置与关键帧截图的编号变更清单。`MCP + Skills`
+- 🟢 **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen 开源（`Apache-2.0`）视频框架：用 HTML、CSS 与 JavaScript 编写视频，在本地用无头 Chrome 与 FFmpeg 渲染为 MP4；通过 `npx skills add heygen-com/hyperframes` 为 Antigravity 安装技能，使用统计可关闭。`跨平台 · Skills + CLI`
 
 ---
 

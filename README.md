@@ -268,6 +268,7 @@
 - 🔵 **[antigravity-computer-use](https://github.com/TanNguyen234/antigravity-computer-use)** — Desktop-only `cua-driver` wrapper (63-to-36 tools) with UIA/UWP/Vietnamese-IME playbooks, 3-tier `PreToolUse` gate (incl. QuickJS hotkey blocks), and locally compiled Win32 glass border. `Windows · MCP + Hooks + Skill`
 - 🔵 **[antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use)** — Real-Chrome CDP wrapper (63-to-21 tools) using `existing-profile` cookies, auto `semantic_v2` snapshot compaction, 4-lane router, tab-scoped Win32 border, and URL/domain guardrails. `Cross-Platform · MCP + Hooks + Skill`
 - 🔵 **[Tellscreen](https://github.com/FlicLabs/tellscreen-mcp)** — MIT plugin & `SKILL.md` connecting Antigravity to the hosted Streamable HTTP MCP (`https://tellscreen.com/mcp`) to turn screen recordings (`.mov`/`.mp4`/`.webm`), Loom videos, and bug repros into numbered change lists with transcripts and screenshots. `MCP + Skills`
+- 🟢 **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen's `Apache-2.0` framework for writing videos as HTML, CSS and JavaScript and rendering them to MP4 locally with headless Chrome and FFmpeg. Skills install for Antigravity with `npx skills add heygen-com/hyperframes`; the usage note is opt-out. `Cross-Platform · Skills + CLI`
 
 ---
 
