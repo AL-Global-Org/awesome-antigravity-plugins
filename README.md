@@ -267,6 +267,7 @@
 - 🔵 **[Screenhawk](https://github.com/trollwick/screenhawk)** — `MIT` Antigravity plugin connecting Screenhawk's hosted OAuth MCP and a skill, so the agent starts pages from designed templates and components as HTML/CSS or React + Tailwind code, with design tokens and motion. Free plan available. `MCP + Skill`
 - 🔵 **[antigravity-computer-use](https://github.com/TanNguyen234/antigravity-computer-use)** — Desktop-only `cua-driver` wrapper (63-to-36 tools) with UIA/UWP/Vietnamese-IME playbooks, 3-tier `PreToolUse` gate (incl. QuickJS hotkey blocks), and locally compiled Win32 glass border. `Windows · MCP + Hooks + Skill`
 - 🔵 **[antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use)** — Real-Chrome CDP wrapper (63-to-21 tools) using `existing-profile` cookies, auto `semantic_v2` snapshot compaction, 4-lane router, tab-scoped Win32 border, and URL/domain guardrails. `Cross-Platform · MCP + Hooks + Skill`
+- 🔵 **[Tellscreen](https://github.com/FlicLabs/tellscreen-mcp)** — MIT plugin & `SKILL.md` connecting Antigravity to the hosted Streamable HTTP MCP (`https://tellscreen.com/mcp`) to turn screen recordings (`.mov`/`.mp4`/`.webm`), Loom videos, and bug repros into numbered change lists with transcripts and screenshots. `MCP + Skills`
 
 ---
 

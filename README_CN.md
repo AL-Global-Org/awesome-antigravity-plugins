@@ -267,6 +267,7 @@
 - 🔵 **[Screenhawk](https://github.com/trollwick/screenhawk)** — `MIT` 开源插件，通过 OAuth 连接 Screenhawk 托管 MCP 并附带 Skill，让智能体从设计好的页面模板与组件起步，获取 HTML/CSS 或 React + Tailwind 代码、设计令牌与动效；提供免费方案。`MCP + Skill`
 - 🔵 **[antigravity-computer-use](https://github.com/TanNguyen234/antigravity-computer-use)** — 桌面端 `cua-driver` 封装（63→36 工具），内置 UIA/UWP/越南语输入法指南、三层 `PreToolUse` 安全拦截与本地编译 Win32 玻璃边框。`Windows · MCP + Hooks + Skill`
 - 🔵 **[antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use)** — 复用真实 Chrome 登录态的 CDP 封装（63→21 工具），支持四通道路由、`semantic_v2` 快照压缩、标签页边框与 URL 安全拦截。`跨平台 · MCP + Hooks + Skill`
+- 🔵 **[Tellscreen](https://github.com/FlicLabs/tellscreen-mcp)** — MIT 许可插件与 `SKILL.md` 技能，连接托管版 Streamable HTTP MCP（`https://tellscreen.com/mcp`），将屏幕录屏（`.mov`/`.mp4`/`.webm`）、Loom 视频和 Bug 复现转换为带字幕、界面位置与关键帧截图的编号变更清单。`MCP + Skills`
 
 ---
 
