@@ -94,6 +94,7 @@
 - 🟡 **[Antigravity Pet](https://github.com/Wlaeg/antigravity-pet)** — Zero-dependency native Windows & macOS pixel-art desktop companion plugin featuring 8 animated characters (including Android Bugdroid & Flutter Dash), live Agent state bubbles, and click interactions. `Windows / macOS · Desktop Companion`
 - 🔵 **[Atom](https://github.com/Arnav8452/atom)** — Zero-dependency pixel mascot that stands on the Antigravity 2.0 Desktop prompt bar and lives in the `agy` CLI status line, reacting to agent state with 19 animated states, moods, five skins, and per-model quota sleep/wake. `Cross-Platform · Hooks + CLI statusLine`
 - 🔵 **[Voice Mic](https://github.com/PrySky-Labs/gemini-voice-mic)** — Zero-dependency (`MIT`) 100+ language voice dictation & audio transcription plugin, CLI, and `stdio` MCP server feeding safe workspace filenames as vocabulary hints with Clean-Takes mode and English translation. `Plugin + MCP + IDE Extension`
+- 🟢 **[AGYTaskChime (`task-chime`)](https://github.com/UnC1ear/AGYTaskChime)** — Zero-context lifecycle hook plugin with 4 synthesized WAV chime themes and optional concurrent OS toast alerts for task completion, errors, and input prompts, featuring turn-duration filtering, fullyIdle checks, per-chat mute, and diagnostics CLI. `Cross-Platform · Hooks + CLI`
 
 ### Auxiliary Pane Workbenches & MCP Apps
 
