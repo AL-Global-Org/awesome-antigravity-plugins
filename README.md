@@ -5,7 +5,7 @@
 <h1>Awesome Antigravity Plugins</h1>
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/curated-250%2B%20plugins-6366f1.svg)](#contents)
+[![Plugins Curated](https://img.shields.io/badge/curated-270%2B%20plugins-6366f1.svg)](#contents)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![PR Triage: Hourly](https://img.shields.io/badge/PR%20triage-hourly-0ea5e9.svg)](#security--trust-tiers)
 [![Security Scan: Daily](https://img.shields.io/badge/security%20scan-daily-22c55e.svg)](#security--trust-tiers)

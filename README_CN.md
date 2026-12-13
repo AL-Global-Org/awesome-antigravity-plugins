@@ -5,7 +5,7 @@
 <h1>Awesome Antigravity Plugins（精选插件目录）</h1>
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/已收录-250%2B%20精选插件-6366f1.svg)](#目录导航)
+[![Plugins Curated](https://img.shields.io/badge/已收录-270%2B%20精选插件-6366f1.svg)](#目录导航)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![PR 巡检: 每小时](https://img.shields.io/badge/PR%20巡检-每小时-0ea5e9.svg)](#安全机制与权限分级)
 [![安全扫描: 每日](https://img.shields.io/badge/安全扫描-每日-22c55e.svg)](#安全机制与权限分级)
