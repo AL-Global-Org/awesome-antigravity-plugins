@@ -182,7 +182,7 @@
 
 ### CLI Statuslines (`agy`)
 
-- 🟢 **[AGY Powerline](https://github.com/wassim-azi/agy-powerline)** — Zero-dependency `agy` CLI statusline with Gemini & Claude quota pacing, context progress bars, Git widgets, 22 themes, and interactive TUI and [browser](https://agy-powerline.com/configure/) configurators. `CLI statusLine`
+- 🟢 **[AGY Powerline](https://agy-powerline.com/)** ([Repo](https://github.com/wassim-azi/agy-powerline)) — Zero-dependency `agy` CLI statusline with Gemini & Claude quota pacing, context progress bars, Git widgets, 22 themes, and interactive TUI and [browser](https://agy-powerline.com/configure/) configurators. `CLI statusLine`
 - 🟢 **[Neuromancer](https://github.com/CountZero-ono/neuromancer)** — Zero-dependency Python 3 terminal `statusLine` for `agy` and Claude Code with adaptive 2/3-line layout, compaction-safe context ratios, `5H`/`7D` reset timers, `Planner → Executor` telemetry, Git status, and 3 icon themes. `CLI statusLine`
 - 🟢 **[AGY HUD (`GabrielCabrera`)](https://github.com/GabrielCabrera/agy-hud)** — Single-line `statusLine` and dynamic terminal `title` HUD for `agy` CLI in pure Bash 3.2+ and `jq` (macOS & Linux) with family-aware `5h`/weekly quota routing, cache hit rates, responsive width tiers, and cached Git status. `CLI statusLine + title`
 - 🟢 **[gravity-hud](https://github.com/sb1733831438-maker/gravity-hud)** — Zero-dependency offline `agy` CLI `statusLine` surfacing active model, Git status, context usage, quota reset countdowns, and live tools, subagents, and todos parsed incrementally from the session transcript. `CLI statusLine`

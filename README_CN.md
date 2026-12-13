@@ -182,7 +182,7 @@
 
 ### 终端 CLI 状态栏 (`agy`)
 
-- 🟢 **[AGY Powerline](https://github.com/wassim-azi/agy-powerline)** — 零依赖 `agy` CLI 状态栏，支持 Gemini 与 Claude 额度节奏提示、上下文进度条、Git 状态组件、22 套主题及终端 TUI 与[浏览器](https://agy-powerline.com/configure/)可视化配置器。`CLI statusLine`
+- 🟢 **[AGY Powerline](https://agy-powerline.com/)**（[源码仓库](https://github.com/wassim-azi/agy-powerline)） — 零依赖 `agy` CLI 状态栏，支持 Gemini 与 Claude 额度节奏提示、上下文进度条、Git 状态组件、22 套主题及终端 TUI 与[浏览器](https://agy-powerline.com/configure/)可视化配置器。`CLI statusLine`
 - 🟢 **[Neuromancer](https://github.com/CountZero-ono/neuromancer)** — 零依赖纯 Python 3 终端 `statusLine`（兼容 `agy` 与 Claude Code），支持自适应 2/3 行布局、压缩后上下文比例、`5H`/`7D` 重置倒计时、`Planner → Executor` 双模型遥测、Git 状态与 3 套图标主题。`CLI statusLine`
 - 🟢 **[AGY HUD (`GabrielCabrera`)](https://github.com/GabrielCabrera/agy-hud)** — 基于纯 Bash 3.2+ 与 `jq` 构建的 `agy` CLI 单行 `statusLine` 及动态终端标题栏（`title`）HUD，支持按模型族路由 `5h`/周配额倒计时、缓存命中率、宽度自适应与 Git 状态缓存。`CLI statusLine + title`
 - 🟢 **[gravity-hud](https://github.com/sb1733831438-maker/gravity-hud)** — 零运行时依赖、纯离线运行的 `agy` CLI 状态栏，展示当前模型、Git 分支、上下文占用、配额重置倒计时，并增量解析会话 transcript 呈现工具调用、子代理与待办进度。`CLI statusLine`
