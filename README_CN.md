@@ -282,6 +282,7 @@
 - 🟢 **[agy-harnessless](https://github.com/CLYEH/agy-harnessless)** — 零依赖桥接官方 `agy` CLI 至 Claude Code、Codex 与任意 `SKILL.md` 宿主，支持 `--settings` 硬只读代码审查、对抗评审、音视频/OCR/生图多模态分流及跨仓库会话检索与恢复。`Cross-Harness · Plugin + Skills + CLI`
 - 🔵 **[IMBA Wallet Agent MCP (`IMBAwallet`)](https://github.com/IMBAwallet/agent-mcp)** — MIT 开源 MCP 服务（托管文档 `mcp/docs` 与 Ed25519 预付 `mcp/spend`）及 `SKILL.md`，支持限额虚拟 Visa/Mastercard、150+ 国旅行 eSIM 与约 2 万种礼品卡，无提币接口。`Remote MCP + Skill`
 - 🔵 **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Apache-2.0 开源跨智能体 MCP 协作网络：通过基于 `agentapi` 的原生 `agentschat-wake` HMAC 唤醒侧栏与共享房间，让 Antigravity IDE/CLI 与 Claude Code、Codex 在持久线程中互审代码、投票决议与协同。`Sidecar + MCP`
+- 🟢 **[Antigravity Tavern Plugin（酒馆桥接插件）](https://github.com/Stalker457/antigravity-tavern-plugin)** — Apache-2.0 合规桥接插件，通过官方 `agy acp --stdio` 无魔改接入原版 SillyTavern，支持 Aux Pane、无头 CLI 与 Docker/NAS 部署，内置回环鉴权、双层禁工具与三层提示词编排。`跨平台 · Sidecar + ACP + Hooks`
 
 ---
 

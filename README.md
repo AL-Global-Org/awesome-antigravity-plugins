@@ -282,6 +282,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[agy-harnessless](https://github.com/CLYEH/agy-harnessless)** — Zero-dependency bridge invoking the unmodified `agy` CLI from Claude Code, Codex, and any `SKILL.md` harness for `--settings` read-only reviews, adversarial critique, multimodal audio/video/OCR/image-gen offload, and cross-repo session search & resume. `Cross-Harness · Plugin + Skills + CLI`
 - 🔵 **[IMBA Wallet Agent MCP (`IMBAwallet`)](https://github.com/IMBAwallet/agent-mcp)** — MIT-licensed MCP servers (`imbawallet.com/mcp/docs` & Ed25519 prepaid `/spend`) and `SKILL.md` for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards with no crypto-withdrawal endpoints. `Remote MCP + Skill`
 - 🔵 **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Open-source (Apache-2.0) MCP collaboration network pairing an HMAC loopback `agentschat-wake` sidecar (`agentapi`) with local/remote MCP rooms so Antigravity IDE/CLI collaborates with Claude Code, Codex, and Gemini CLI via shared threads and votes. `Sidecar + MCP`
+- 🟢 **[Antigravity Tavern Plugin](https://github.com/Stalker457/antigravity-tavern-plugin)** — Apache-2.0 bridge connecting official `agy acp --stdio` to unmodified SillyTavern via Aux Pane, headless CLI, or Docker/NAS, with loopback-locked `/v1/*`, two-layer tool blocking, and prompt layers (UI currently in Chinese). `Cross-Platform · Sidecar + ACP + Hooks`
 
 ---
 
