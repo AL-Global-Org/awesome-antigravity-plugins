@@ -242,6 +242,7 @@
 - 🔵 **[AxiVault MCP Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)** — 零依赖 MIT 插件，包含本地 stdio 与远程 Streamable HTTP MCP 及技能包，支持 EVM 字节码审计、GHSA+EPSS 供应链漏洞筛查、DeFi 免费样本预览（完整查询按次走 x402 Base USDC）与 Token 成本测算。`Plugin + MCP + Skill`
 - 🔵 **[Termalin](https://github.com/termalinapp/termalin-plugin)** — MIT 许可的插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带 10 个技能：在自己的服务器上执行命令、通过 SFTP 编辑文件、查询数据库、查看指标与告警；经由出站 Connector 连接，智能体无需 SSH 密钥。`MCP + Skills`
 - 🔵 **[SkyAccess](https://github.com/sky-access/skyaccess-mcp)** — MIT 许可插件（位于 `integrations/antigravity/skyaccess`），连接托管版 SkyAccess 远程 MCP 服务（免费且免 API Key），支持搜索 5,000+ 实时私人飞机空腿航班、获取包机报价估算并提交预订请求（不涉及在线支付）。`Remote MCP`
+- 🔵 **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** — MIT 插件及 3 项技能，连接远程 Streamable HTTP MCP（`https://mcpmails.com/mcp`），支持实体 USPS 邮件（明信片、挂号回执、平信、支票、EDDM）与邮件；查价免费免密钥，实际邮寄按件走 Stripe/x402。`MCP + Skills`
 
 ---
 

@@ -242,6 +242,7 @@
 - 🔵 **[AxiVault MCP Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)** — Zero-dependency MIT plugin pairing a local stdio MCP server and remote Streamable HTTP gateway for Cancun EVM bytecode audits, GHSA/OSV + EPSS supply-chain checks, DeFi yield previews (`$0` samples; full queries via x402 Base USDC), and token burn estimates. `Plugin + MCP + Skill`
 - 🔵 **[Termalin](https://github.com/termalinapp/termalin-plugin)** — MIT-licensed plugin that connects the hosted Termalin OAuth MCP server (commercial service) with 10 skills to run commands, edit files over SFTP, query databases and read metrics and alerts on your own servers, reached through an outbound Connector with no SSH key in the agent. `MCP + Skills`
 - 🔵 **[SkyAccess](https://github.com/sky-access/skyaccess-mcp)** — MIT-licensed plugin (`integrations/antigravity/skyaccess`) connecting Antigravity to the hosted SkyAccess MCP server (free, no API key) to search 5,000+ live private-jet empty-leg flights, get charter price estimates, and submit booking requests (no payment). `Remote MCP`
+- 🔵 **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** — MIT plugin & 3 `SKILL.md` skills connecting Antigravity to the hosted Streamable HTTP MCP (`https://mcpmails.com/mcp`) for real physical USPS mail (postcards, Certified Mail, letters, checks, EDDM) and email; free keyless quotes, paid live sends via Stripe/x402. `MCP + Skills`
 
 ---
 
