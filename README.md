@@ -180,6 +180,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Agent Primitives (`ap`)](https://github.com/xgbtxy/ap)** — Pure-Rust MIT CLI & 39-tool MCP (`io.github.xgbtxy/ap`, `v2.117.0`): 10-lang AST, cross-contract CEI audit, PQC CBOM, FTS5 log sieve, 50-slot WAL undo, and IPI/CRA scan. `Rust · Hooks + MCP + Skills + Rules + CLI`
 - 🟢 **[Horon](https://github.com/Dataojitori/horon)** — Local graph memory and hook runtime for Antigravity (CLI / Desktop / IDE) and other coding agents: the agent saves lessons through a Python CLI and wires them to hook events, so a reminder appears when the event fires or a guard blocks the tool call first. `Python · Hooks + MCP + Skills + CLI`
 - 🟢 **[Ora](https://github.com/gjellerup1857/antigravity-ora)** — Pure Node.js ESM plugin combining dual k-hop code/feature graphs, a CaptureOnce log firewall with 19-class secret redaction, bilingual BM25 cross-subagent traces, an evidence-gated DAG autopilot, and a 0-CDN MCP App panel. `Cross-Platform · MCP App + Skill + Hooks`
+- 🔵 **[AGY Multi-Session Kit](https://github.com/hippo0913/agy-multi-session-kit)** — Zero-dependency Python stdlib & Zsh MIT toolkit for parallel `agy` CLI sessions: directory-scoped `agyr` launcher, CDP tab-ownership Chrome MCP guardrail proxy, desktop input mutex lease, and 6-color terminal statusline. `Linux · MCP Proxy + CLI + Statusline`
 
 ### Spec-Driven Workflows, Swarm & Deep Research
 
