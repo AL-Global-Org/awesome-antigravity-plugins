@@ -211,6 +211,7 @@
 - 🔵 **[SkyAccess](https://github.com/sky-access/skyaccess-mcp)** — MIT 许可插件（位于 `integrations/antigravity/skyaccess`），连接托管版 SkyAccess 远程 MCP 服务（免费且免 API Key），支持搜索 5,000+ 实时私人飞机空腿航班、获取包机报价估算并提交预订请求（不涉及在线支付）。`Remote MCP`
 - 🔵 **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** — MIT 插件及 3 项技能，连接远程 Streamable HTTP MCP（`https://mcpmails.com/mcp`），支持实体 USPS 邮件（明信片、挂号回执、平信、支票、EDDM）与邮件；查价免费免密钥，实际邮寄按件走 Stripe/x402。`MCP + Skills`
 - 🔵 **[imzala: Mali Müşavir & Vergi](https://github.com/asimokat/imzala-musavir-eklenti)** — MIT 土耳其财税会计与审计插件：OAuth 接入 imzala.net MCP（1.8 万+ GİB 税务裁定、最高行政法院税务判例、税法原文、增值税代扣与 191-391 对账、试算表异常检测、税历现金流预测），含 3 技能（离线 UYAP UDF）与 2 子代理。`MCP + Skills + Subagents`
+- 🔵 **[A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s)** — MIT 插件含 4 项离线技能与 3 个零依赖静态审计脚本（排查埋点、PII 泄露与 AI 爬虫/llms.txt，免账号无联网），并支持通过 `mcp_config.json` 接入托管 Streamable HTTP MCP（`https://a7s.ai/mcp`，OAuth/API Key，含免费层与付费方案）。`MCP + Skills`
 
 ---
 
