@@ -209,6 +209,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Termalin](https://github.com/termalinapp/termalin-plugin)** — MIT-licensed plugin that connects the hosted Termalin OAuth MCP server (commercial service) with 10 skills to run commands, edit files over SFTP, query databases and read metrics and alerts on your own servers, reached through an outbound Connector with no SSH key in the agent. `MCP + Skills`
 - 🔵 **[SkyAccess](https://github.com/sky-access/skyaccess-mcp)** — MIT-licensed plugin (`integrations/antigravity/skyaccess`) connecting Antigravity to the hosted SkyAccess MCP server (free, no API key) to search 5,000+ live private-jet empty-leg flights, get charter price estimates, and submit booking requests (no payment). `Remote MCP`
 - 🔵 **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** — MIT plugin & 3 `SKILL.md` skills connecting Antigravity to the hosted Streamable HTTP MCP (`https://mcpmails.com/mcp`) for real physical USPS mail (postcards, Certified Mail, letters, checks, EDDM) and email; free keyless quotes, paid live sends via Stripe/x402. `MCP + Skills`
+- 🔵 **[imzala: Mali Müşavir & Vergi](https://github.com/asimokat/imzala-musavir-eklenti)** — MIT Turkish CPA, tax/audit plugin for hosted imzala.net OAuth MCP (18k+ GİB tax rulings, Danıştay tax case law, verbatim tax statutes, VAT withholding & 191-391 reconciliation, mizan anomaly checks, tax-calendar cash flow) with 3 skills (offline UYAP UDF) and 2 subagents. `MCP + Skills + Subagents`
 
 ---
 
