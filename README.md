@@ -212,6 +212,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** — MIT plugin & 3 `SKILL.md` skills connecting Antigravity to the hosted Streamable HTTP MCP (`https://mcpmails.com/mcp`) for real physical USPS mail (postcards, Certified Mail, letters, checks, EDDM) and email; free keyless quotes, paid live sends via Stripe/x402. `MCP + Skills`
 - 🔵 **[imzala: Mali Müşavir & Vergi](https://github.com/asimokat/imzala-musavir-eklenti)** — MIT Turkish CPA, tax/audit plugin for hosted imzala.net OAuth MCP (18k+ GİB tax rulings, Danıştay tax case law, verbatim tax statutes, VAT withholding & 191-391 reconciliation, mizan anomaly checks, tax-calendar cash flow) with 3 skills (offline UYAP UDF) and 2 subagents. `MCP + Skills + Subagents`
 - 🔵 **[A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s)** — MIT plugin with 4 offline skills & 3 zero-dependency static auditors (telemetry bugs, PII leaks, AI crawler/llms.txt checks; no account) plus optional hosted Streamable HTTP MCP (`https://a7s.ai/mcp`, OAuth/API key, Antigravity guide; free tier & paid plans). `MCP + Skills`
+- 🔵 **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — CC-BY-4.0 pack with 5 clinical & nutrition `SKILL.md` skills, zero-auth Streamable HTTP MCP (`https://healthvietnam.com/mcp`, 5 tools, 8 languages), 16 WHO Asia-Pacific browser calculators, and a 15-language health directory. `Remote MCP + Skills`
 
 ---
 
