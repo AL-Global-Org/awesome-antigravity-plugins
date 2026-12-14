@@ -84,6 +84,7 @@
 - 🟢 **[Android ADB (`android-adb-mcp`)](https://github.com/hokanosekai/android-adb-mcp)** — 加固版 Android ADB MCP 服务（35 项工具）与辅助面板 MCP App，支持 30fps `scrcpy` H.264/WebCodecs 实时投屏、键盘直输、UI 元素批注截图、实时 logcat 与 `PreToolUse` 安全钩子。`Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Video Annotator (`video-annotator`)](https://github.com/oldsixxiaolv/video-annotator)** — 零依赖右侧辅助栏逐帧视频审片工作台：支持逐帧画框/箭头批注、通过 MCP 发送 1:1 局部裁剪、4 帧动态条与像素 Diff 证据包，并本地分屏 A/B 对比 v1/v2 渲染成片。`Cross-Platform · Aux Pane Sidecar + MCP + Hooks + Skill`
 - 🟢 **[AGY Market (`agy-market`)](https://github.com/Yawanaika/agy-market)** — MIT 开源可视化社区插件市场与管理器：集成原生本地 MCP 服务、交互式 SEP-1865 MCP App 控制台、插件静态能力扫描、WebDAV/Gist 备份同步与中英双语 Web 展示站。`Cross-Platform · MCP App + MCP + Skill + Rules`
+- 🟢 **[agy-run（快捷命令）](https://github.com/pzpupu/agy-run)** — 零依赖侧边栏任务启动台，零配置自动识别 12+ 语言清单、JetBrains IDEA 与 VS Code 配置，支持双列 ANSI 日志、URL 探测、PGID 清理与 Agent 自动感知，空闲零 Token 开销。`Cross-Platform · Aux Pane Sidecar + Hook`
 
 ### 桌面界面套件与步骤交互增强
 
@@ -122,6 +123,7 @@
 - 🟢 **[Qufu Antigravity Monitor](https://github.com/QufuLabs/qufu-antigravity-monitor)** — 零 Token 本地模型配额监控插件：通过 `agy -p "/usage"` 追踪 Gemini 与 Claude/GPT 的 5 小时及周限额秒级倒计时，结合 `aux_pane`/`global` MCP App 与可选 Windows 置顶无边框迷你栏。`MCP App + Windows HUD`
 - 🟢 **[Context Dock](https://github.com/gjellerup1857/antigravity-context-dock)** — 零依赖本地对话健康监控 MCP App，直读 `transcript.jsonl` 计算五维健康分，提供自定义色盘轮次热力条、0-Token 提醒 Hook、膨胀元凶定位与一键 `target:new` 智能交接（`/handoff`）。`Cross-Platform · MCP App + Skills + Hooks`
 - 🟢 **[Antigravity Token Autopsy](https://github.com/tbpfs/antigravity-token-autopsy)** — 零依赖纯离线 Python MCP App 与诊断技能，审计本地日志中四大周配额消耗元凶与 Effort Tier 占比，并生成脱敏版一键 Smart Handoff 交接提示词。`Cross-Platform · MCP App + Skill`
+- 🟢 **[AGY Relay](https://github.com/QuasarForge-boy/agy-relay)** — 零依赖原生 MCP App（`aux_pane`/`global`）与 CLI，提供五类 KV-Cache 破冰归因、三层耗时瀑布图、20K 自定义预算与 64 字符 MCP 命名审计，以及 0-LLM 脱敏 `target:new` 一键交接。 `Cross-Platform · MCP App + CLI`
 
 ### 辅助栏遥测面板与本地用量账本
 
@@ -208,6 +210,7 @@
 - 🔵 **[Termalin](https://github.com/termalinapp/termalin-plugin)** — MIT 许可的插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带 10 个技能：在自己的服务器上执行命令、通过 SFTP 编辑文件、查询数据库、查看指标与告警；经由出站 Connector 连接，智能体无需 SSH 密钥。`MCP + Skills`
 - 🔵 **[SkyAccess](https://github.com/sky-access/skyaccess-mcp)** — MIT 许可插件（位于 `integrations/antigravity/skyaccess`），连接托管版 SkyAccess 远程 MCP 服务（免费且免 API Key），支持搜索 5,000+ 实时私人飞机空腿航班、获取包机报价估算并提交预订请求（不涉及在线支付）。`Remote MCP`
 - 🔵 **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** — MIT 插件及 3 项技能，连接远程 Streamable HTTP MCP（`https://mcpmails.com/mcp`），支持实体 USPS 邮件（明信片、挂号回执、平信、支票、EDDM）与邮件；查价免费免密钥，实际邮寄按件走 Stripe/x402。`MCP + Skills`
+- 🔵 **[imzala: Mali Müşavir & Vergi](https://github.com/asimokat/imzala-musavir-eklenti)** — MIT 土耳其财税会计与审计插件：OAuth 接入 imzala.net MCP（1.8 万+ GİB 税务裁定、最高行政法院税务判例、税法原文、增值税代扣与 191-391 对账、试算表异常检测、税历现金流预测），含 3 技能（离线 UYAP UDF）与 2 子代理。`MCP + Skills + Subagents`
 - 🔵 **[A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s)** — MIT 插件含 4 项离线技能与 3 个零依赖静态审计脚本（排查埋点、PII 泄露与 AI 爬虫/llms.txt，免账号无联网），并支持通过 `mcp_config.json` 接入托管 Streamable HTTP MCP（`https://a7s.ai/mcp`，OAuth/API Key，含免费层与付费方案）。`MCP + Skills`
 
 ---
@@ -284,6 +287,7 @@
 - 🔵 **[IMBA Wallet Agent MCP (`IMBAwallet`)](https://github.com/IMBAwallet/agent-mcp)** — MIT 开源 MCP 服务（托管文档 `mcp/docs` 与 Ed25519 预付 `mcp/spend`）及 `SKILL.md`，支持限额虚拟 Visa/Mastercard、150+ 国旅行 eSIM 与约 2 万种礼品卡，无提币接口。`Remote MCP + Skill`
 - 🔵 **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Apache-2.0 开源跨智能体 MCP 协作网络：通过基于 `agentapi` 的原生 `agentschat-wake` HMAC 唤醒侧栏与共享房间，让 Antigravity IDE/CLI 与 Claude Code、Codex 在持久线程中互审代码、投票决议与协同。`Sidecar + MCP`
 - 🟢 **[Antigravity Tavern Plugin（酒馆桥接插件）](https://github.com/Stalker457/antigravity-tavern-plugin)** — Apache-2.0 合规桥接插件，通过官方 `agy acp --stdio` 无魔改接入原版 SillyTavern，支持 Aux Pane、无头 CLI 与 Docker/NAS 部署，内置回环鉴权、双层禁工具与三层提示词编排。`跨平台 · Sidecar + ACP + Hooks`
+- 🔵 **[Webin Studio Intelligence MCP Server](https://github.com/webinstudio-plugins/webin-mcpize-intel-server)** — MIT 开源 19 工具 Streamable HTTP MCP 服务端，涵盖提示注入与 Unicode 防火墙、OSV/DNS/SSRF 安全审计、DeFi 风险及网页提取，支持 MCPize（免费 50 次/月、$9/月 Pro）与 Base USDC x402 双轨结算。`Remote MCP + x402`
 
 ---
 
@@ -435,7 +439,7 @@
 - 🟡 **[Antigravity Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR)** — 巴西葡萄牙语桌面端本地化语言包。`pt-BR`
 - 🟡 **[Antigravity Smart RTL (`mmnaderi`)](https://github.com/mmnaderi/antigravity-rtl)** — 面向 Antigravity 与 IDE 的智能从右向左（波斯语 / 阿拉伯语 / 希伯来语）排版补丁，确保英文与代码块保持原样。`RTL`
 - 🟡 **[RZ Antigravity RTL](https://github.com/rezasalimi01/rz-antigravity-rtl)** — 高性能从右向左（波斯语 / 阿拉伯语）排版引擎，严格隔离 Monaco 代码编辑器区域。`RTL`
-- 🟡 **[AntiGravity RU (`Lasckuer`)](https://github.com/Lasckuer/antigravity-ru)** — 面向 Windows / macOS / Linux 的 Antigravity 2.0 零遥测俄语本地化与 UX 套件：含保留英文开发术语的 Dev-Russian 模式、本地提示词密钥防护、三标签设置面板、SHA-256 校验安装与一键无损还原。`ru-RU`
+- 🟡 **[Antigravity RU (`Lasckuer`)](https://github.com/Lasckuer/antigravity-ru)** — Antigravity 2.0 俄语本地化（9,590+ 词条、Dev-Russian、RU→EN 搜索）与双语 UX 套件（Win/macOS/Linux）：玻璃主题、代理状态动态壁纸、0-CDP tok/s 遥测、密钥/命令防护、隐私遮罩、书签与 .md 导出。`ru-RU + Themes + UX`
 
 ---
 

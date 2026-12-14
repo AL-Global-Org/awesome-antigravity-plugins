@@ -84,6 +84,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Android ADB (`android-adb-mcp`)](https://github.com/hokanosekai/android-adb-mcp)** — Hardened Android ADB MCP server (35 tools) and Auxiliary Pane MCP App with 30fps live `scrcpy` H.264/WebCodecs mirroring, direct keyboard typing, Figma-style UI element comments, live logcat, and a `PreToolUse` safety hook. `Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Video Annotator (`video-annotator`)](https://github.com/oldsixxiaolv/video-annotator)** — Zero-dependency frame-accurate video review workbench in the Auxiliary Pane: draw boxes/arrows on exact frames, send 1:1 ROI crops, 4-frame strips & pixel diffs via MCP, and A/B split-compare v1/v2 renders. `Cross-Platform · Aux Pane Sidecar + MCP + Hooks + Skill`
 - 🟢 **[AGY Market (`agy-market`)](https://github.com/Yawanaika/agy-market)** — MIT-licensed visual community plugin marketplace and manager combining a local MCP server, interactive SEP-1865 MCP App console, static capability scan, WebDAV/Gist backup sync, and bilingual Web Storefront. `Cross-Platform · MCP App + MCP + Skill + Rules`
+- 🟢 **[agy-run](https://github.com/pzpupu/agy-run)** — Zero-dependency Auxiliary Pane task launcher auto-discovering 12+ manifests (package.json, Makefile, pyproject.toml, Cargo.toml, go.mod, Maven/Gradle), JetBrains IDEA, and VS Code configs with ANSI logs, URL detection, PGID cleanup, and 0 idle tokens. `Cross-Platform · Aux Pane Sidecar + Hook`
 
 ### Interface Suites & Step Experience
 
@@ -122,6 +123,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Qufu Antigravity Monitor](https://github.com/QufuLabs/qufu-antigravity-monitor)** — Zero-token local model quota monitor tracking Gemini and Claude/GPT 5-hour and weekly limits with 1-second reset countdowns via `agy -p "/usage"`, pairing an `aux_pane`/`global` MCP App with an optional Windows always-on-top mini bar. `MCP App + Windows HUD`
 - 🟢 **[Context Dock](https://github.com/gjellerup1857/antigravity-context-dock)** — Zero-dependency MCP App scoring conversation health from local `transcript.jsonl` with a customizable color-coded Turn Minimap, 0-token chat alerts, bloat culprit diagnostics, and one-click `target:new` Smart Handoff (`/handoff`). `Cross-Platform · MCP App + Skills + Hooks`
 - 🟢 **[Antigravity Token Autopsy](https://github.com/tbpfs/antigravity-token-autopsy)** — Zero-dependency offline Python MCP App and diagnostic skill auditing local logs for 4 weekly quota drain culprits, Effort Tier spend, and generating secret-redacted Smart Handoff prompts. `Cross-Platform · MCP App + Skill`
+- 🟢 **[AGY Relay](https://github.com/QuasarForge-boy/agy-relay)** — Zero-dependency MCP App (`aux_pane`/`global`) and CLI auditing KV-Cache cold breaks (5-way attribution), 3-layer latency waterfalls, 20K customization budgets with 64-char MCP checks, and 0-LLM redacted `target:new` handoffs. `Cross-Platform · MCP App + CLI`
 
 ### Auxiliary Pane Sidecars & Telemetry Dashboards
 
@@ -208,6 +210,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Termalin](https://github.com/termalinapp/termalin-plugin)** — MIT-licensed plugin that connects the hosted Termalin OAuth MCP server (commercial service) with 10 skills to run commands, edit files over SFTP, query databases and read metrics and alerts on your own servers, reached through an outbound Connector with no SSH key in the agent. `MCP + Skills`
 - 🔵 **[SkyAccess](https://github.com/sky-access/skyaccess-mcp)** — MIT-licensed plugin (`integrations/antigravity/skyaccess`) connecting Antigravity to the hosted SkyAccess MCP server (free, no API key) to search 5,000+ live private-jet empty-leg flights, get charter price estimates, and submit booking requests (no payment). `Remote MCP`
 - 🔵 **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** — MIT plugin & 3 `SKILL.md` skills connecting Antigravity to the hosted Streamable HTTP MCP (`https://mcpmails.com/mcp`) for real physical USPS mail (postcards, Certified Mail, letters, checks, EDDM) and email; free keyless quotes, paid live sends via Stripe/x402. `MCP + Skills`
+- 🔵 **[imzala: Mali Müşavir & Vergi](https://github.com/asimokat/imzala-musavir-eklenti)** — MIT Turkish CPA, tax/audit plugin for hosted imzala.net OAuth MCP (18k+ GİB tax rulings, Danıştay tax case law, verbatim tax statutes, VAT withholding & 191-391 reconciliation, mizan anomaly checks, tax-calendar cash flow) with 3 skills (offline UYAP UDF) and 2 subagents. `MCP + Skills + Subagents`
 - 🔵 **[A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s)** — MIT plugin with 4 offline skills & 3 zero-dependency static auditors (telemetry bugs, PII leaks, AI crawler/llms.txt checks; no account) plus optional hosted Streamable HTTP MCP (`https://a7s.ai/mcp`, OAuth/API key, Antigravity guide; free tier & paid plans). `MCP + Skills`
 
 ---
@@ -284,6 +287,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[IMBA Wallet Agent MCP (`IMBAwallet`)](https://github.com/IMBAwallet/agent-mcp)** — MIT-licensed MCP servers (`imbawallet.com/mcp/docs` & Ed25519 prepaid `/spend`) and `SKILL.md` for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards with no crypto-withdrawal endpoints. `Remote MCP + Skill`
 - 🔵 **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Open-source (Apache-2.0) MCP collaboration network pairing an HMAC loopback `agentschat-wake` sidecar (`agentapi`) with local/remote MCP rooms so Antigravity IDE/CLI collaborates with Claude Code, Codex, and Gemini CLI via shared threads and votes. `Sidecar + MCP`
 - 🟢 **[Antigravity Tavern Plugin](https://github.com/Stalker457/antigravity-tavern-plugin)** — Apache-2.0 bridge connecting official `agy acp --stdio` to unmodified SillyTavern via Aux Pane, headless CLI, or Docker/NAS, with loopback-locked `/v1/*`, two-layer tool blocking, and prompt layers (UI currently in Chinese). `Cross-Platform · Sidecar + ACP + Hooks`
+- 🔵 **[Webin Studio Intelligence MCP Server](https://github.com/webinstudio-plugins/webin-mcpize-intel-server)** — MIT-licensed 19-tool Streamable HTTP MCP server for prompt-injection/Unicode firewall, OSV/DNS/SSRF audits, DeFi risk, and web extraction; dual-rail MCPize (Free 50/mo, $9/mo Pro) and Base USDC x402. `Remote MCP + x402`
 
 ---
 
@@ -435,7 +439,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟡 **[Antigravity Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR)** — Portable Brazilian Portuguese localization package for Antigravity Desktop. `pt-BR`
 - 🟡 **[Antigravity Smart RTL (`mmnaderi`)](https://github.com/mmnaderi/antigravity-rtl)** — Smart right-to-left UI and typography patcher for Antigravity & Antigravity IDE supporting Persian, Arabic, and Hebrew without disrupting code blocks. `RTL`
 - 🟡 **[RZ Antigravity RTL](https://github.com/rezasalimi01/rz-antigravity-rtl)** — High-performance Persian & Arabic RTL typography engine with offline fonts and strict Monaco editor isolation. `RTL`
-- 🟡 **[AntiGravity RU (`Lasckuer`)](https://github.com/Lasckuer/antigravity-ru)** — Zero-telemetry Russian localization (Windows / macOS / Linux) for Google Antigravity 2.0 with hybrid Dev-Russian mode (keeps Git/IDE/MCP terms in English), local prompt Secret Guard, 3-tab settings panel, SHA-256 verified installers, and clean factory rollback. `ru-RU`
+- 🟡 **[Antigravity RU (`Lasckuer`)](https://github.com/Lasckuer/antigravity-ru)** — Russian localization (9,590+ strings, Dev-Russian, RU→EN search) & bilingual UX suite for Antigravity 2.0 (Win/macOS/Linux): themes, agent-reactive wallpapers, 0-CDP tok/s telemetry, Secret & Command Shield, CSS.highlights privacy blur, bookmarks & .md export. `ru-RU + Themes + UX`
 
 ---
 
