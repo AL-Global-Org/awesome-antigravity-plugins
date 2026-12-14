@@ -84,6 +84,7 @@
 - 🟢 **[Android ADB (`android-adb-mcp`)](https://github.com/hokanosekai/android-adb-mcp)** — 加固版 Android ADB MCP 服务（35 项工具）与辅助面板 MCP App，支持 30fps `scrcpy` H.264/WebCodecs 实时投屏、键盘直输、UI 元素批注截图、实时 logcat 与 `PreToolUse` 安全钩子。`Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Video Annotator (`video-annotator`)](https://github.com/oldsixxiaolv/video-annotator)** — 零依赖右侧辅助栏逐帧视频审片工作台：支持逐帧画框/箭头批注、通过 MCP 发送 1:1 局部裁剪、4 帧动态条与像素 Diff 证据包，并本地分屏 A/B 对比 v1/v2 渲染成片。`Cross-Platform · Aux Pane Sidecar + MCP + Hooks + Skill`
 - 🟢 **[AGY Market (`agy-market`)](https://github.com/Yawanaika/agy-market)** — MIT 开源可视化社区插件市场与管理器：集成原生本地 MCP 服务、交互式 SEP-1865 MCP App 控制台、插件静态能力扫描、WebDAV/Gist 备份同步与中英双语 Web 展示站。`Cross-Platform · MCP App + MCP + Skill + Rules`
+- 🟢 **[agy-run（快捷命令）](https://github.com/pzpupu/agy-run)** — 零依赖侧边栏任务启动台，零配置自动识别 12+ 语言清单、JetBrains IDEA 与 VS Code 配置，支持双列 ANSI 日志、URL 探测、PGID 清理与 Agent 自动感知，空闲零 Token 开销。`Cross-Platform · Aux Pane Sidecar + Hook`
 
 ### 桌面界面套件与步骤交互增强
 

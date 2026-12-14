@@ -84,6 +84,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Android ADB (`android-adb-mcp`)](https://github.com/hokanosekai/android-adb-mcp)** — Hardened Android ADB MCP server (35 tools) and Auxiliary Pane MCP App with 30fps live `scrcpy` H.264/WebCodecs mirroring, direct keyboard typing, Figma-style UI element comments, live logcat, and a `PreToolUse` safety hook. `Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Video Annotator (`video-annotator`)](https://github.com/oldsixxiaolv/video-annotator)** — Zero-dependency frame-accurate video review workbench in the Auxiliary Pane: draw boxes/arrows on exact frames, send 1:1 ROI crops, 4-frame strips & pixel diffs via MCP, and A/B split-compare v1/v2 renders. `Cross-Platform · Aux Pane Sidecar + MCP + Hooks + Skill`
 - 🟢 **[AGY Market (`agy-market`)](https://github.com/Yawanaika/agy-market)** — MIT-licensed visual community plugin marketplace and manager combining a local MCP server, interactive SEP-1865 MCP App console, static capability scan, WebDAV/Gist backup sync, and bilingual Web Storefront. `Cross-Platform · MCP App + MCP + Skill + Rules`
+- 🟢 **[agy-run](https://github.com/pzpupu/agy-run)** — Zero-dependency Auxiliary Pane task launcher auto-discovering 12+ manifests (package.json, Makefile, pyproject.toml, Cargo.toml, go.mod, Maven/Gradle), JetBrains IDEA, and VS Code configs with ANSI logs, URL detection, PGID cleanup, and 0 idle tokens. `Cross-Platform · Aux Pane Sidecar + Hook`
 
 ### Interface Suites & Step Experience
 
