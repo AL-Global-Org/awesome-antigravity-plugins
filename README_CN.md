@@ -396,6 +396,7 @@
 - 🟢 **[Antigravity n8n Skills](https://github.com/WilkoMarketing/antigravity-n8n-skills)** — 专为 n8n 自动化工作流编排、节点参数配置与校验打造的 Antigravity 技能集。`n8n Skills`
 - 🟢 **[Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — 零依赖跨平台套件管理器（`suite.mjs`），集成 `/antigravity-suite`、`/memory-harness`、`/context-monitor`、`/cua-desktop`、`/github` 五大按需斜杠技能与四款运行时插件。 `跨平台 · 5 斜杠技能 + 4 插件套件`
 - 🟢 **[GameSkill (`gdfsdjj145`)](https://github.com/gdfsdjj145/awesome-game-skill)** — 33 套 MIT 游戏手感、3D 战斗与肉鸽工程 `SKILL.md` 技能及零依赖 ES 套件（含标准 `plugin.json`，原生适配 `agy`），配 28 个 60fps 在线对比实验台。`33 Skills + plugin.json`
+- 🟢 **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — MIT 开源的 Obsidian 第二大脑，在 `.agents/skills/` 与 `.agents/rules/cog.md` 中提供 49 个 `SKILL.md` 技能和 10 个子代理，覆盖灵感速记、会议纪要、人脉档案与可选的闭环验证流程，数据以 Markdown 存于 Git。`49 Skills + 10 Agents`
 
 ---
 
