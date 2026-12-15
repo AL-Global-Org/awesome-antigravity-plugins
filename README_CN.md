@@ -215,6 +215,7 @@
 - 🔵 **[imzala: Mali Müşavir & Vergi](https://github.com/asimokat/imzala-musavir-eklenti)** — MIT 土耳其财税会计与审计插件：OAuth 接入 imzala.net MCP（1.8 万+ GİB 税务裁定、最高行政法院税务判例、税法原文、增值税代扣与 191-391 对账、试算表异常检测、税历现金流预测），含 3 技能（离线 UYAP UDF）与 2 子代理。`MCP + Skills + Subagents`
 - 🔵 **[A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s)** — MIT 插件含 4 项离线技能与 3 个零依赖静态审计脚本（排查埋点、PII 泄露与 AI 爬虫/llms.txt，免账号无联网），并支持通过 `mcp_config.json` 接入托管 Streamable HTTP MCP（`https://a7s.ai/mcp`，OAuth/API Key，含免费层与付费方案）。`MCP + Skills`
 - 🔵 **[Hermes Labs Evidence Review](https://github.com/hermes-labs-ai/.github/tree/main/plugins/evidence-review-antigravity)**（[源码仓库](https://github.com/hermes-labs-ai/.github)） — MIT 许可插件，位于 `plugins/evidence-review-antigravity`，提供四项只读 MCP 工具，用于衡量评测覆盖率、计算缺少评测结果时通过率的上下界，并检查故障简报是否具备评审所需证据。托管 MCP 服务无需账号或 API 密钥。`Remote MCP`
+- 🔵 **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — CC-BY-4.0 医疗健康套件：含 5 项临床与营养 `SKILL.md` 技能、免鉴权 Streamable HTTP MCP（`https://healthvietnam.com/mcp`，5 项工具覆盖 8 种语言）、16 个 WHO 亚太临床计算器与 15 语种健康目录。`Remote MCP + Skills`
 
 ---
 
