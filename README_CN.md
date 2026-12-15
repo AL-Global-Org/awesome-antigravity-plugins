@@ -180,6 +180,7 @@
 - 🟢 **[Agent Primitives (`ap`)](https://github.com/xgbtxy/ap)** — 纯 Rust MIT CLI 与 39 工具 MCP（`v2.117.0`，`io.github.xgbtxy/ap`）：10 语言 AST、跨合约 CEI 审计、PQC CBOM、FTS5 日志压缩、50 槽 WAL Undo 与 IPI/CRA 扫描。`Rust · Hooks + MCP + Skills + Rules + CLI`
 - 🟢 **[Horon](https://github.com/Dataojitori/horon)** — 本地图谱记忆与钩子运行时（CLI / Desktop / IDE，也支持其他编码 Agent）：Agent 用 Python CLI 记下经验并挂到钩子事件上，事件发生时自动提醒，或在工具执行前拦截。`Python · Hooks + MCP + Skills + CLI`
 - 🟢 **[Ora](https://github.com/gjellerup1857/antigravity-ora)** — 零原生依赖纯 Node.js ESM 插件，整合双代码/特性图谱 k-hop 切片、19 类密钥脱敏 CaptureOnce 日志防火墙、中英 BM25 跨代理追踪、证据门禁 DAG 编排与零 CDN 控制面板。`Cross-Platform · MCP App + Skill + Hooks`
+- 🔵 **[AGY Multi-Session Kit](https://github.com/hippo0913/agy-multi-session-kit)** — 零依赖 Python 标准库 + Zsh（MIT）多会话并发套件：提供目录隔离启动器 `agyr`、基于 CDP `targetId` 的 Chrome MCP 标签归属护栏代理、桌面键鼠互斥锁与 6 色终端状态灯。`Linux · MCP Proxy + CLI + Statusline`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 
