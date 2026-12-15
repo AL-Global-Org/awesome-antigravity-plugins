@@ -397,6 +397,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Antigravity n8n Skills](https://github.com/WilkoMarketing/antigravity-n8n-skills)** — Specialized Antigravity skills for n8n workflow design, node configuration, and schema validation. `n8n Skills`
 - 🟢 **[Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — Zero-dependency suite CLI (`suite.mjs`) bundling 5 on-demand `/slash` skills (`/antigravity-suite`, `/memory-harness`, `/context-monitor`, `/cua-desktop`, `/github`) and 4 plugins for memory, cache telemetry, background CUA, and GitHub guardrails. `Cross-Platform · 5 Skills + 4 Plugins`
 - 🟢 **[GameSkill (`gdfsdjj145`)](https://github.com/gdfsdjj145/awesome-game-skill)** — 33 MIT game-feel, 3D combat, and roguelike `SKILL.md` skills plus zero-dependency ES module kits (`plugin.json` + `.agents/skills/`), paired with 28 live 60fps browser sandboxes. `33 Skills + plugin.json`
+- 🟢 **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — MIT Obsidian second brain with 49 `SKILL.md` skills and 10 agents in `.agents/skills/` plus `.agents/rules/cog.md`, covering braindumps, meeting notes, a people CRM, and an opt-in closed-loop verification harness, stored as Markdown in Git. `49 Skills + 10 Agents`
 
 ---
 
