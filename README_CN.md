@@ -180,6 +180,7 @@
 - 🟢 **[Agent Primitives (`ap`)](https://github.com/xgbtxy/ap)** — 纯 Rust MIT CLI 与 39 工具 MCP（`v2.117.0`，`io.github.xgbtxy/ap`）：10 语言 AST、跨合约 CEI 审计、PQC CBOM、FTS5 日志压缩、50 槽 WAL Undo 与 IPI/CRA 扫描。`Rust · Hooks + MCP + Skills + Rules + CLI`
 - 🟢 **[Horon](https://github.com/Dataojitori/horon)** — 本地图谱记忆与钩子运行时（CLI / Desktop / IDE，也支持其他编码 Agent）：Agent 用 Python CLI 记下经验并挂到钩子事件上，事件发生时自动提醒，或在工具执行前拦截。`Python · Hooks + MCP + Skills + CLI`
 - 🟢 **[Ora](https://github.com/gjellerup1857/antigravity-ora)** — 零原生依赖纯 Node.js ESM 插件，整合双代码/特性图谱 k-hop 切片、19 类密钥脱敏 CaptureOnce 日志防火墙、中英 BM25 跨代理追踪、证据门禁 DAG 编排与零 CDN 控制面板。`Cross-Platform · MCP App + Skill + Hooks`
+- 🔵 **[AGY Multi-Session Kit](https://github.com/hippo0913/agy-multi-session-kit)** — 零依赖 Python 标准库 + Zsh（MIT）多会话并发套件：提供目录隔离启动器 `agyr`、基于 CDP `targetId` 的 Chrome MCP 标签归属护栏代理、桌面键鼠互斥锁与 6 色终端状态灯。`Linux · MCP Proxy + CLI + Statusline`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 
@@ -195,6 +196,7 @@
 - 🟢 **[NotebookLM via Antigravity](https://github.com/MarcosNahuel/antigravity-plugin-cc)** — 借助 `agy` 实现本地版 NotebookLM：支持文件夹级文档摘要、相关性索引、带引用的综合问答、音视频转写与 HTML 研究报告导出。`Research Workflow`
 - 🔵 **[imzala](https://github.com/asimokat/imzala-eklenti)** — MIT 开源土耳其判例与法规深度检索插件：通过 OAuth 接入托管版 imzala.net MCP（26 个工具，覆盖 1,160 万+ 裁判文书、引文逐字核验、双向引证图谱与 19 模式法务/税务精算），含 3 项技能（离线导出 UYAP UDF）与 2 个子代理。`MCP + Skills + Subagents`
 - 🟢 **[Code Atlas](https://github.com/gurodino/code-atlas)** — 零依赖 `Apache-2.0` 代码架构分析插件，支持生成 `<agent-embed>` 交互式 HTML5 依赖图谱、循环依赖检测、反向 BFS 变更爆炸半径评估、导览卡片与架构健康度评分。`Skills + Subagent + CLI`
+- 🟢 **[APT (Antigravity Project Threads)](https://github.com/agy-plugins/APT)** — 零依赖 MIT 并行工程套件（Antigravity 2.0 Desktop）：以总控 Coordinator 派发隔离 Git Worktree、只读与评审线程，支持 Antigravity / Codex / Claude 引擎、待决策看板、内联预览与分层记忆。`Aux Pane Sidecar + MCP + Hooks + Skill`
 
 ### 云原生运维与常驻个人智能体助手
 
@@ -212,6 +214,7 @@
 - 🔵 **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** — MIT 插件及 3 项技能，连接远程 Streamable HTTP MCP（`https://mcpmails.com/mcp`），支持实体 USPS 邮件（明信片、挂号回执、平信、支票、EDDM）与邮件；查价免费免密钥，实际邮寄按件走 Stripe/x402。`MCP + Skills`
 - 🔵 **[imzala: Mali Müşavir & Vergi](https://github.com/asimokat/imzala-musavir-eklenti)** — MIT 土耳其财税会计与审计插件：OAuth 接入 imzala.net MCP（1.8 万+ GİB 税务裁定、最高行政法院税务判例、税法原文、增值税代扣与 191-391 对账、试算表异常检测、税历现金流预测），含 3 技能（离线 UYAP UDF）与 2 子代理。`MCP + Skills + Subagents`
 - 🔵 **[A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s)** — MIT 插件含 4 项离线技能与 3 个零依赖静态审计脚本（排查埋点、PII 泄露与 AI 爬虫/llms.txt，免账号无联网），并支持通过 `mcp_config.json` 接入托管 Streamable HTTP MCP（`https://a7s.ai/mcp`，OAuth/API Key，含免费层与付费方案）。`MCP + Skills`
+- 🔵 **[Hermes Labs Evidence Review](https://github.com/hermes-labs-ai/.github/tree/main/plugins/evidence-review-antigravity)**（[源码仓库](https://github.com/hermes-labs-ai/.github)） — MIT 许可插件，位于 `plugins/evidence-review-antigravity`，提供四项只读 MCP 工具，用于衡量评测覆盖率、计算缺少评测结果时通过率的上下界，并检查故障简报是否具备评审所需证据。托管 MCP 服务无需账号或 API 密钥。`Remote MCP`
 - 🔵 **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — CC-BY-4.0 医疗健康套件：含 5 项临床与营养 `SKILL.md` 技能、免鉴权 Streamable HTTP MCP（`https://healthvietnam.com/mcp`，5 项工具覆盖 8 种语言）、16 个 WHO 亚太临床计算器与 15 语种健康目录。`Remote MCP + Skills`
 
 ---
@@ -223,6 +226,7 @@
 - 🛡️ **[GDM Robotics Plugin](https://github.com/google-deepmind/robotics-antigravity-plugin)** — Google DeepMind 官方开源机器人插件，涵盖 3D 感知、无碰撞运动规划、视觉伺服、MuJoCo 仿真与真机部署（Sim2Real）。`Official · Skills + Sidecar`
 - 🟢 **[Open Robotics Plugin](https://github.com/eust-w/open-robotics-plugin)** — 基于 DeepMind 官方机器人套件演进的跨智能体开源适配版（`Apache-2.0`），将 MuJoCo 仿真、3D 感知、运动规划与 Sim2Real 技能及面板打通至 Antigravity、Claude Code、Codex 与 Cursor。`Skills + Sidecar`
 - 🟢 **[ultrafast](https://github.com/ultrafastmov/ultrafast)** — 开源（MIT/Apache-2.0）GPU 视频引擎与 `agy` 插件：将视频编写为 JSON 文档，通过 20 个本地 MCP 工具审阅联系表与精确帧、排查文字裁切重叠，并基于 Vulkan / Metal 导出 MP4、ProRes、WebM 或 GIF。`MCP + Skill`
+- 🔵 **[Kavel Prompt Workbench](https://github.com/CodeByJJ/kavel-prompt-workbench)** — 零依赖 MIT 四层 AI 视频分镜提示词编译器、帧数预算 CLI、`SKILL.md` 与浏览器工作台，对接 Kavel 托管 Streamable HTTP MCP（`https://www.kavel.ai/api/mcp`）。`MCP + Skill`
 - 🔵 **[Google Stitch Plugin](https://github.com/AndrewMason7/stitch-plugin)** — 面向 Google Stitch 的开源（`Apache-2.0`）UI/UX 原型设计插件：集成 18 个 MCP 工具、17 项设计转代码（Design-to-Code）技能与 `@google/design.md` 设计令牌合成引擎。`MCP + Skills + Subagents`
 - 🟢 **[Antigravity Flow](https://github.com/WeZZard/antigravity-flow)** — 基于 Antigravity 内置浏览器驱动 Google Flow 视频与创意生成工作流的插件。`Browser + Skill`
 - 🔵 **[Computer Use AGY](https://github.com/Jayanyixing/computer-use-agy)** — 基于 MIT 协议开源的 macOS Computer Use MCP 服务与 Antigravity 桌面操控插件。`macOS · MCP + Skill`
@@ -397,6 +401,7 @@
 - 🟢 **[Antigravity n8n Skills](https://github.com/WilkoMarketing/antigravity-n8n-skills)** — 专为 n8n 自动化工作流编排、节点参数配置与校验打造的 Antigravity 技能集。`n8n Skills`
 - 🟢 **[Antigravity Plugins & Skills Suite](https://github.com/antigravity-plugins/antigravity-plugins)** — 零依赖跨平台套件管理器（`suite.mjs`），集成 `/antigravity-suite`、`/memory-harness`、`/context-monitor`、`/cua-desktop`、`/github` 五大按需斜杠技能与四款运行时插件。 `跨平台 · 5 斜杠技能 + 4 插件套件`
 - 🟢 **[GameSkill (`gdfsdjj145`)](https://github.com/gdfsdjj145/awesome-game-skill)** — 33 套 MIT 游戏手感、3D 战斗与肉鸽工程 `SKILL.md` 技能及零依赖 ES 套件（含标准 `plugin.json`，原生适配 `agy`），配 28 个 60fps 在线对比实验台。`33 Skills + plugin.json`
+- 🟢 **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — MIT 开源的 Obsidian 第二大脑，在 `.agents/skills/` 与 `.agents/rules/cog.md` 中提供 49 个 `SKILL.md` 技能和 10 个子代理，覆盖灵感速记、会议纪要、人脉档案与可选的闭环验证流程，数据以 Markdown 存于 Git。`49 Skills + 10 Agents`
 
 ---
 
