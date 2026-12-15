@@ -196,6 +196,7 @@
 - 🟢 **[NotebookLM via Antigravity](https://github.com/MarcosNahuel/antigravity-plugin-cc)** — 借助 `agy` 实现本地版 NotebookLM：支持文件夹级文档摘要、相关性索引、带引用的综合问答、音视频转写与 HTML 研究报告导出。`Research Workflow`
 - 🔵 **[imzala](https://github.com/asimokat/imzala-eklenti)** — MIT 开源土耳其判例与法规深度检索插件：通过 OAuth 接入托管版 imzala.net MCP（26 个工具，覆盖 1,160 万+ 裁判文书、引文逐字核验、双向引证图谱与 19 模式法务/税务精算），含 3 项技能（离线导出 UYAP UDF）与 2 个子代理。`MCP + Skills + Subagents`
 - 🟢 **[Code Atlas](https://github.com/gurodino/code-atlas)** — 零依赖 `Apache-2.0` 代码架构分析插件，支持生成 `<agent-embed>` 交互式 HTML5 依赖图谱、循环依赖检测、反向 BFS 变更爆炸半径评估、导览卡片与架构健康度评分。`Skills + Subagent + CLI`
+- 🟢 **[APT (Antigravity Project Threads)](https://github.com/agy-plugins/APT)** — 零依赖 MIT 并行工程套件（Antigravity 2.0 Desktop）：以总控 Coordinator 派发隔离 Git Worktree、只读与评审线程，支持 Antigravity / Codex / Claude 引擎、待决策看板、内联预览与分层记忆。`Aux Pane Sidecar + MCP + Hooks + Skill`
 
 ### 云原生运维与常驻个人智能体助手
 

@@ -196,6 +196,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[NotebookLM via Antigravity](https://github.com/MarcosNahuel/antigravity-plugin-cc)** — Turns local document folders into per-doc summaries, relevance indexes, cited syntheses, audio/video transcripts, and HTML research reports via `agy`. `Research Workflow`
 - 🔵 **[imzala](https://github.com/asimokat/imzala-eklenti)** — MIT-licensed Turkish legal research plugin connecting the hosted imzala.net OAuth MCP server (26 tools across 11.6M+ decisions, verbatim quote/citation audits, citation graphs, and 19-mode legal/tax math) with 3 skills (offline UYAP UDF export) and 2 subagents. `MCP + Skills + Subagents`
 - 🟢 **[Code Atlas](https://github.com/gurodino/code-atlas)** — Zero-dependency `Apache-2.0` codebase intelligence plugin generating interactive `<agent-embed>` HTML5 dependency graphs, PageRank hubs, Tarjan cycle checks, reverse-BFS PR blast-radius radars, slide code tours, and `A+`–`F` architecture scorecards. `Skills + Subagent + CLI`
+- 🟢 **[APT (Antigravity Project Threads)](https://github.com/agy-plugins/APT)** — Zero-dependency MIT parallel workspace for Antigravity 2.0 Desktop: a Coordinator dispatches isolated Git worktree, read-only, and review threads across Antigravity, Codex CLI, and Claude Code with Pending Decisions, inline preview, and layered memory. `Aux Pane Sidecar + MCP + Hooks + Skill`
 
 ### Cloud, SRE & Personal Agent Assistants
 
