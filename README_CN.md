@@ -216,6 +216,7 @@
 - 🔵 **[A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s)** — MIT 插件含 4 项离线技能与 3 个零依赖静态审计脚本（排查埋点、PII 泄露与 AI 爬虫/llms.txt，免账号无联网），并支持通过 `mcp_config.json` 接入托管 Streamable HTTP MCP（`https://a7s.ai/mcp`，OAuth/API Key，含免费层与付费方案）。`MCP + Skills`
 - 🔵 **[Hermes Labs Evidence Review](https://github.com/hermes-labs-ai/.github/tree/main/plugins/evidence-review-antigravity)**（[源码仓库](https://github.com/hermes-labs-ai/.github)） — MIT 许可插件，位于 `plugins/evidence-review-antigravity`，提供四项只读 MCP 工具，用于衡量评测覆盖率、计算缺少评测结果时通过率的上下界，并检查故障简报是否具备评审所需证据。托管 MCP 服务无需账号或 API 密钥。`Remote MCP`
 - 🔵 **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — CC-BY-4.0 医疗健康套件：含 5 项临床与营养 `SKILL.md` 技能、免鉴权 Streamable HTTP MCP（`https://healthvietnam.com/mcp`，5 项工具覆盖 8 种语言）、16 个 WHO 亚太临床计算器与 15 语种健康目录。`Remote MCP + Skills`
+- 🔵 **[Equibles](https://equibles.com/docs/mcp/antigravity)**（[源码仓库](https://github.com/daniel3303/stock-market-mcp-server)） — 托管 Equibles MCP 的 Antigravity 接入指南与 MIT `SKILL.md`（商业服务，OAuth 或 API Key，免费版每日 100 次请求）：SEC 文件、财务报表、13F 持仓、内部人交易、财报电话会文字稿与股价。`Remote MCP + Skill`
 
 ---
 
