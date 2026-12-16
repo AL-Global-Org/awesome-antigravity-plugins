@@ -62,6 +62,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 
 ### Auxiliary Pane Workbenches & MCP Apps
 
+- 🟢 **[AgentGraph](https://github.com/makerY666/AgentGraph)** — Resume work across Antigravity chats with a local task graph. The side panel shows blocked dependencies and verification evidence, with live progress cards in chat. `MCP App + Skill`
 - 🟢 **[Postman Studio (`agy-postman`)](https://github.com/biTQ-m/agy-postman)** — Zero-dependency visual HTTP, REST & SSE API workbench inside the Auxiliary Pane with a zero-CORS local Node proxy, DNS/TLS/TTFB waterfall, live `transcript.jsonl` endpoint sniffer, Postman v2.1 import/export, and concurrency benchmarking. `Aux Pane Sidecar + Skill`
 - 🟢 **[Antigravity Sidecar Studio](https://github.com/burnerous/antigravity-sidecar-studio)** — Three-in-one Auxiliary Pane workspace combining a project file tree, offline high-fidelity Word/Excel/PPT/PDF preview & editing, text-selection quoting to AI, and a read-only trajectory viewer. `Aux Pane Sidecar`
 - 🟢 **[Split Workbench (`antigravity-split-workbench`)](https://github.com/RZRZ-Q/antigravity-split-workbench)** — Smart BSP auto-splitting Auxiliary Pane workbench uniting workspace files, live localhost/HTML previews, interactive Python PTY terminals, and session artifacts with per-pane colors and Quote-to-chat actions. `macOS / Linux · Aux Pane Sidecar`
