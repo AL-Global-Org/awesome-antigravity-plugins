@@ -219,6 +219,7 @@
 - 🔵 **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — CC-BY-4.0 医疗健康套件：含 5 项临床与营养 `SKILL.md` 技能、免鉴权 Streamable HTTP MCP（`https://healthvietnam.com/mcp`，5 项工具覆盖 8 种语言）、16 个 WHO 亚太临床计算器与 15 语种健康目录。`Remote MCP + Skills`
 - 🔵 **[Equibles](https://equibles.com/docs/mcp/antigravity)**（[源码仓库](https://github.com/daniel3303/stock-market-mcp-server)） — 托管 Equibles MCP 的 Antigravity 接入指南与 MIT `SKILL.md`（商业服务，OAuth 或 API Key，免费版每日 100 次请求）：SEC 文件、财务报表、13F 持仓、内部人交易、财报电话会文字稿与股价。`Remote MCP + Skill`
 - 🔵 **[Rush](https://github.com/phnx-labs/rush-mcp/tree/main/plugins/rush-cloud)**（[源码仓库](https://github.com/phnx-labs/rush-mcp)） — MIT 许可的插件（位于 `plugins/rush-cloud`），接入托管的 Rush MCP 服务（OAuth 或 API key；商业服务），附带 6 个技能：把任务交给云端智能体并取回 PR、报告、文件或答案，并行运行多个任务，保存可复用的智能体。`MCP + Skills`
+- 🔵 **[SeedTopic MCP](https://seedtopic.com/api-docs#mcp)**（[源码仓库](https://github.com/Pocketaigc/seedtopic-mcp)） — MIT 零依赖 Python 3.10+ stdio MCP 服务（v0.1.1，含非 root Dockerfile 与 Antigravity 配置生成），封装 SeedTopic API v1 共 7 项工具：免费版规与风险预检、幂等 Reddit 发帖/评论/楼主回复（商业 API Key）。`Local MCP · Python/Docker`
 
 ---
 
