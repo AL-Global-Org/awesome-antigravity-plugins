@@ -89,6 +89,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Colab Studio (`colab-studio`)](https://colab.isdou.dev/)** ([Repo](https://github.com/isdou/colab-studio)) — No-code Google Colab GPU workbench with multi-account CU pooling, 18 built-in AI workflows (MiniMax-H3, ComfyUI, faster-whisper, F5-TTS, Demucs, SDXL-Turbo, Qwen2.5), detached auto-stop watchdog, and 0 chat token spend. `macOS · MCP App + Skill + Rules`
 - 🟢 **[Article Studio (`article-studio`)](https://article.isdou.dev/)** ([Repo](https://github.com/isdou/article-studio)) — Zero-dependency split-pane writing canvas MCP App with double-click inline editing, highlight micro-diff review, session-isolated snapshots, bilingual toggle, and WeChat/X/Markdown export. `Cross-Platform · MCP App + Skill + Rules`
 - 🔵 **[Worktree Cleaner (`worktree-cleaner`)](https://worktree.isdou.dev/)** ([Repo](https://github.com/isdou/WorktreeCleaner)) — Native macOS 14+ Liquid Glass Git worktree inspector & safe cleaner for Codex, Claude Code, Cursor & Trae with lsof process locks, .env backup, cache slimming, Trash-first undo, and an MCP App panel. `macOS · Swift App + MCP App + Skill`
+- 🟢 **[AGY Stickers (`agy-stickers`)](https://github.com/Vort3x-k/agy-stickers)** — Local-first bilingual (EN/ZH) personal meme & sticker MCP App with 0-image-token instant hooks, 16-in-1 filmstrip vision tagging (no extra API key), 4-stage pixel dedup, and optional desktop inline picker. `Cross-Platform · MCP App + Hook + Skill`
 
 ### Interface Suites & Step Experience
 
