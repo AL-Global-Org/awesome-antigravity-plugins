@@ -87,6 +87,8 @@
 - 🟢 **[AGY Market (`agy-market`)](https://github.com/Yawanaika/agy-market)** — MIT 开源可视化社区插件市场与管理器：集成原生本地 MCP 服务、交互式 SEP-1865 MCP App 控制台、插件静态能力扫描、WebDAV/Gist 备份同步与中英双语 Web 展示站。`Cross-Platform · MCP App + MCP + Skill + Rules`
 - 🟢 **[agy-run（快捷命令）](https://github.com/pzpupu/agy-run)** — 零依赖侧边栏任务启动台，零配置自动识别 12+ 语言清单、JetBrains IDEA 与 VS Code 配置，支持双列 ANSI 日志、URL 探测、PGID 清理与 Agent 自动感知，空闲零 Token 开销。`Cross-Platform · Aux Pane Sidecar + Hook`
 - 🔵 **[Colab Studio (`colab-studio`)](https://colab.isdou.dev/)**（[源码仓库](https://github.com/isdou/colab-studio)） — 零代码 Google Colab 云端 GPU 创作工作台：多账号算力点聚合切换、18 个内置 AI 场景（MiniMax-H3、ComfyUI、faster-whisper、F5-TTS、Demucs、SDXL-Turbo、Qwen2.5）、独立防忘关看门狗与零对话额度消耗。`macOS · MCP App + Skill + Rules`
+- 🟢 **[Article Studio (`article-studio`)](https://article.isdou.dev/)**（[源码仓库](https://github.com/isdou/article-studio)） — 零依赖左聊右活页纸写作 MCP App，支持双击原地改字、划线批注绿底微 Diff 验收、Session 级版本快照、双语切换与公众号/X/Markdown 导出。`Cross-Platform · MCP App + Skill + Rules`
+- 🔵 **[Worktree Cleaner (`worktree-cleaner`)](https://worktree.isdou.dev/)**（[源码仓库](https://github.com/isdou/WorktreeCleaner)） — 原生 macOS 14+ Liquid Glass Git worktree 巡检与安全清理工具（含 MCP App），覆盖 Codex/Claude Code/Cursor/Trae，带 lsof 进程锁、.env 备份、缓存瘦身与废纸篓撤销。`macOS · Swift App + MCP App + Skill`
 
 ### 桌面界面套件与步骤交互增强
 
@@ -185,6 +187,7 @@
 - 🟢 **[Ora](https://github.com/gjellerup1857/antigravity-ora)** — 零原生依赖纯 Node.js ESM 插件，整合双代码/特性图谱 k-hop 切片、19 类密钥脱敏 CaptureOnce 日志防火墙、中英 BM25 跨代理追踪、证据门禁 DAG 编排与零 CDN 控制面板。`Cross-Platform · MCP App + Skill + Hooks`
 - 🔵 **[AGY Multi-Session Kit](https://github.com/hippo0913/agy-multi-session-kit)** — 零依赖 Python 标准库 + Zsh（MIT）多会话并发套件：提供目录隔离启动器 `agyr`、基于 CDP `targetId` 的 Chrome MCP 标签归属护栏代理、桌面键鼠互斥锁与 6 色终端状态灯。`Linux · MCP Proxy + CLI + Statusline`
 - 🟢 **[ECX](https://github.com/saksham10arora-dotcom/everything-claude-codex)** — MIT 许可的跨 Agent 共享记忆：`SessionStart` 钩子把最新的 Claude Code 与 Codex 对话及未读 Agent 邮件交给 `agy`，在其他 Agent 中开始的工作无需重新解释即可继续。`Python · Hooks`
+- 🟢 **[Branch Keeper (`branch-keeper`)](https://branch.isdou.dev/)**（[源码仓库](https://github.com/isdou/branch-keeper)） — 零依赖本地 SQLite MCP 服务（遵循 IPP 协议），经人工显式确认保存暂缓产品决策分支、重访触发条件与下一步问题，支持新会话无损恢复。`Cross-Platform · MCP + Skill`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 
@@ -280,6 +283,7 @@
 - 🟢 **[Claude Code Sessions (`cc-socks-mcp`)](https://github.com/hokanosekai/cc-socks-mcp)** — 零依赖 Python 标准库 MCP 服务，通过原生 `cc-socks` Unix 套接字桥接活跃 Claude Code 终端与无头 `claude -p` 子代理，附带 SSE 自动唤醒侧栏（`ui/message`）与 `wait-inbox` 监听。`macOS / Linux · MCP App + MCP + Skill`
 - 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — 零依赖 MIT 多智能体协作与本地 `stdio` MCP 服务，连接 Claude Code、OpenAI Codex、GitHub Copilot CLI、Gemini CLI、Ollama 与 API 密钥（OpenRouter、DeepSeek、Groq），支持只读交叉审查与并行对比。`MCP + Skill + Rules`
 - 🟢 **[Claude Code Compatibility (`antigravity-cc-compat`)](https://github.com/hokanosekai/antigravity-cc-compat)** — 通过原生生命周期钩子自动发现并注入 Claude Code 项目指令（`CLAUDE.md`、`CLAUDE.local.md`、`.claude/CLAUDE.md` 及路径匹配规则 `.claude/rules/`）到 Antigravity 会话中。`Cross-Platform · Hooks + Skill + Rules`
+- 🟢 **[Codeck (`codeck`)](https://codeck.isdou.dev/)**（[源码仓库](https://github.com/isdou/codeck)） — Codex 优先的多模型编排与上下文接力 MCP 服务及技能，按需显式调用 Gemini、Claude、Kimi、Grok 与 Antigravity，内置本地 SQLite 归档与长任务接力。`Cross-Platform · MCP + Skill + CLI`
 
 ### ACP / MCP 服务端与外部宿主接入
 
@@ -413,6 +417,7 @@
 - 🟢 **[GameSkill (`gdfsdjj145`)](https://github.com/gdfsdjj145/awesome-game-skill)** — 33 套 MIT 游戏手感、3D 战斗与肉鸽工程 `SKILL.md` 技能及零依赖 ES 套件（含标准 `plugin.json`，原生适配 `agy`），配 28 个 60fps 在线对比实验台。`33 Skills + plugin.json`
 - 🟢 **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — MIT 开源的 Obsidian 第二大脑，在 `.agents/skills/` 与 `.agents/rules/cog.md` 中提供 49 个 `SKILL.md` 技能和 10 个子代理，覆盖灵感速记、会议纪要、人脉档案与可选的闭环验证流程，数据以 Markdown 存于 Git。`49 Skills + 10 Agents`
 - 🟢 **[unslop](https://github.com/seira-14/unslop)** — 面向 Google Antigravity 的去 AI 味技能：人味文风、界面设计、代码克制与诚实推理，附零依赖审计 CLI、英文与印尼文文风配置及 Antigravity 安装脚本。`SKILL.md + 审计 CLI`
+- 🟢 **[UI Audit Board (`ui-audit-board`)](https://audit.isdou.dev/)**（[源码仓库](https://github.com/isdou/ui-audit-board)） — 零依赖 Python 3 离线交互审阅画布与 Agent Skill，支持截图打点标号、修前/参照/方案/修后四维对照、JSON 决策回传与实拍验收门禁。`Cross-Platform · SKILL.md + Offline HTML`
 
 ---
 

@@ -87,6 +87,8 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[AGY Market (`agy-market`)](https://github.com/Yawanaika/agy-market)** — MIT-licensed visual community plugin marketplace and manager combining a local MCP server, interactive SEP-1865 MCP App console, static capability scan, WebDAV/Gist backup sync, and bilingual Web Storefront. `Cross-Platform · MCP App + MCP + Skill + Rules`
 - 🟢 **[agy-run](https://github.com/pzpupu/agy-run)** — Zero-dependency Auxiliary Pane task launcher auto-discovering 12+ manifests (package.json, Makefile, pyproject.toml, Cargo.toml, go.mod, Maven/Gradle), JetBrains IDEA, and VS Code configs with ANSI logs, URL detection, PGID cleanup, and 0 idle tokens. `Cross-Platform · Aux Pane Sidecar + Hook`
 - 🔵 **[Colab Studio (`colab-studio`)](https://colab.isdou.dev/)** ([Repo](https://github.com/isdou/colab-studio)) — No-code Google Colab GPU workbench with multi-account CU pooling, 18 built-in AI workflows (MiniMax-H3, ComfyUI, faster-whisper, F5-TTS, Demucs, SDXL-Turbo, Qwen2.5), detached auto-stop watchdog, and 0 chat token spend. `macOS · MCP App + Skill + Rules`
+- 🟢 **[Article Studio (`article-studio`)](https://article.isdou.dev/)** ([Repo](https://github.com/isdou/article-studio)) — Zero-dependency split-pane writing canvas MCP App with double-click inline editing, highlight micro-diff review, session-isolated snapshots, bilingual toggle, and WeChat/X/Markdown export. `Cross-Platform · MCP App + Skill + Rules`
+- 🔵 **[Worktree Cleaner (`worktree-cleaner`)](https://worktree.isdou.dev/)** ([Repo](https://github.com/isdou/WorktreeCleaner)) — Native macOS 14+ Liquid Glass Git worktree inspector & safe cleaner for Codex, Claude Code, Cursor & Trae with lsof process locks, .env backup, cache slimming, Trash-first undo, and an MCP App panel. `macOS · Swift App + MCP App + Skill`
 
 ### Interface Suites & Step Experience
 
@@ -185,6 +187,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Ora](https://github.com/gjellerup1857/antigravity-ora)** — Pure Node.js ESM plugin combining dual k-hop code/feature graphs, a CaptureOnce log firewall with 19-class secret redaction, bilingual BM25 cross-subagent traces, an evidence-gated DAG autopilot, and a 0-CDN MCP App panel. `Cross-Platform · MCP App + Skill + Hooks`
 - 🔵 **[AGY Multi-Session Kit](https://github.com/hippo0913/agy-multi-session-kit)** — Zero-dependency Python stdlib & Zsh MIT toolkit for parallel `agy` CLI sessions: directory-scoped `agyr` launcher, CDP tab-ownership Chrome MCP guardrail proxy, desktop input mutex lease, and 6-color terminal statusline. `Linux · MCP Proxy + CLI + Statusline`
 - 🟢 **[ECX](https://github.com/saksham10arora-dotcom/everything-claude-codex)** — MIT-licensed shared memory across Antigravity, Claude Code and Codex: a `SessionStart` hook in `~/.gemini/config/hooks.json` hands `agy` the newest Claude Code and Codex turns plus its unread agent mail, so work started in another agent continues without re-explaining. `Python · Hooks`
+- 🟢 **[Branch Keeper (`branch-keeper`)](https://branch.isdou.dev/)** ([Repo](https://github.com/isdou/branch-keeper)) — Zero-dependency local SQLite MCP server (IPP compliant) that preserves deferred product decision branches with explicit human confirmation, revisit triggers, and clean resume prompts. `Cross-Platform · MCP + Skill`
 
 ### Spec-Driven Workflows, Swarm & Deep Research
 
@@ -280,6 +283,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Claude Code Sessions (`cc-socks-mcp`)](https://github.com/hokanosekai/cc-socks-mcp)** — Zero-dependency Python stdlib MCP server bridging live Claude Code terminals over native `cc-socks` peer Unix sockets and headless `claude -p` subagents, with an Auto-wake MCP App side panel (`ui/message` SSE push) and a `wait-inbox` watcher. `macOS / Linux · MCP App + MCP + Skill`
 - 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — Zero-dependency MIT multi-agent workflow & `stdio` MCP server bridging local Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI, Ollama & API keys (OpenRouter, DeepSeek, Groq) for read-only cross-review & comparison. `MCP + Skill + Rules`
 - 🟢 **[Claude Code Compatibility (`antigravity-cc-compat`)](https://github.com/hokanosekai/antigravity-cc-compat)** — Automatically discovers and injects Claude Code project instructions (`CLAUDE.md`, `CLAUDE.local.md`, `.claude/CLAUDE.md`, and path-gated `.claude/rules/` Markdown files) into Antigravity sessions via native lifecycle hooks. `Cross-Platform · Hooks + Skill + Rules`
+- 🟢 **[Codeck (`codeck`)](https://codeck.isdou.dev/)** ([Repo](https://github.com/isdou/codeck)) — Codex-first multi-model orchestration & context handoff MCP server + skill for explicitly delegating tasks to Gemini, Claude, Kimi, Grok & Antigravity with a local SQLite archive and resumable runs. `Cross-Platform · MCP + Skill + CLI`
 
 ### ACP / MCP Servers & External Harness Providers
 
@@ -413,6 +417,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[GameSkill (`gdfsdjj145`)](https://github.com/gdfsdjj145/awesome-game-skill)** — 33 MIT game-feel, 3D combat, and roguelike `SKILL.md` skills plus zero-dependency ES module kits (`plugin.json` + `.agents/skills/`), paired with 28 live 60fps browser sandboxes. `33 Skills + plugin.json`
 - 🟢 **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — MIT Obsidian second brain with 49 `SKILL.md` skills and 10 agents in `.agents/skills/` plus `.agents/rules/cog.md`, covering braindumps, meeting notes, a people CRM, and an opt-in closed-loop verification harness, stored as Markdown in Git. `49 Skills + 10 Agents`
 - 🟢 **[unslop](https://github.com/seira-14/unslop)** — One anti-slop `SKILL.md` suite for human prose, UI craft, code discipline and honest reasoning, with a dependency-free audit CLI, English and Indonesian prose profiles, and an Antigravity install script. `SKILL.md + Audit CLI`
+- 🟢 **[UI Audit Board (`ui-audit-board`)](https://audit.isdou.dev/)** ([Repo](https://github.com/isdou/ui-audit-board)) — Zero-dependency Python 3 offline HTML canvas & Agent Skill for screenshot-based AI UI audits, 4-column design diffs, pin annotations, JSON feedback export, and post-fix screenshot verification gates. `Cross-Platform · SKILL.md + Offline HTML`
 
 ---
 
