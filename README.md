@@ -307,6 +307,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Webin Studio Intelligence MCP Server](https://github.com/webinstudio-plugins/webin-mcpize-intel-server)** — MIT-licensed 19-tool Streamable HTTP MCP server for prompt-injection/Unicode firewall, OSV/DNS/SSRF audits, DeFi risk, and web extraction; dual-rail MCPize (Free 50/mo, $9/mo Pro) and Base USDC x402. `Remote MCP + x402`
 - 🔵 **[USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp)** — Zero-API-key MIT plugin, `SKILL.md`, and Streamable HTTP/stdio MCP (`https://mcpmails.com/mcp/physical`, 17 tools) for USPS letters ($2.49), Handwritten Letters ($5.99), Certified Mail ($12.99), postcards ($1.99), and EDDM drops via Stripe or Base USDC x402. `Remote MCP + Skill + x402`
 - 🔵 **[PackOpt Remote MCP](https://github.com/bittee/packopt-mcp)** — Zero-auth Streamable HTTP MCP server (`https://packopt.xyz/mcp`, 8 tools, Official Registry `xyz.packopt/packopt`) for 3D bin packing, 2027 UPS/FedEx DIM-weight quotes, pallet Ti-Hi, Zebra ZPL slips, and EU PPWR Art. 24 empty-space audits. `Remote MCP`
+- 🔵 **[GiftAnalyzer](https://github.com/theguysaccount/giftanalyzer-mcp)** — MIT plugin, `SKILL.md`, and Streamable HTTP MCP (`https://giftanalyzer.com/mcp`, 8 tools) analyzing public social profiles to curate real gifts across eBay, Etsy, Amazon, and Open Library (5 free + 3 paid AI tools via Stripe $9+ or Base USDC). `Remote MCP + Skill + x402`
 
 ---
 

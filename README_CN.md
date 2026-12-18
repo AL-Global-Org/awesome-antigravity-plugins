@@ -307,6 +307,7 @@
 - 🔵 **[Webin Studio Intelligence MCP Server](https://github.com/webinstudio-plugins/webin-mcpize-intel-server)** — MIT 开源 19 工具 Streamable HTTP MCP 服务端，涵盖提示注入与 Unicode 防火墙、OSV/DNS/SSRF 安全审计、DeFi 风险及网页提取，支持 MCPize（免费 50 次/月、$9/月 Pro）与 Base USDC x402 双轨结算。`Remote MCP + x402`
 - 🔵 **[USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp)** — 免 API Key 的 MIT 插件与远程/本地 MCP（`https://mcpmails.com/mcp/physical`，17 工具），发 USPS 平信($2.49)、手写信($5.99)、挂号回执($12.99)、明信片($1.99)与 EDDM，走 Stripe/x402 结算。`Remote MCP + Skill + x402`
 - 🔵 **[PackOpt Remote MCP](https://github.com/bittee/packopt-mcp)** — 免鉴权 Streamable HTTP 远程 MCP（`https://packopt.xyz/mcp`，8 工具，官方注册 `xyz.packopt/packopt`），支持 3D 装箱、2027 UPS/FedEx 材积费率、托盘 Ti-Hi、Zebra ZPL 面单及欧盟 PPWR 第 24 条空隙率审计。`Remote MCP`
+- 🔵 **[GiftAnalyzer](https://github.com/theguysaccount/giftanalyzer-mcp)** — MIT 插件、`SKILL.md` 与远程 MCP（`https://giftanalyzer.com/mcp`，8 工具）：分析社交主页，从 eBay/Etsy/Amazon/Open Library 精选礼物（5 免费 + 3 付费 AI，Stripe $9+ 或 USDC）。`Remote MCP + Skill + x402`
 
 ---
 
