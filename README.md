@@ -188,6 +188,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[AGY Multi-Session Kit](https://github.com/hippo0913/agy-multi-session-kit)** — Zero-dependency Python stdlib & Zsh MIT toolkit for parallel `agy` CLI sessions: directory-scoped `agyr` launcher, CDP tab-ownership Chrome MCP guardrail proxy, desktop input mutex lease, and 6-color terminal statusline. `Linux · MCP Proxy + CLI + Statusline`
 - 🟢 **[ECX](https://github.com/saksham10arora-dotcom/everything-claude-codex)** — MIT-licensed shared memory across Antigravity, Claude Code and Codex: a `SessionStart` hook in `~/.gemini/config/hooks.json` hands `agy` the newest Claude Code and Codex turns plus its unread agent mail, so work started in another agent continues without re-explaining. `Python · Hooks`
 - 🟢 **[Branch Keeper (`branch-keeper`)](https://branch.isdou.dev/)** ([Repo](https://github.com/isdou/branch-keeper)) — Zero-dependency local SQLite MCP server (IPP compliant) that preserves deferred product decision branches with explicit human confirmation, revisit triggers, and clean resume prompts. `Cross-Platform · MCP + Skill`
+- 🔵 **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud/tree/main/plugins/antigravity)** — Cloud memory plugin for Antigravity: recalls memories saved in Claude Code, Codex, Cursor and other Agents, across computers and new sessions, via MCP and lifecycle hooks. `MCP + Hooks + Rules`
 
 ### Spec-Driven Workflows, Swarm & Deep Research
 
