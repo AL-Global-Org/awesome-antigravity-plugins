@@ -188,6 +188,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[AGY Multi-Session Kit](https://github.com/hippo0913/agy-multi-session-kit)** — Zero-dependency Python stdlib & Zsh MIT toolkit for parallel `agy` CLI sessions: directory-scoped `agyr` launcher, CDP tab-ownership Chrome MCP guardrail proxy, desktop input mutex lease, and 6-color terminal statusline. `Linux · MCP Proxy + CLI + Statusline`
 - 🟢 **[ECX](https://github.com/saksham10arora-dotcom/everything-claude-codex)** — MIT-licensed shared memory across Antigravity, Claude Code and Codex: a `SessionStart` hook in `~/.gemini/config/hooks.json` hands `agy` the newest Claude Code and Codex turns plus its unread agent mail, so work started in another agent continues without re-explaining. `Python · Hooks`
 - 🟢 **[Branch Keeper (`branch-keeper`)](https://branch.isdou.dev/)** ([Repo](https://github.com/isdou/branch-keeper)) — Zero-dependency local SQLite MCP server (IPP compliant) that preserves deferred product decision branches with explicit human confirmation, revisit triggers, and clean resume prompts. `Cross-Platform · MCP + Skill`
+- 🟢 **[chill](https://github.com/yerass11/chill)** — Build queue for parallel agents on iOS and Android projects: `PreToolUse`/`PostToolUse` hooks on `run_command` make xcodebuild and Gradle wait for a free slot so the machine stays cool, and give each simulator or emulator to one build. `macOS · Linux · Hooks + CLI`
 
 ### Spec-Driven Workflows, Swarm & Deep Research
 
