@@ -67,6 +67,7 @@
 - 🟢 **[Antigravity Sidecar Studio](https://github.com/burnerous/antigravity-sidecar-studio)** — 三合一侧边栏增强插件：集成工作区文件树、Word / Excel / PPT / PDF 离线高保真预览与编辑、划词引用联动 AI 及只读对话轨迹查看器。`Aux Pane Sidecar`
 - 🟢 **[Split Workbench (`antigravity-split-workbench`)](https://github.com/RZRZ-Q/antigravity-split-workbench)** — 智能 BSP 自动分屏的右侧辅助栏工作台，同屏组合文件浏览器、本地网页实时预览、交互式 Python PTY 终端与会话产物，支持分屏主题色与划词引用发回对话。`macOS / Linux · Aux Pane Sidecar`
 - 🟢 **[Antigravity Doc Preview](https://github.com/Cl-Ask47/antigravity-doc-preview)** — 在 Antigravity 侧边栏与内联聊天中直接预览 PDF、Word、PowerPoint 和 Excel 文档。`Aux Pane Sidecar`
+- 🟢 **[QuickDoc (`antigravity-quickdoc`)](https://github.com/hzltt9178/antigravity-quickdoc)** — 纯离线跨项目辅助栏文档查看与编辑插件，支持 Word/PPT/Excel/PDF/Markdown/代码/媒体预览与原位无损保存，含大纲抽屉、查找替换、Ctrl+Click 跳转及多段引用直发对话。`Cross-Platform · Aux Pane Sidecar + Rules`
 - 🟢 **[Antigravity Inline Editor](https://github.com/mustafaakben/antigravity-inline-editor)** — 为 Antigravity 桌面端提供带自动保存、查找替换、批注与引用功能的内联编辑标签页。`Aux Pane Sidecar`
 - 🔵 **[Agy Bookmarks (`agy-bookmarks`)](https://github.com/LNPANDY/agy-bookmarks)** — 零外部依赖的会话内消息书签与跨长历史跳转插件：支持为提问或回复添加备注与五色标签，内置分片加载与防漂移滚动锁，实时同步悬浮抽屉与右侧辅助栏并支持导出 Markdown/JSON。`Aux Pane Sidecar + Desktop UI`
 - 🟢 **[Finder Explorer (`finder-explorer`)](https://github.com/jinxingtaire/finder-explorer)** — 零外部依赖的 macOS 原生 MCP App 插件，提供对话内联文件卡片与右侧 `aux_pane` 目录浏览器，支持双击调用访达（`open -R`）定位工作区或 `.gemini` 产物文件。`macOS · MCP App + Rules`
