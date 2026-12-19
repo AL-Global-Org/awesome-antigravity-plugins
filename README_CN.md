@@ -65,6 +65,8 @@
 
 - 🟢 **[AgentGraph](https://github.com/makerY666/AgentGraph)** — 在本地侧面板沿依赖图定位挡住里程碑的前置任务，查看每项交付的验收证据。对话内进度卡随任务更新。 `MCP App + Skill`
 - 🔵 **[AGY SSH](https://github.com/richuff/agy-ssh)** — 面向 Antigravity 的 SSH 服务器管理插件，支持持久化 Shell 会话、侧边栏面板 UI 与 MCP 工具，用于远程命令执行与会话管理。`Aux Pane Sidecar + MCP + Skill`
+- 🟢 **[Codebase City 3D](https://github.com/richuff/codebase-city)** — 可交互 3D 代码城市 MCP App 插件：将本地仓库可视化为城市街区（文件夹）、代码行数摩天大楼（文件）与发光引用光缆。`MCP App + Skill`
+- 🟢 **[AGY DB](https://github.com/richuff/agy-db)** — 面向 Antigravity 的多数据库查看器插件，支持 SQLite、MySQL、PostgreSQL、MongoDB 与 Redis，提供浅玻璃侧边栏面板与 MCP 工具。`Aux Pane Sidecar + MCP + Skill`
 - 🟢 **[Postman Studio (`agy-postman`)](https://github.com/biTQ-m/agy-postman)** — 右侧辅助栏零依赖 HTTP / REST / SSE 接口调试工作台，内置零 CORS 本地 Node 代理、DNS/TLS/TTFB 耗时瀑布图、`transcript.jsonl` 接口自动嗅探、Postman v2.1 导入导出与并发压测。`Aux Pane Sidecar + Skill`
 - 🟢 **[Antigravity Sidecar Studio](https://github.com/burnerous/antigravity-sidecar-studio)** — 三合一侧边栏增强插件：集成工作区文件树、Word / Excel / PPT / PDF 离线高保真预览与编辑、划词引用联动 AI 及只读对话轨迹查看器。`Aux Pane Sidecar`
 - 🟢 **[Split Workbench (`antigravity-split-workbench`)](https://github.com/RZRZ-Q/antigravity-split-workbench)** — 智能 BSP 自动分屏的右侧辅助栏工作台，同屏组合文件浏览器、本地网页实时预览、交互式 Python PTY 终端与会话产物，支持分屏主题色与划词引用发回对话。`macOS / Linux · Aux Pane Sidecar`
