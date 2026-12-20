@@ -253,6 +253,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use)** — Real-Chrome CDP wrapper (63-to-21 tools) using `existing-profile` cookies, auto `semantic_v2` snapshot compaction, 4-lane router, tab-scoped Win32 border, and URL/domain guardrails. `Cross-Platform · MCP + Hooks + Skill`
 - 🔵 **[Tellscreen](https://github.com/FlicLabs/tellscreen-mcp)** — MIT plugin & `SKILL.md` connecting Antigravity to the hosted Streamable HTTP MCP (`https://tellscreen.com/mcp`) to turn screen recordings (`.mov`/`.mp4`/`.webm`), Loom videos, and bug repros into numbered change lists with transcripts and screenshots. `MCP + Skills`
 - 🟢 **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen's `Apache-2.0` framework for writing videos as HTML, CSS and JavaScript and rendering them to MP4 locally with headless Chrome and FFmpeg. Skills install for Antigravity with `npx skills add heygen-com/hyperframes`; the usage note is opt-out. `Cross-Platform · Skills + CLI`
+- 🔵 **[HaryAI](https://github.com/haryai-com/plugins)** — `MIT` plugin with two skills that make images, videos and audio (Seedance, Kling, Nano Banana, GPT-Image, Seed Audio) and send batches of chat-model work through HaryAI's API on your key, quoting each job's price and asking before it spends. `Skills`
 
 ---
 
