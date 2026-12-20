@@ -188,6 +188,7 @@
 - 🔵 **[AGY Multi-Session Kit](https://github.com/hippo0913/agy-multi-session-kit)** — 零依赖 Python 标准库 + Zsh（MIT）多会话并发套件：提供目录隔离启动器 `agyr`、基于 CDP `targetId` 的 Chrome MCP 标签归属护栏代理、桌面键鼠互斥锁与 6 色终端状态灯。`Linux · MCP Proxy + CLI + Statusline`
 - 🟢 **[ECX](https://github.com/saksham10arora-dotcom/everything-claude-codex)** — MIT 许可的跨 Agent 共享记忆：`SessionStart` 钩子把最新的 Claude Code 与 Codex 对话及未读 Agent 邮件交给 `agy`，在其他 Agent 中开始的工作无需重新解释即可继续。`Python · Hooks`
 - 🟢 **[Branch Keeper (`branch-keeper`)](https://branch.isdou.dev/)**（[源码仓库](https://github.com/isdou/branch-keeper)） — 零依赖本地 SQLite MCP 服务（遵循 IPP 协议），经人工显式确认保存暂缓产品决策分支、重访触发条件与下一步问题，支持新会话无损恢复。`Cross-Platform · MCP + Skill`
+- 🟢 **[Claude Note](https://github.com/crimeacs/claude-note)** — 供 Antigravity、Claude Code、Codex 与 OpenCode 共用的本地 Markdown 记忆循环（`MIT`）：通过 Hooks 在提问前召回笔记并在命令失败时检索修复方案（本地 QMD 混合检索），默认本地 fail-closed 出站策略。`macOS · Linux · Hooks + CLI`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 
