@@ -434,7 +434,7 @@
 - 🟡 **[Antigravity Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR)** — 巴西葡萄牙语桌面端本地化语言包。`pt-BR`
 - 🟡 **[Antigravity Smart RTL (`mmnaderi`)](https://github.com/mmnaderi/antigravity-rtl)** — 面向 Antigravity 与 IDE 的智能从右向左（波斯语 / 阿拉伯语 / 希伯来语）排版补丁，确保英文与代码块保持原样。`RTL`
 - 🟡 **[RZ Antigravity RTL](https://github.com/rezasalimi01/rz-antigravity-rtl)** — 高性能从右向左（波斯语 / 阿拉伯语）排版引擎，严格隔离 Monaco 代码编辑器区域。`RTL`
-- 🟡 **[Antigravity RU (`Lasckuer`)](https://github.com/Lasckuer/antigravity-ru)** — Antigravity 2.0 俄语本地化（9,590+ 词条、Dev-Russian、RU→EN 搜索）与双语 UX 套件（Win/macOS/Linux）：玻璃主题、代理状态动态壁纸、0-CDP tok/s 遥测、密钥/命令防护、隐私遮罩、书签与 .md 导出。`ru-RU + Themes + UX`
+- 🟡 **[Antigravity Multi-Language (`Lasckuer`)](https://github.com/Lasckuer/antigravity-multi-language)** — Antigravity 2.0 19 语离线本地化（141K+ 词条，含简繁中文）与原生设置页集成套件（Win/macOS/Linux）：顶部 0-CDP 上下文驾驶舱与 KV 缓存倒计时、30 天热力图、7 套昼夜主题与动态壁纸、小地图、代码预览及密钥/命令防护。`19 Locales + UX`
 
 ---
 
