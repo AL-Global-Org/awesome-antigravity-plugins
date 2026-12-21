@@ -90,6 +90,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Article Studio (`article-studio`)](https://article.isdou.dev/)** ([Repo](https://github.com/isdou/article-studio)) — Zero-dependency split-pane writing canvas MCP App with double-click inline editing, highlight micro-diff review, session-isolated snapshots, bilingual toggle, and WeChat/X/Markdown export. `Cross-Platform · MCP App + Skill + Rules`
 - 🔵 **[Worktree Cleaner (`worktree-cleaner`)](https://worktree.isdou.dev/)** ([Repo](https://github.com/isdou/WorktreeCleaner)) — Native macOS 14+ Liquid Glass Git worktree inspector & safe cleaner for Codex, Claude Code, Cursor & Trae with lsof process locks, .env backup, cache slimming, Trash-first undo, and an MCP App panel. `macOS · Swift App + MCP App + Skill`
 - 🔵 **[AGY Stickers (`agy-stickers`)](https://github.com/Vort3x-k/agy-stickers)** — Local bilingual meme & GIF chat MCP App: AI auto-replies with your memes (0 image tokens) while you reply via Alt+E or type-to-suggest, with folder drag-drop, 4-stage pixel dedup, 4x4 PNG vision tagging, and opt-in Sidecar+CDP / ASAR UI. `Cross-Platform · MCP App + Hook + Skill`
+- 🟢 **[Skill Hub (`agy-skill-hub`)](https://github.com/my199511/agy-skill-hub)** — Read-only `global` + `aux_pane` MCP App inventorying installed vs. active skills and `/` commands across plugins, global, project, and built-in scopes, with 80+ bilingual guides, full `SKILL.md` & token preview, and chat attach/send actions. `Cross-Platform · MCP App + Skill`
 
 ### Interface Suites & Step Experience
 
