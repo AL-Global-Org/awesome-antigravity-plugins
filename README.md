@@ -453,7 +453,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Antigravity Codex Theme (`nkjDSLcvanv`)](https://github.com/nkjDSLcvanv/antigravity-codex-theme)** — Modular 34-component desktop enhancement plugin (zero bundle modification) injecting Codex light/dark themes, 1,900+ Chinese strings, embedded settings, and 4-state quota indicators. `Theme + zh-CN`
 - 🔵 **[Chuanban Theme & Font Patch (`Anarcadia`)](https://github.com/Anarcadia/chuanban-antigravity-theme-patch)** — Non-invasive runtime CDP UI beautification, warm-paper color presets, 3-tier typography (Sarasa / Anthropic), and partial Chinese localization guided by an interactive Skill. `Theme + Skill`
 - 🟡 **[Antigravity Themes](https://github.com/materialwebunofficial/antigravity-themes)** — Custom UI color themes for the Antigravity Desktop app. `Themes`
-- 🔵 **[Antigravity Isdou Theme (`isdou`)](https://github.com/isdou/antigravity-isdou-theme)** — Zero-patch runtime CDP UI overhaul for Antigravity Desktop (`macOS` / `Windows` / `Linux`) with light/dark themes, Simplified Chinese localization, dual 5h/weekly quota HUD, UI asset library, and skill token auditor. `Theme + zh-CN + HUD`
+- 🔵 **[Antigravity Isdou Theme (`isdou`)](https://theme.isdou.dev/?ref=awesome)** ([Repo](https://github.com/isdou/antigravity-isdou-theme)) — Zero-patch runtime CDP UI overhaul for Antigravity Desktop (`macOS` / `Windows` / `Linux`) with light/dark themes, Simplified Chinese localization, dual 5h/weekly quota HUD, UI asset library, and skill token auditor. `Theme + zh-CN + HUD`
 
 ### Language Packs & RTL Layout
 
