@@ -202,6 +202,7 @@
 - 🔵 **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud/tree/main/plugins/antigravity)** — Antigravity 云端记忆插件：通过 MCP 和生命周期 Hook，召回在 Claude Code、Codex、Cursor 等 Agent 里存下的记忆，换电脑、开新会话也能接着用。`MCP + Hooks + Rules`
 - 🟢 **[chill](https://github.com/yerass11/chill)** — 面向并行智能体的 iOS / Android 构建队列：通过 `run_command` 的 `PreToolUse`/`PostToolUse` 钩子让 xcodebuild、Gradle 排队等待空闲名额，避免电脑过热，并让每个模拟器同一时间只服务一个构建。`macOS · Linux · Hooks + CLI`
 - 🟢 **[Claude Note](https://github.com/crimeacs/claude-note)** — 供 Antigravity、Claude Code、Codex 与 OpenCode 共用的本地 Markdown 记忆循环（`MIT`）：通过 Hooks 在提问前召回笔记并在命令失败时检索修复方案（本地 QMD 混合检索），默认本地 fail-closed 出站策略。`macOS · Linux · Hooks + CLI`
+- 🟢 **[Antigravity Rail](https://github.com/Lynn-zy/antigravity-rail)** — 零依赖 Agent 行为护栏插件：结合动态 `AGENTS.md`、三个 fail-open Hook 与侧边栏面板，提供分段写入档位、先回话与途中汇报（含可点击文件链接）及 9 种非拉丁脚本工具摘要语言匹配。`Cross-Platform · Aux Pane Sidecar + Hooks + Rules`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 

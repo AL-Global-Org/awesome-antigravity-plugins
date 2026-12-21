@@ -202,6 +202,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud/tree/main/plugins/antigravity)** — Cloud memory plugin for Antigravity: recalls memories saved in Claude Code, Codex, Cursor and other Agents, across computers and new sessions, via MCP and lifecycle hooks. `MCP + Hooks + Rules`
 - 🟢 **[chill](https://github.com/yerass11/chill)** — Build queue for parallel agents on iOS and Android projects: `PreToolUse`/`PostToolUse` hooks on `run_command` make xcodebuild and Gradle wait for a free slot so the machine stays cool, and give each simulator or emulator to one build. `macOS · Linux · Hooks + CLI`
 - 🟢 **[Claude Note](https://github.com/crimeacs/claude-note)** — Local-first Markdown memory loop shared by Antigravity, Claude Code, Codex, and OpenCode (`MIT`): hooks recall notes before prompts and on failed commands via local QMD hybrid search, with fail-closed egress and session dreaming. `macOS · Linux · Hooks + CLI`
+- 🟢 **[Antigravity Rail](https://github.com/Lynn-zy/antigravity-rail)** — Zero-dependency agent guardrails pairing dynamic `AGENTS.md` rules, fail-open hooks, and an Aux Pane panel for chunked writes (300/500/700 presets), opening & progress replies with file links, and user-language tool summaries. `Cross-Platform · Aux Pane Sidecar + Hooks + Rules`
 
 ### Spec-Driven Workflows, Swarm & Deep Research
 
