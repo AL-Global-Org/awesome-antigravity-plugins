@@ -58,6 +58,7 @@
 - 🟡 **[Antigravity Pet](https://github.com/Wlaeg/antigravity-pet)** — 零第三方运行时依赖的 Windows & macOS 原生像素桌面宠物插件，内置 8 款动画角色（含 Android Bugdroid 与 Flutter Dash）、实时 Agent 状态气泡与点击互动。`Windows / macOS · Desktop Companion`
 - 🔵 **[Atom](https://github.com/Arnav8452/atom)** — 零第三方运行时依赖的像素吉祥物插件：驻留在 Antigravity 2.0 输入栏与 `agy` CLI 状态栏中，随 Agent 状态切换 19 种动画、情绪与五款皮肤，并支持按配额休眠唤醒。`Cross-Platform · Hooks + CLI statusLine`
 - 🔵 **[Gemini-chan Pet](https://github.com/richuff/gemini-pet)** — 驻留输入框上沿的 8 帧 Q 版 Gemini娘桌宠，含坐姿垂脚、提起摆荡与重力落下物理、实时五小时/周额度气泡，以及冬雪冰封/春樱/夏草/秋叶四季边框与框内飘雪特效。`Cross-Platform · Sidecar + CDP`
+- 🟢 **[Mist Lake（澄湖青岚） (`antigravity-pet-theme`)](https://github.com/bevis7781/antigravity-pet-theme)** — 零注入手绘水彩明暗双主题（WCAG AA）与 60fps WebGL 输入框桌宠：白昼山雀与暗夜猫头鹰通过官方 Hooks、Sidecar 与只读 UIA 同步进度，附可选 MCP App 时间轴，零 CDP 与改包。`Windows · Sidecar + Hooks + MCP App`
 - 🔵 **[Voice Mic](https://github.com/PrySky-Labs/gemini-voice-mic)** — 零外部依赖（`MIT`）支持 100+ 语言的语音听写与音频转写插件、CLI 及 `stdio` MCP 服务，自动注入工作区安全文件名提升代码术语识别率，支持去口误精简模式与一键英文翻译。`Plugin + MCP + IDE Extension`
 - 🟢 **[AGYTaskChime (`task-chime`)](https://github.com/UnC1ear/AGYTaskChime)** — 零上下文占用的原生生命周期 Hook 提示音与桌面通知插件，内置 4 套纯 Node.js 合成 WAV 主题，区分任务完成、报错超限与提问等待，支持耗时阈值、fullyIdle 防误报、单对话静音与 doctor 诊断 CLI。 `Cross-Platform · Hooks + CLI`
 - 🟢 **[Warcraft Research Complete (`warcraft-research-complete`)](https://github.com/timail/warcraft-research-complete)** — 零后台进程的 `Stop` 生命周期 Hook 语音提示插件：默认开启巴别塔模式（每轮结束在 7 种语言共 30 条经 SHA-256 校验的魔兽争霸 III 完成语音中随机播放），支持自定义语言池与 `/warcraft-sound`。`Cross-Platform · Hooks + Skill`
