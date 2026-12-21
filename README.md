@@ -275,6 +275,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen's `Apache-2.0` framework for writing videos as HTML, CSS and JavaScript and rendering them to MP4 locally with headless Chrome and FFmpeg. Skills install for Antigravity with `npx skills add heygen-com/hyperframes`; the usage note is opt-out. `Cross-Platform · Skills + CLI`
 - 🔵 **[HaryAI](https://github.com/haryai-com/plugins)** — `MIT` plugin with two skills that make images, videos and audio (Seedance, Kling, Nano Banana, GPT-Image, Seed Audio) and send batches of chat-model work through HaryAI's API on your key, quoting each job's price and asking before it spends. `Skills`
 - 🔵 **[Shuffle](https://github.com/cherry-nft/shuffle-mcp)** — Declarative `MIT` plugin connecting Antigravity via OAuth to Shuffle's hosted MCP server (`app.addshuffle.com`) to turn photos into videos, review captions, and cross-post approved content to Instagram, TikTok, and YouTube. `Hosted MCP`
+- 🔵 **[Clyde Ad Toolkit](https://github.com/sands321/clyde-ad-toolkit)** — MIT Antigravity plugin and 3 skills connecting hosted Apify MCP servers to turn public video ads into storyboard contact sheets and audit landing pages for CTA visibility, tracking pixels, and runtime errors (pay-per-event on Apify). `MCP + Skills`
 
 ---
 
