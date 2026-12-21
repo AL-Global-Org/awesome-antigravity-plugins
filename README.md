@@ -97,6 +97,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[AGY Stickers (`agy-stickers`)](https://github.com/Vort3x-k/agy-stickers)** — Local bilingual meme & GIF chat MCP App: AI auto-replies with your memes (0 image tokens) while you reply via Alt+E or type-to-suggest, with folder drag-drop, 4-stage pixel dedup, 4x4 PNG vision tagging, and opt-in Sidecar+CDP / ASAR UI. `Cross-Platform · MCP App + Hook + Skill`
 - 🟢 **[Skill Hub (`agy-skill-hub`)](https://github.com/my199511/agy-skill-hub)** — Read-only `global` + `aux_pane` MCP App inventorying installed vs. active skills and `/` commands across plugins, global, project, and built-in scopes, with 80+ bilingual guides, full `SKILL.md` & token preview, and chat attach/send actions. `Cross-Platform · MCP App + Skill`
 - 🟢 **[Patchboard](https://github.com/omm-prog/Patchboard)** — Zero-runtime-dependency local PR-style Git diff and hunk review workbench in the Auxiliary Pane: unified/split views, inline file:line comments with drift checks, safe hunk stage/revert, and one-click send back to chat. `Cross-Platform · MCP App + Skill`
+- 🟢 **[Git Graph (`antigravity-git-worktree`)](https://github.com/Lynn-zy/antigravity-git-worktree)** — Zero-dependency VS Code-style Source Control and inline SVG Commit Graph in the Auxiliary Pane: auto-follows the active chat's Git worktree via `workspace-change` and `fs.watch`, with staging, commit, sync, commit details, and native `fileView`. `Cross-Platform · Aux Pane Sidecar`
 
 ### Interface Suites & Step Experience
 
