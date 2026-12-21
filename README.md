@@ -207,6 +207,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Claude Note](https://github.com/crimeacs/claude-note)** — Local-first Markdown memory loop shared by Antigravity, Claude Code, Codex, and OpenCode (`MIT`): hooks recall notes before prompts and on failed commands via local QMD hybrid search, with fail-closed egress and session dreaming. `macOS · Linux · Hooks + CLI`
 - 🟢 **[Antigravity Rail](https://github.com/Lynn-zy/antigravity-rail)** — Zero-dependency agent guardrails pairing dynamic `AGENTS.md` rules, fail-open hooks, and an Aux Pane panel for chunked writes (300/500/700 presets), opening & progress replies with file links, and user-language tool summaries. `Cross-Platform · Aux Pane Sidecar + Hooks + Rules`
 - 🟢 **[outfold](https://github.com/pohorg43/outfold)** — Zero-dependency Node.js ESM tool-output compressor for Antigravity, OpenCode, Pi, and Claude Code: structurally compacts CLI, log, and MCP outputs in reversible `lossless` or `smart` modes with file-I/O immutability and optional RTK cascade. `Cross-Platform · Hooks + CLI`
+- 🟢 **[TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/antigravity)** — Local doctor that reads agy, App and IDE transcripts to name the prompts that cost the most, why, and what to change, with no model call; opt-in saver hooks add a resume guard after cache-expiring breaks and a spend cap. `Cross-Platform · Hooks + Skills`
 
 ### Spec-Driven Workflows, Swarm & Deep Research
 

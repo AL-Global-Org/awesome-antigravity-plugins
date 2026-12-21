@@ -207,6 +207,7 @@
 - 🟢 **[Claude Note](https://github.com/crimeacs/claude-note)** — 供 Antigravity、Claude Code、Codex 与 OpenCode 共用的本地 Markdown 记忆循环（`MIT`）：通过 Hooks 在提问前召回笔记并在命令失败时检索修复方案（本地 QMD 混合检索），默认本地 fail-closed 出站策略。`macOS · Linux · Hooks + CLI`
 - 🟢 **[Antigravity Rail](https://github.com/Lynn-zy/antigravity-rail)** — 零依赖 Agent 行为护栏插件：结合动态 `AGENTS.md`、三个 fail-open Hook 与侧边栏面板，提供分段写入档位、先回话与途中汇报（含可点击文件链接）及 9 种非拉丁脚本工具摘要语言匹配。`Cross-Platform · Aux Pane Sidecar + Hooks + Rules`
 - 🟢 **[outfold](https://github.com/pohorg43/outfold)** — 面向 Antigravity、OpenCode、Pi 与 Claude Code 的零依赖 Node.js ESM 工具输出压缩插件：按结构压缩终端、日志与 MCP 输出，支持可逆 `lossless` / `smart` 模式、文件读写免疫与可选 RTK 级联。`Cross-Platform · Hooks + CLI`
+- 🟢 **[TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/antigravity)** — 本地诊断插件：读取 agy、App 与 IDE 的会话记录，按 token 消耗列出排名靠前的提示、原因与改进方法，无需调用模型；可选省流 Hooks 在缓存过期后的首条消息前提醒，并支持花费上限。`Cross-Platform · Hooks + Skills`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 
