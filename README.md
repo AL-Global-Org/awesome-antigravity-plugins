@@ -474,6 +474,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟡 **[Antigravity Themes](https://github.com/materialwebunofficial/antigravity-themes)** — Custom UI color themes for the Antigravity Desktop app. `Themes`
 - 🔵 **[Antigravity Isdou Theme (`isdou`)](https://theme.isdou.dev/?ref=awesome)** ([Repo](https://github.com/isdou/antigravity-isdou-theme)) — Zero-patch runtime CDP UI overhaul for Antigravity Desktop (`macOS` / `Windows` / `Linux`) with light/dark themes, Simplified Chinese localization, dual 5h/weekly quota HUD, UI asset library, and skill token auditor. `Theme + zh-CN + HUD`
 - 🟢 **[Antigravity Spacetime](https://github.com/dellanio/antigravity-spacetime)** — Dark animated cosmic theme: curved cyan-to-violet spacetime funnel, vortices, glowing particles and drifting asteroids as animated SVG wallpapers for Home and Chat, with reduced-motion support. `Theme Plugin · MIT`
+- 🟢 **[Clyde Antigravity Themes](https://clydetools.com/antigravity-themes/?ref=awesome-agy)** ([Repo](https://github.com/sands321/clyde-antigravity-themes)) — Four MIT-licensed native WCAG AA themes (Warm Paper Day/Night, Kyoto Rain, Abyssal Biolume) with CSS-animated SVG Home, Chat, and chatColumn wallpapers for Antigravity v2.42+ and CLI v1.6.1+, plus an optional paid Pro pack. `Theme Plugin · MIT`
 
 ### Language Packs & RTL Layout
 
