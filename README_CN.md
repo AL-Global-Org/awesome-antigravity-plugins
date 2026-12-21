@@ -158,6 +158,7 @@
 - 🟢 **[AGY Context Dashboard](https://github.com/wycocoyu/agy-context-dashboard)** — 实时展示 Antigravity 上下文窗口、Token 消耗、缓存命中率与额度状态的仪表盘插件。`Sidecar`
 - 🟢 **[Antigravity Desktop Context](https://github.com/dimitr-io/antigravity-desktop-context)** — 面向 Antigravity 2.0 桌面端的实时 `/context` 侧边栏透视面板。`Aux Pane Sidecar`
 - 🟢 **[Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence)** — 本地上下文窗口监控：10 类 Token 拆分、缓存命中率与未命中原因、自学习压缩阈值、会话成本与配额、4 标签页 `agy` TUI，以及可选护栏 Hooks，默认遥测零额外 LLM Token。`Aux Pane Sidecar + CLI statusLine + IDE Extension`
+- 🟢 **[Ostrakon](https://github.com/ostrakon-app/antigravity-plugin)** — 通过生命周期钩子将会话、轮次、工具、MCP、子代理与技能事件（含 Token 计数与成本估算）发送到你自托管的 Ostrakon 服务器用于看板；未配置 API 地址与密钥前不发送任何数据。`Hooks + Skill`
 
 ### Antigravity IDE 与 VS Code 配额面板
 

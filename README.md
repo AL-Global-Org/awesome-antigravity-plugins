@@ -158,6 +158,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[AGY Context Dashboard](https://github.com/wycocoyu/agy-context-dashboard)** — Real-time context window, token usage, cache hit rate, and quota dashboard for Antigravity. `Sidecar`
 - 🟢 **[Antigravity Desktop Context](https://github.com/dimitr-io/antigravity-desktop-context)** — Live `/context` side panel inspector for the Antigravity 2.0 desktop app. `Aux Pane Sidecar`
 - 🟢 **[Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence)** — Local context window monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, a 4-tab `agy` TUI, and opt-in guardrail hooks, using 0 extra LLM tokens. `Aux Pane Sidecar + CLI statusLine + IDE Extension`
+- 🟢 **[Ostrakon](https://github.com/ostrakon-app/antigravity-plugin)** — Lifecycle hooks that send session, turn, tool, MCP, subagent and skill events, with token counts and estimated cost, to your own self-hosted Ostrakon server for dashboards. Nothing is sent until you set its API URL and key. `Hooks + Skill`
 
 ### Antigravity IDE & VS Code Quota Panels
 
