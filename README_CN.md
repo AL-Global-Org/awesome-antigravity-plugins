@@ -466,6 +466,7 @@
 - 🔵 **[船板主题、字体与汉化补丁 (`Anarcadia`)](https://github.com/Anarcadia/chuanban-antigravity-theme-patch)** — 采用 Skill 引导与运行时 CDP 无侵入注入的桌面端美化方案，提供暖纸三预设配色、更纱/Anthropic 三层字体栈与局部汉化。`Theme + Skill`
 - 🟡 **[Antigravity Themes](https://github.com/materialwebunofficial/antigravity-themes)** — 面向 Antigravity Desktop 的第三方深浅色界面配色主题合集。`Themes`
 - 🔵 **[Antigravity Isdou Theme (`isdou`)](https://theme.isdou.dev/?ref=awesome)** ([Repo](https://github.com/isdou/antigravity-isdou-theme)) — 零改包运行时 CDP 注入的 Antigravity 桌面端主题与工作台套件（支持 `macOS` / `Windows` / `Linux`）：含昼夜极简主题、简体中文汉化、5h/周双配额 HUD、UI 资产库与 Skill Token 审计，支持一键无损还原。`Theme + zh-CN + HUD`
+- 🟢 **[Antigravity Spacetime](https://github.com/dellanio/antigravity-spacetime)** — 深色动态宇宙主题：弯曲的青蓝至紫罗兰色时空漏斗、漩涡、发光粒子与漂移小行星，以动态 SVG 壁纸形式用于 Home 与 Chat，支持减少动态效果。 `Theme Plugin · MIT`
 
 ### 多语言本地化与 RTL 排版
 

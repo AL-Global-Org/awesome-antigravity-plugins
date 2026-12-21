@@ -466,6 +466,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Chuanban Theme & Font Patch (`Anarcadia`)](https://github.com/Anarcadia/chuanban-antigravity-theme-patch)** — Non-invasive runtime CDP UI beautification, warm-paper color presets, 3-tier typography (Sarasa / Anthropic), and partial Chinese localization guided by an interactive Skill. `Theme + Skill`
 - 🟡 **[Antigravity Themes](https://github.com/materialwebunofficial/antigravity-themes)** — Custom UI color themes for the Antigravity Desktop app. `Themes`
 - 🔵 **[Antigravity Isdou Theme (`isdou`)](https://theme.isdou.dev/?ref=awesome)** ([Repo](https://github.com/isdou/antigravity-isdou-theme)) — Zero-patch runtime CDP UI overhaul for Antigravity Desktop (`macOS` / `Windows` / `Linux`) with light/dark themes, Simplified Chinese localization, dual 5h/weekly quota HUD, UI asset library, and skill token auditor. `Theme + zh-CN + HUD`
+- 🟢 **[Antigravity Spacetime](https://github.com/dellanio/antigravity-spacetime)** — Dark animated cosmic theme: curved cyan-to-violet spacetime funnel, vortices, glowing particles and drifting asteroids as animated SVG wallpapers for Home and Chat, with reduced-motion support. `Theme Plugin · MIT`
 
 ### Language Packs & RTL Layout
 
