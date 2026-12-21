@@ -200,6 +200,7 @@
 - 🟢 **[Branch Keeper (`branch-keeper`)](https://branch.isdou.dev/)**（[源码仓库](https://github.com/isdou/branch-keeper)） — 零依赖本地 SQLite MCP 服务（遵循 IPP 协议），经人工显式确认保存暂缓产品决策分支、重访触发条件与下一步问题，支持新会话无损恢复。`Cross-Platform · MCP + Skill`
 - 🔵 **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud/tree/main/plugins/antigravity)** — Antigravity 云端记忆插件：通过 MCP 和生命周期 Hook，召回在 Claude Code、Codex、Cursor 等 Agent 里存下的记忆，换电脑、开新会话也能接着用。`MCP + Hooks + Rules`
 - 🟢 **[chill](https://github.com/yerass11/chill)** — 面向并行智能体的 iOS / Android 构建队列：通过 `run_command` 的 `PreToolUse`/`PostToolUse` 钩子让 xcodebuild、Gradle 排队等待空闲名额，避免电脑过热，并让每个模拟器同一时间只服务一个构建。`macOS · Linux · Hooks + CLI`
+- 🟢 **[Claude Note](https://github.com/crimeacs/claude-note)** — 供 Antigravity、Claude Code、Codex 与 OpenCode 共用的本地 Markdown 记忆循环（`MIT`）：通过 Hooks 在提问前召回笔记并在命令失败时检索修复方案（本地 QMD 混合检索），默认本地 fail-closed 出站策略。`macOS · Linux · Hooks + CLI`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 
