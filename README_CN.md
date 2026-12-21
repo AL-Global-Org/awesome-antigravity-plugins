@@ -57,12 +57,16 @@
 - 🟢 **[AGY Pet (`agy-pet`)](https://github.com/RZRZ-Q/agy-pet)** — 零补丁右侧像素伴宠舞台与 macOS 透明悬浮桌宠，支持 1-PNG 单图秒变动态宠、Codex Pets v1/v2（16 方向视线）、4 套像素房间、全屏应用自动隐藏、多会话横幅秒跳、原地快捷回复与 `/hatch-pet` 孵宠。`macOS · Swift + Sidecar + Skill + Hooks`
 - 🟡 **[Antigravity Pet](https://github.com/Wlaeg/antigravity-pet)** — 零第三方运行时依赖的 Windows & macOS 原生像素桌面宠物插件，内置 8 款动画角色（含 Android Bugdroid 与 Flutter Dash）、实时 Agent 状态气泡与点击互动。`Windows / macOS · Desktop Companion`
 - 🔵 **[Atom](https://github.com/Arnav8452/atom)** — 零第三方运行时依赖的像素吉祥物插件：驻留在 Antigravity 2.0 输入栏与 `agy` CLI 状态栏中，随 Agent 状态切换 19 种动画、情绪与五款皮肤，并支持按配额休眠唤醒。`Cross-Platform · Hooks + CLI statusLine`
+- 🔵 **[Gemini-chan Pet](https://github.com/richuff/gemini-pet)** — 驻留输入框上沿的 8 帧 Q 版 Gemini娘桌宠，含坐姿垂脚、提起摆荡与重力落下物理、实时五小时/周额度气泡，以及冬雪冰封/春樱/夏草/秋叶四季边框与框内飘雪特效。`Cross-Platform · Sidecar + CDP`
 - 🔵 **[Voice Mic](https://github.com/PrySky-Labs/gemini-voice-mic)** — 零外部依赖（`MIT`）支持 100+ 语言的语音听写与音频转写插件、CLI 及 `stdio` MCP 服务，自动注入工作区安全文件名提升代码术语识别率，支持去口误精简模式与一键英文翻译。`Plugin + MCP + IDE Extension`
 - 🟢 **[AGYTaskChime (`task-chime`)](https://github.com/UnC1ear/AGYTaskChime)** — 零上下文占用的原生生命周期 Hook 提示音与桌面通知插件，内置 4 套纯 Node.js 合成 WAV 主题，区分任务完成、报错超限与提问等待，支持耗时阈值、fullyIdle 防误报、单对话静音与 doctor 诊断 CLI。 `Cross-Platform · Hooks + CLI`
 
 ### 右侧辅助面板工作台与交互式 MCP App
 
 - 🟢 **[AgentGraph](https://github.com/makerY666/AgentGraph)** — 在本地侧面板沿依赖图定位挡住里程碑的前置任务，查看每项交付的验收证据。对话内进度卡随任务更新。 `MCP App + Skill`
+- 🔵 **[AGY SSH](https://github.com/richuff/agy-ssh)** — 面向 Antigravity 的 SSH 服务器管理插件，支持持久化 Shell 会话、侧边栏面板 UI 与 MCP 工具，用于远程命令执行与会话管理。`Aux Pane Sidecar + MCP + Skill`
+- 🟢 **[Codebase City 3D](https://github.com/richuff/codebase-city)** — 可交互 3D 代码城市 MCP App 插件：将本地仓库可视化为城市街区（文件夹）、代码行数摩天大楼（文件）与发光引用光缆。`MCP App + Skill`
+- 🟢 **[AGY DB](https://github.com/richuff/agy-db)** — 面向 Antigravity 的多数据库查看器插件，支持 SQLite、MySQL、PostgreSQL、MongoDB 与 Redis，提供浅玻璃侧边栏面板与 MCP 工具。`Aux Pane Sidecar + MCP + Skill`
 - 🟢 **[Postman Studio (`agy-postman`)](https://github.com/biTQ-m/agy-postman)** — 右侧辅助栏零依赖 HTTP / REST / SSE 接口调试工作台，内置零 CORS 本地 Node 代理、DNS/TLS/TTFB 耗时瀑布图、`transcript.jsonl` 接口自动嗅探、Postman v2.1 导入导出与并发压测。`Aux Pane Sidecar + Skill`
 - 🟢 **[Antigravity Sidecar Studio](https://github.com/burnerous/antigravity-sidecar-studio)** — 三合一侧边栏增强插件：集成工作区文件树、Word / Excel / PPT / PDF 离线高保真预览与编辑、划词引用联动 AI 及只读对话轨迹查看器。`Aux Pane Sidecar`
 - 🟢 **[Split Workbench (`antigravity-split-workbench`)](https://github.com/RZRZ-Q/antigravity-split-workbench)** — 智能 BSP 自动分屏的右侧辅助栏工作台，同屏组合文件浏览器、本地网页实时预览、交互式 Python PTY 终端与会话产物，支持分屏主题色与划词引用发回对话。`macOS / Linux · Aux Pane Sidecar`
@@ -97,6 +101,7 @@
 - 🔵 **[Antigravity Max (`agy-max`)](https://github.com/wangbingnan136/agy-max)** — 面向 Antigravity 2.0 的综合工作台增强插件：集成可开关的 `agy-fast` 加速引擎、辅助栏文件树、类 Codex 搜索/Git/目标工程流、Prism 光学美化、上下文与额度看板及多账号切换。`Sidecar + MCP + Hooks`
 - 🔵 **[AGY Powertools](https://github.com/WhiteBr1ck/agy-powertools)** — Antigravity 2.0 原生界面增强套件：支持类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板。`Desktop UI`
 - 🔵 **[Obsidian Prism（黑曜棱镜）](https://github.com/RMvdesi/obsidian-prism)** — 面向 Google Antigravity 的原生光学界面套件：包含四套深浅配色、阻尼弹簧动效、会呼吸的 512K 上下文试管、推理等级滑块、像素伙伴与双对话模式。`Desktop UI`
+- 🔵 **[Gemini Elements](https://github.com/richuff/gemini-elements)** — 化学元素周期表模型选择器插件，将 Gemini 4 元素模型映射至周期表网格，支持三段式磁吸推理强度滑块与静默切换。`Sidecar + Hooks + Skill + CDP`
 - 🟢 **[AGY Console (`agy-monitor`)](https://github.com/aishadiaodeqishui/agy-monitor)** — 零依赖、零侵入的侧边栏控制台插件：集实时上下文与配额遥测、多 Agent 协作拓扑与类 Codex 历程追踪、输入框圆环 HUD、主题美化与可插拔桌宠工作室于一体。`Aux Pane Sidecar + HUD`
 - 🔵 **[AGY Claude Style](https://github.com/0DNANCY/agy-claude-style)** — 支持 Windows / macOS / Linux 的一体化界面重塑、多语言本地化、Token HUD 遥测增强与可交互像素小螃蟹桌宠（`Clawd`）插件。`Desktop UI + HUD`
 - 🔵 **[Antigravity Pulse](https://github.com/yangyu2004/antigravity-pulse)** — 提供 Claude 风格内联步骤卡片、生命周期卡死监测与实时 Token 吞吐量仪表盘。`Desktop UI + Telemetry`
@@ -142,6 +147,7 @@
 - 🟢 **[AGY Lens (`xukp20`)](https://github.com/xukp20/agy-lens)** — 本地只读桌面端遥测 Sidecar，内置 Prompt 缓存观测台、长上下文成本分析与日历热力图。`Aux Pane Sidecar`
 - 🟢 **[Antigravity Status Monitor](https://github.com/rimenine/antigravity-status-monitor)** — 实时追踪 Agent 执行阶段、Lifecycle Hooks 与上游连通性的 Sidecar，快速区分正常思考与静默卡顿。`Sidecar + Hooks`
 - 🟢 **[AGY Context (`ahmetdotsh`)](https://github.com/ahmetdotsh/agy-context)** — 原生 Sidecar 插件，用于查看实时上下文窗口构成、Prompt 缓存效率与单轮 Token 明细。`Aux Pane Sidecar`
+- 🔵 **[AGY Context (`richuff`)](https://github.com/richuff/agy-context)** — 纯本地 Antigravity 会话统计插件，提供侧边栏面板与全局总览仪表盘，展示 Token 用量、上下文窗口消耗、成本估算、活跃时长、工具调用与文件变更活动。`Sidecar + Skill + CDP`
 - 🟢 **[AGY Usage (`ahmetdotsh`)](https://github.com/ahmetdotsh/agy-usage)** — 原生 Sidecar 插件，统计历史 Token 用量、API 等价成本估算与缓存节省金额。`Aux Pane Sidecar`
 - 🟢 **[AGY Context Dashboard](https://github.com/wycocoyu/agy-context-dashboard)** — 实时展示 Antigravity 上下文窗口、Token 消耗、缓存命中率与额度状态的仪表盘插件。`Sidecar`
 - 🟢 **[Antigravity Desktop Context](https://github.com/dimitr-io/antigravity-desktop-context)** — 面向 Antigravity 2.0 桌面端的实时 `/context` 侧边栏透视面板。`Aux Pane Sidecar`
@@ -410,6 +416,7 @@
 
 - 🟢 **[Antigravity Meta Plugin Kit](https://github.com/sipki-tech/antigravity-meta-plugin-kit)** — 零依赖 Node.js 原生插件工程化工具包，包含 7 类脚手架模板、离线严格 Linter、只读环境诊断（`/meta-doctor`）、契约探针、Hook SDK、配套技能与子代理。`Plugin SDK + Linter + Skills + Subagents`
 - 🟢 **[Antigravity Sidecar Kit](https://github.com/arthurcavallari/antigravity-sidecar-kit)** — 零依赖的 Antigravity 右侧辅助面板（Aux Pane Sidecar）SDK 与命令行脚手架，内置 Connect RPC 客户端、宿主主题与 Tailwind 同步代理及安装器。`Sidecar SDK`
+- 🟢 **[AGY GenUI](https://github.com/richuff/agy-genui)** — 零依赖生成式 UI 技能，通过 `<agent-embed>` 与声明式 JSON 在对话中内联渲染交互式图表、表格、代码差异、表单、测验与时间线。`CSP-Safe · Skill`
 - 🟢 **[Skill Forge](https://github.com/gurodino/skill-forge)** — 零依赖 `Apache-2.0` 插件转换与开发套件，将 `.claude` 与 `.cursor` 配置转为 v1 原生插件，支持超 `24KB` 技能自动拆分、`20,000` Token 淘汰预算诊断与严格规范校验。`Plugin Converter + Linter + Skills`
 - 🟢 **[Antigravity Skills Chronicle](https://github.com/Zaious/Antigravity-Skills-Chronicle)** — 用于可视化浏览、启用与管理本地 Agent Skills、Workflows 和 Rules 的面板扩展。`Skill Manager UI`
 - 🟢 **[AI Agent Skills (`simota`)](https://github.com/simota/agent-skills)** — 基于 MIT 开源的 90 位专业子代理、49 套编排配方与 11 大领域 `SKILL.md` 技能包（覆盖研发、安全、FinOps、设计、测试与可观测性），兼容 `agy` CLI、Claude Code 与 Codex。`90 Agents + 11 Skill Packs`
