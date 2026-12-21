@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity Sidecars, MCP Apps, HUDs, CLI Statuslines & Skills" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/curated-310%2B%20plugins-f16b36.svg)](#contents)
+[![Plugins Curated](https://img.shields.io/badge/curated-320%2B%20plugins-f16b36.svg)](#contents)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -60,6 +60,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Gemini-chan Pet](https://github.com/richuff/gemini-pet)** — Animated 8-frame chibi Gemini-chan desktop pet perched on the composer bar with dangling seated feet, pickup/drop physics, live 5-hour/weekly quota bubbles, and 4-season frosted composer themes. `Cross-Platform · Sidecar + CDP`
 - 🔵 **[Voice Mic](https://github.com/PrySky-Labs/gemini-voice-mic)** — Zero-dependency (`MIT`) 100+ language voice dictation & audio transcription plugin, CLI, and `stdio` MCP server feeding safe workspace filenames as vocabulary hints with Clean-Takes mode and English translation. `Plugin + MCP + IDE Extension`
 - 🟢 **[AGYTaskChime (`task-chime`)](https://github.com/UnC1ear/AGYTaskChime)** — Zero-context lifecycle hook plugin with 4 synthesized WAV chime themes and optional concurrent OS toast alerts for task completion, errors, and input prompts, featuring turn-duration filtering, fullyIdle checks, per-chat mute, and diagnostics CLI. `Cross-Platform · Hooks + CLI`
+- 🟢 **[Warcraft Research Complete (`warcraft-research-complete`)](https://github.com/timail/warcraft-research-complete)** — Zero-daemon `Stop` hook plugin playing 30 SHA-256-verified Warcraft III completion voice lines in Babylon Mode (random language per turn across 7 languages), with language pool config and `/warcraft-sound`. `Cross-Platform · Hooks + Skill`
 
 ### Auxiliary Pane Workbenches & MCP Apps
 
@@ -98,6 +99,8 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Skill Hub (`agy-skill-hub`)](https://github.com/my199511/agy-skill-hub)** — Read-only `global` + `aux_pane` MCP App inventorying installed vs. active skills and `/` commands across plugins, global, project, and built-in scopes, with 80+ bilingual guides, full `SKILL.md` & token preview, and chat attach/send actions. `Cross-Platform · MCP App + Skill`
 - 🟢 **[Patchboard](https://github.com/omm-prog/Patchboard)** — Zero-runtime-dependency local PR-style Git diff and hunk review workbench in the Auxiliary Pane: unified/split views, inline file:line comments with drift checks, safe hunk stage/revert, and one-click send back to chat. `Cross-Platform · MCP App + Skill`
 - 🟢 **[Git Graph (`antigravity-git-worktree`)](https://github.com/Lynn-zy/antigravity-git-worktree)** — Zero-dependency VS Code-style Source Control and inline SVG Commit Graph in the Auxiliary Pane: auto-follows the active chat's Git worktree via `workspace-change` and `fs.watch`, with staging, commit, sync, commit details, and native `fileView`. `Cross-Platform · Aux Pane Sidecar`
+- 🟢 **[Prompt Search (`prompt-search`)](https://github.com/dgj2019314686-cell/antigravity-prompt-search)** — Zero-dependency sidebar MCP App indexing only your explicit prompts (`USER_EXPLICIT`) from local transcripts, with SQLite FTS5 trigram + CJK fallback and semantic search across all projects, one project, or one chat. `Cross-Platform · MCP App + MCP + Skill`
+- 🟢 **[Prompt Optimizer (`prompt-optimizer`)](https://github.com/dgj2019314686-cell/antigravity-prompt-optimizer)** — Zero-dependency sidebar MCP App refining draft prompts via Antigravity's built-in local `ConversationService` or custom OpenAI-compatible/Gemini/Ollama models in Fast (files + draft) and Deep (history recall) modes. `Cross-Platform · MCP App + MCP + Skill`
 
 ### Interface Suites & Step Experience
 
@@ -203,6 +206,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[chill](https://github.com/yerass11/chill)** — Build queue for parallel agents on iOS and Android projects: `PreToolUse`/`PostToolUse` hooks on `run_command` make xcodebuild and Gradle wait for a free slot so the machine stays cool, and give each simulator or emulator to one build. `macOS · Linux · Hooks + CLI`
 - 🟢 **[Claude Note](https://github.com/crimeacs/claude-note)** — Local-first Markdown memory loop shared by Antigravity, Claude Code, Codex, and OpenCode (`MIT`): hooks recall notes before prompts and on failed commands via local QMD hybrid search, with fail-closed egress and session dreaming. `macOS · Linux · Hooks + CLI`
 - 🟢 **[Antigravity Rail](https://github.com/Lynn-zy/antigravity-rail)** — Zero-dependency agent guardrails pairing dynamic `AGENTS.md` rules, fail-open hooks, and an Aux Pane panel for chunked writes (300/500/700 presets), opening & progress replies with file links, and user-language tool summaries. `Cross-Platform · Aux Pane Sidecar + Hooks + Rules`
+- 🟢 **[outfold](https://github.com/pohorg43/outfold)** — Zero-dependency Node.js ESM tool-output compressor for Antigravity, OpenCode, Pi, and Claude Code: structurally compacts CLI, log, and MCP outputs in reversible `lossless` or `smart` modes with file-I/O immutability and optional RTK cascade. `Cross-Platform · Hooks + CLI`
 
 ### Spec-Driven Workflows, Swarm & Deep Research
 
@@ -270,6 +274,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Tellscreen](https://github.com/FlicLabs/tellscreen-mcp)** — MIT plugin & `SKILL.md` connecting Antigravity to the hosted Streamable HTTP MCP (`https://tellscreen.com/mcp`) to turn screen recordings (`.mov`/`.mp4`/`.webm`), Loom videos, and bug repros into numbered change lists with transcripts and screenshots. `MCP + Skills`
 - 🟢 **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen's `Apache-2.0` framework for writing videos as HTML, CSS and JavaScript and rendering them to MP4 locally with headless Chrome and FFmpeg. Skills install for Antigravity with `npx skills add heygen-com/hyperframes`; the usage note is opt-out. `Cross-Platform · Skills + CLI`
 - 🔵 **[HaryAI](https://github.com/haryai-com/plugins)** — `MIT` plugin with two skills that make images, videos and audio (Seedance, Kling, Nano Banana, GPT-Image, Seed Audio) and send batches of chat-model work through HaryAI's API on your key, quoting each job's price and asking before it spends. `Skills`
+- 🔵 **[Shuffle](https://github.com/cherry-nft/shuffle-mcp)** — Declarative `MIT` plugin connecting Antigravity via OAuth to Shuffle's hosted MCP server (`app.addshuffle.com`) to turn photos into videos, review captions, and cross-post approved content to Instagram, TikTok, and YouTube. `Hosted MCP`
 
 ---
 

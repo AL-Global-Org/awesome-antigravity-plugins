@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity 插件、UI Sidecar、MCP App、HUD 与技能精选目录" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/已收录-310%2B%20精选插件-f16b36.svg)](#目录导航)
+[![Plugins Curated](https://img.shields.io/badge/已收录-320%2B%20精选插件-f16b36.svg)](#目录导航)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
@@ -60,6 +60,7 @@
 - 🔵 **[Gemini-chan Pet](https://github.com/richuff/gemini-pet)** — 驻留输入框上沿的 8 帧 Q 版 Gemini娘桌宠，含坐姿垂脚、提起摆荡与重力落下物理、实时五小时/周额度气泡，以及冬雪冰封/春樱/夏草/秋叶四季边框与框内飘雪特效。`Cross-Platform · Sidecar + CDP`
 - 🔵 **[Voice Mic](https://github.com/PrySky-Labs/gemini-voice-mic)** — 零外部依赖（`MIT`）支持 100+ 语言的语音听写与音频转写插件、CLI 及 `stdio` MCP 服务，自动注入工作区安全文件名提升代码术语识别率，支持去口误精简模式与一键英文翻译。`Plugin + MCP + IDE Extension`
 - 🟢 **[AGYTaskChime (`task-chime`)](https://github.com/UnC1ear/AGYTaskChime)** — 零上下文占用的原生生命周期 Hook 提示音与桌面通知插件，内置 4 套纯 Node.js 合成 WAV 主题，区分任务完成、报错超限与提问等待，支持耗时阈值、fullyIdle 防误报、单对话静音与 doctor 诊断 CLI。 `Cross-Platform · Hooks + CLI`
+- 🟢 **[Warcraft Research Complete (`warcraft-research-complete`)](https://github.com/timail/warcraft-research-complete)** — 零后台进程的 `Stop` 生命周期 Hook 语音提示插件：默认开启巴别塔模式（每轮结束在 7 种语言共 30 条经 SHA-256 校验的魔兽争霸 III 完成语音中随机播放），支持自定义语言池与 `/warcraft-sound`。`Cross-Platform · Hooks + Skill`
 
 ### 右侧辅助面板工作台与交互式 MCP App
 
@@ -98,6 +99,8 @@
 - 🟢 **[Skill Hub (`agy-skill-hub`)](https://github.com/my199511/agy-skill-hub)** — 零依赖只读 `global` + `aux_pane` 双入口 MCP App 技能中心：盘点插件、全局、项目与内置已安装/可用 Skill 及 `/` 指令，内置 80+ 中文导读、完整 `SKILL.md` 与 Token 透视及一键对话投递。`Cross-Platform · MCP App + Skill`
 - 🟢 **[Patchboard](https://github.com/omm-prog/Patchboard)** — 零运行时依赖的本地 PR 式 Git Diff 与 Hunk 审查工作台：支持双栏/统一视图、带偏移检测的行级批注、单块暂存/还原（需确认）及一键回传对话。`Cross-Platform · MCP App + Skill`
 - 🟢 **[Git Graph (`antigravity-git-worktree`)](https://github.com/Lynn-zy/antigravity-git-worktree)** — 零依赖的右侧辅助栏 VS Code 风格源代码管理与 SVG 提交图表：监听 `workspace-change` 与 `fs.watch` 自动跟随当前对话的 Git Worktree，支持暂存、提交、同步、提交详情卡与原生 `fileView` 打开文件。`Cross-Platform · Aux Pane Sidecar`
+- 🟢 **[Prompt Search (`prompt-search`)](https://github.com/dgj2019314686-cell/antigravity-prompt-search)** — 零依赖侧边栏 MCP App，仅索引本地对话记录中的用户显式提问（`USER_EXPLICIT`），支持关键词优先（SQLite FTS5 三元组 + 中文短词回退）与语义优先检索，可按全局、单项目或单会话过滤。`Cross-Platform · MCP App + MCP + Skill`
+- 🟢 **[Prompt Optimizer (`prompt-optimizer`)](https://github.com/dgj2019314686-cell/antigravity-prompt-optimizer)** — 零依赖侧边栏提示词优化 MCP App：默认免配调用 Antigravity 本地内置模型（亦支持自定义 OpenAI 兼容/Gemini/Ollama 接口），提供快速模式（参考文件+草稿）与深度模式（历史语义召回）。`Cross-Platform · MCP App + MCP + Skill`
 
 ### 桌面界面套件与步骤交互增强
 
@@ -203,6 +206,7 @@
 - 🟢 **[chill](https://github.com/yerass11/chill)** — 面向并行智能体的 iOS / Android 构建队列：通过 `run_command` 的 `PreToolUse`/`PostToolUse` 钩子让 xcodebuild、Gradle 排队等待空闲名额，避免电脑过热，并让每个模拟器同一时间只服务一个构建。`macOS · Linux · Hooks + CLI`
 - 🟢 **[Claude Note](https://github.com/crimeacs/claude-note)** — 供 Antigravity、Claude Code、Codex 与 OpenCode 共用的本地 Markdown 记忆循环（`MIT`）：通过 Hooks 在提问前召回笔记并在命令失败时检索修复方案（本地 QMD 混合检索），默认本地 fail-closed 出站策略。`macOS · Linux · Hooks + CLI`
 - 🟢 **[Antigravity Rail](https://github.com/Lynn-zy/antigravity-rail)** — 零依赖 Agent 行为护栏插件：结合动态 `AGENTS.md`、三个 fail-open Hook 与侧边栏面板，提供分段写入档位、先回话与途中汇报（含可点击文件链接）及 9 种非拉丁脚本工具摘要语言匹配。`Cross-Platform · Aux Pane Sidecar + Hooks + Rules`
+- 🟢 **[outfold](https://github.com/pohorg43/outfold)** — 面向 Antigravity、OpenCode、Pi 与 Claude Code 的零依赖 Node.js ESM 工具输出压缩插件：按结构压缩终端、日志与 MCP 输出，支持可逆 `lossless` / `smart` 模式、文件读写免疫与可选 RTK 级联。`Cross-Platform · Hooks + CLI`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 
@@ -270,6 +274,7 @@
 - 🔵 **[Tellscreen](https://github.com/FlicLabs/tellscreen-mcp)** — MIT 许可插件与 `SKILL.md` 技能，连接托管版 Streamable HTTP MCP（`https://tellscreen.com/mcp`），将屏幕录屏（`.mov`/`.mp4`/`.webm`）、Loom 视频和 Bug 复现转换为带字幕、界面位置与关键帧截图的编号变更清单。`MCP + Skills`
 - 🟢 **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen 开源（`Apache-2.0`）视频框架：用 HTML、CSS 与 JavaScript 编写视频，在本地用无头 Chrome 与 FFmpeg 渲染为 MP4；通过 `npx skills add heygen-com/hyperframes` 为 Antigravity 安装技能，使用统计可关闭。`跨平台 · Skills + CLI`
 - 🔵 **[HaryAI](https://github.com/haryai-com/plugins)** — `MIT` 插件，含两个 Skill：用你的 HaryAI key 生成图片、视频和音频（Seedance、Kling、Nano Banana、GPT-Image、Seed Audio），也能把批量文字任务交给更便宜的对话模型；每次先报价，确认后才扣费。 `Skills`
+- 🔵 **[Shuffle](https://github.com/cherry-nft/shuffle-mcp)** — 声明式 `MIT` 配置插件：通过 OAuth 连接 Shuffle 托管版 MCP 服务（`app.addshuffle.com`），支持将照片生成视频、审核配文，并将确认后的内容自动同步发布至 Instagram、TikTok 与 YouTube。`Hosted MCP`
 
 ---
 
