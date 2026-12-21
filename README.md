@@ -434,7 +434,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟡 **[Antigravity Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR)** — Portable Brazilian Portuguese localization package for Antigravity Desktop. `pt-BR`
 - 🟡 **[Antigravity Smart RTL (`mmnaderi`)](https://github.com/mmnaderi/antigravity-rtl)** — Smart right-to-left UI and typography patcher for Antigravity & Antigravity IDE supporting Persian, Arabic, and Hebrew without disrupting code blocks. `RTL`
 - 🟡 **[RZ Antigravity RTL](https://github.com/rezasalimi01/rz-antigravity-rtl)** — High-performance Persian & Arabic RTL typography engine with offline fonts and strict Monaco editor isolation. `RTL`
-- 🟡 **[Antigravity RU (`Lasckuer`)](https://github.com/Lasckuer/antigravity-ru)** — Russian localization (9,590+ strings, Dev-Russian, RU→EN search) & bilingual UX suite for Antigravity 2.0 (Win/macOS/Linux): themes, agent-reactive wallpapers, 0-CDP tok/s telemetry, Secret & Command Shield, CSS.highlights privacy blur, bookmarks & .md export. `ru-RU + Themes + UX`
+- 🟡 **[Antigravity Multi-Language (`Lasckuer`)](https://github.com/Lasckuer/antigravity-multi-language)** — 19-language offline localization (141K+ strings, Dev mode) & native Settings suite for Antigravity 2.0 (Win/macOS/Linux): 0-CDP top-bar context cockpit & KV timer, 30-day heatmap, 7 themes, live wallpapers, Turn Minimap, code preview & Secret/Command Shield. `19 Locales + UX`
 
 ---
 
