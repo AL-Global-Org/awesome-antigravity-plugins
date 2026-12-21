@@ -101,6 +101,7 @@
 - 🟢 **[Git Graph (`antigravity-git-worktree`)](https://github.com/Lynn-zy/antigravity-git-worktree)** — 零依赖的右侧辅助栏 VS Code 风格源代码管理与 SVG 提交图表：监听 `workspace-change` 与 `fs.watch` 自动跟随当前对话的 Git Worktree，支持暂存、提交、同步、提交详情卡与原生 `fileView` 打开文件。`Cross-Platform · Aux Pane Sidecar`
 - 🟢 **[Prompt Search (`prompt-search`)](https://github.com/dgj2019314686-cell/antigravity-prompt-search)** — 零依赖侧边栏 MCP App，仅索引本地对话记录中的用户显式提问（`USER_EXPLICIT`），支持关键词优先（SQLite FTS5 三元组 + 中文短词回退）与语义优先检索，可按全局、单项目或单会话过滤。`Cross-Platform · MCP App + MCP + Skill`
 - 🟢 **[Prompt Optimizer (`prompt-optimizer`)](https://github.com/dgj2019314686-cell/antigravity-prompt-optimizer)** — 零依赖侧边栏提示词优化 MCP App：默认免配调用 Antigravity 本地内置模型（亦支持自定义 OpenAI 兼容/Gemini/Ollama 接口），提供快速模式（参考文件+草稿）与深度模式（历史语义召回）。`Cross-Platform · MCP App + MCP + Skill`
+- 🔵 **[EazyReader for Antigravity](https://github.com/Chiadok/eazyreader-antigravity-plugin)** — 将 Antigravity 连接到托管的 EazyReader MCP 服务器（Streamable HTTP，无需登录），提供三个只读工具和 `/read-in-eazyreader` 技能，让智能体把写好的 Markdown 显示为清晰的阅读视图，或生成 Open in EazyReader 链接。`MCP + Skill`
 
 ### 桌面界面套件与步骤交互增强
 
