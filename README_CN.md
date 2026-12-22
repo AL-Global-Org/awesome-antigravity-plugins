@@ -257,6 +257,7 @@
 - 🛡️ **[GDM Robotics Plugin](https://github.com/google-deepmind/robotics-antigravity-plugin)** — Google DeepMind 官方开源机器人插件，涵盖 3D 感知、无碰撞运动规划、视觉伺服、MuJoCo 仿真与真机部署（Sim2Real）。`Official · Skills + Sidecar`
 - 🟢 **[Open Robotics Plugin](https://github.com/eust-w/open-robotics-plugin)** — 基于 DeepMind 官方机器人套件演进的跨智能体开源适配版（`Apache-2.0`），将 MuJoCo 仿真、3D 感知、运动规划与 Sim2Real 技能及面板打通至 Antigravity、Claude Code、Codex 与 Cursor。`Skills + Sidecar`
 - 🟢 **[ultrafast](https://github.com/ultrafastmov/ultrafast)** — 开源（MIT/Apache-2.0）GPU 视频引擎与 `agy` 插件：将视频编写为 JSON 文档，通过 20 个本地 MCP 工具审阅联系表与精确帧、排查文字裁切重叠，并基于 Vulkan / Metal 导出 MP4、ProRes、WebM 或 GIF。`MCP + Skill`
+- 🔵 **[Luroa Frame Transition Workbench](https://github.com/ck1387/luroa-frame-transition-mcp)** — 零依赖 MIT MCP 服务（6 个 stdio 工具）、Python/JS SDK、`SKILL.md`、Gemini CLI 扩展与 HTML5 工作台，提供首尾帧视频过渡提示词、ffmpeg 关键帧提取与 [Luroa](https://luroa.ai/) 工作流。`MCP + Skill`
 - 🔵 **[Kavel Prompt Workbench](https://github.com/CodeByJJ/kavel-prompt-workbench)** — 零依赖 MIT 四层 AI 视频分镜提示词编译器、帧数预算 CLI、`SKILL.md` 与浏览器工作台，对接 Kavel 托管 Streamable HTTP MCP（`https://www.kavel.ai/api/mcp`）。`MCP + Skill`
 - 🔵 **[Google Stitch Plugin](https://github.com/AndrewMason7/stitch-plugin)** — 面向 Google Stitch 的开源（`Apache-2.0`）UI/UX 原型设计插件：集成 18 个 MCP 工具、17 项设计转代码（Design-to-Code）技能与 `@google/design.md` 设计令牌合成引擎。`MCP + Skills + Subagents`
 - 🟢 **[Antigravity Flow](https://github.com/WeZZard/antigravity-flow)** — 基于 Antigravity 内置浏览器驱动 Google Flow 视频与创意生成工作流的插件。`Browser + Skill`
