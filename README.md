@@ -283,6 +283,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[HaryAI](https://github.com/haryai-com/plugins)** — `MIT` plugin with two skills that make images, videos and audio (Seedance, Kling, Nano Banana, GPT-Image, Seed Audio) and send batches of chat-model work through HaryAI's API on your key, quoting each job's price and asking before it spends. `Skills`
 - 🔵 **[Shuffle](https://github.com/cherry-nft/shuffle-mcp)** — Declarative `MIT` plugin connecting Antigravity via OAuth to Shuffle's hosted MCP server (`app.addshuffle.com`) to turn photos into videos, review captions, and cross-post approved content to Instagram, TikTok, and YouTube. `Hosted MCP`
 - 🔵 **[Clyde Ad Toolkit](https://github.com/sands321/clyde-ad-toolkit)** — MIT Antigravity plugin and 3 skills connecting hosted Apify MCP servers to turn public video ads into storyboard contact sheets and audit landing pages for CTA visibility, tracking pixels, and runtime errors (pay-per-event on Apify). `MCP + Skills`
+- 🔵 **[Gainflow](https://github.com/gainflow-ai/gainflow-plugin)** — MIT plugin connecting the hosted Gainflow OAuth MCP server (commercial, free monthly credits) with 8 skills to read public pages and PDFs as Markdown or JSON, look up logos, colors and fonts, export a DESIGN.md, and watch pages for changes. `MCP + Skills`
 
 ---
 
