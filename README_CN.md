@@ -503,6 +503,7 @@
 *面向 Google Antigravity 版本发布、模型上线与全局配额重置的独立在线追踪站点与社区门户。*
 
 - 🔵 **[Agy Tracker](https://agytracker.com/)** — 免登录多语言（中 / 英 / 日 / 韩）在线追踪站，实时收录 Google Antigravity 与 Gemini 官方工程动态（涵盖 `IDE, CLI & SDK`、模型发布、配额规则与故障修复），并提供全局额度重置日历热力图与历史记录。`Web Tracker`
+- 🔵 **[Antigravity Resets](https://antigravity-resets.com/)**（[源码仓库](https://github.com/alexj11324/Antigravity-resets)） — 免登录多语言（英 / 简中 / 繁中 / 日 / 韩）Antigravity 全局配额重置追踪站，含重置历史，支持浏览器、Telegram 与邮件提醒，并提供免密钥 JSON API 与 MCP 服务。`Web Tracker`
 - 🟢 **[Awesome Antigravity (`MichaelZelbel`)](https://github.com/MichaelZelbel/awesome-antigravity)** — 英文社区维护的 Antigravity 资源清单，侧重收录独立 Skills 技能、CLI 常见问题排查指南与多智能体工作流经验。`精选列表`
 - 🟢 **[VibeFriends Antigravity Handbook（中文实战手册）](https://vibefriends.com/learn/antigravity)** — 按四阶闯关路径编排的 Google Antigravity 中文手册，附 macOS 本机三端与 `agy` CLI 真机截图、国内登录与地区限制排障及一键复制 Markdown。`中文手册`
 

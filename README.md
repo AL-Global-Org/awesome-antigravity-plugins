@@ -503,6 +503,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 *Independent web trackers and community portals monitoring Google Antigravity releases, model rollouts, and global quota resets.*
 
 - 🔵 **[Agy Tracker](https://agytracker.com/)** — Login-free multilingual (`EN` / `zh` / `JA` / `KO`) web tracker monitoring Google Antigravity & Gemini global quota resets (with an activity heatmap and reset history) alongside categorized official updates across `IDE, CLI & SDK`, model releases, quota tiers, and incidents. `Web Tracker`
+- 🔵 **[Antigravity Resets](https://antigravity-resets.com/)** ([Repo](https://github.com/alexj11324/Antigravity-resets)) — Login-free multilingual (`EN` / `zh-CN` / `zh-TW` / `JA` / `KO`) tracker of Google Antigravity global quota resets with reset history, browser, Telegram and email alerts, a keyless JSON API and an MCP server. `Web Tracker`
 - 🟢 **[Awesome Antigravity (`MichaelZelbel`)](https://github.com/MichaelZelbel/awesome-antigravity)** — Community-curated English reference list covering Antigravity skills, CLI troubleshooting guides, prompt patterns, and multi-agent setups. `Curated List`
 - 🟢 **[VibeFriends Antigravity Handbook](https://vibefriends.com/learn/antigravity)** — Progressive Chinese handbook for Google Antigravity App 2.0, IDE extensions, and `agy` CLI featuring verified local macOS TUI screenshots, login and region troubleshooting, and raw Markdown endpoints for agents. `Chinese Handbook`
 
