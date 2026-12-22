@@ -115,6 +115,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Antigravity Action Launchpad](https://github.com/404kidwiz/antigravity-action-launchpad)** — Zero-framework inline MCP App (`ui://`) and rules plugin replacing repetitive `"go"` replies with keyboard command pills (`1`–`3`), a hover `Why`/`What` Decision Inspector, `ChoicePicker` chips, and two-step confirmation guardrails. `Cross-Platform · MCP App + Rules`
 - 🔵 **[AntiGravity Features (Toolkit)](https://github.com/WiseYaroslav28/antigravity-features-v2)** — 100% local MIT suite (Win/macOS/Linux): 4-layer chat memory (SQLite FTS5, relation graph, offline ONNX), 0-output-token BYOK `gemini-decision-1` MCP, 12-language UI, Context X-Ray, bookmarks, `/guide`, and Wrapped PNG exports. `Desktop UI + MCP + Skills`
 - 🔵 **[agy-open-with](https://github.com/Carsonn-Liu/agy_open_with)** — Zero-dependency headless sidecar CDP bridge (exits with Antigravity; no external Node) adding OS-registered apps (icons, default badge, system picker) to file right-click and side-pane `⋮` menus, with opt-in CDP launcher helper; refuses executables. `macOS · Sidecar + Desktop UI`
+- 🟢 **[Liquid AI Cockpit (`liquid-ai-hud`)](https://github.com/idhdi/liquid-ai-hud)** — Liquid-glass Auxiliary Pane HUD showing AI state at a glance (gooey thinking pulse, Fresnel rim light, 3D glass depth, caustics), backed by a local daemon (SSE), zero-dependency Node SDK and DSH bridge verified on real agent events. `Aux Pane Sidecar · Zero-dependency`
 
 ---
 
