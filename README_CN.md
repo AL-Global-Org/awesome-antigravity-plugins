@@ -286,6 +286,7 @@
 - 🔵 **[Clyde Ad Toolkit](https://github.com/sands321/clyde-ad-toolkit)** — MIT 开源 Antigravity 插件与 3 项技能，对接托管 Apify MCP 服务，实现公开视频广告分镜拼图拆解与落地页 CTA 可见性、像素埋点及运行时报错巡检（Apify 按事件计费）。`MCP + Skills`
 - 🔵 **[Gainflow](https://github.com/gainflow-ai/gainflow-plugin)** — MIT 插件，连接托管 Gainflow OAuth MCP 服务器（商业服务，每月赠送免费额度），含 8 个技能：将公开网页和 PDF 读取为 Markdown 或 JSON，查询品牌标志、配色与字体，导出 DESIGN.md，并监控网页变化。`MCP + Skills`
 - 🟢 **[stick-it](https://github.com/byvasu/stick-it)** — MIT 双 2D + Three.js/Rapier3D 火柴人动画引擎，将提示词渲染为 MP4、GIF、海报与 SRT 字幕，支持多机位、碰撞同步、布料解算及自动避让音频。`跨平台 · Skill + CLI`
+- 🔵 **[playsector](https://github.com/natanr123/playsector)** — MIT 插件与 `SKILL.md`：为 Playwright 提供长期保持登录的命名会话，每个账号使用独立的 Chrome 配置文件，经本机 CDP 同时操作多个账号；登录由用户在未开放调试端口的窗口中完成，并支持导出 storage state。`跨平台 · Skill + CLI`
 
 ---
 
