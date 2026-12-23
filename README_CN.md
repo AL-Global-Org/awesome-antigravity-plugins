@@ -283,6 +283,7 @@
 - 🔵 **[HaryAI](https://github.com/haryai-com/plugins)** — `MIT` 插件，含两个 Skill：用你的 HaryAI key 生成图片、视频和音频（Seedance、Kling、Nano Banana、GPT-Image、Seed Audio），也能把批量文字任务交给更便宜的对话模型；每次先报价，确认后才扣费。 `Skills`
 - 🔵 **[Shuffle](https://github.com/cherry-nft/shuffle-mcp)** — 声明式 `MIT` 配置插件：通过 OAuth 连接 Shuffle 托管版 MCP 服务（`app.addshuffle.com`），支持将照片生成视频、审核配文，并将确认后的内容自动同步发布至 Instagram、TikTok 与 YouTube。`Hosted MCP`
 - 🔵 **[Clyde Ad Toolkit](https://github.com/sands321/clyde-ad-toolkit)** — MIT 开源 Antigravity 插件与 3 项技能，对接托管 Apify MCP 服务，实现公开视频广告分镜拼图拆解与落地页 CTA 可见性、像素埋点及运行时报错巡检（Apify 按事件计费）。`MCP + Skills`
+- 🟢 **[stick-it](https://github.com/byvasu/stick-it)** — MIT 双 2D + Three.js/Rapier3D 火柴人动画引擎，将提示词渲染为 MP4、GIF、海报与 SRT 字幕，支持多机位、碰撞同步、布料解算及自动避让音频。`跨平台 · Skill + CLI`
 
 ---
 
