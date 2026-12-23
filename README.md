@@ -350,6 +350,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[GiftAnalyzer](https://github.com/theguysaccount/giftanalyzer-mcp)** — MIT plugin, `SKILL.md`, and Streamable HTTP MCP (`https://giftanalyzer.com/mcp`, 8 tools) analyzing public social profiles to curate real gifts across eBay, Etsy, Amazon, and Open Library (5 free + 3 paid AI tools via Stripe $9+ or Base USDC). `Remote MCP + Skill + x402`
 - 🔵 **[QUARE](https://github.com/miguelangelxramirez/quare-mcp/tree/main/antigravity)** ([Repo](https://github.com/miguelangelxramirez/quare-mcp)) — MIT plugin (`antigravity/`) with a local `stdio` MCP config and `/quare` skill to circle UI bugs inside your iOS app on iPhone or Simulator, hand them to `agy`, and compare before/after; requires the paid closed-source QUARE Mac app (14-day trial, opt-out telemetry). `macOS · MCP + Skill`
 - 🟢 **[Sophon MCP (`sophon-pdf-audit`)](https://github.com/Sophon-LLC/sophon-mcp)** — Zero-dependency `MIT` plugin (`plugin.json`), `SKILL.md` (`pdf-redaction-audit`), and read-only local `stdio`/HTTP MCP (`v1.0.7` Official MCP Registry) auditing PDFs offline for fake redactions, DocInfo/XMP metadata & `%%EOF` leaks with SARIF 2.1.0 output. `Local MCP + Skill`
+- 🔵 **[MartLLM](https://martllm.com/docs/mcp)** ([Repo](https://github.com/AL-Global-Org/martllm)) — MIT-licensed remote MCP server and `SKILL.md` for image, video, music and speech models, where `quote` prices a call first and `max_cost` refuses one over budget. Prepaid, no free tier. `Remote MCP + Skill + Paid`
 
 ---
 
