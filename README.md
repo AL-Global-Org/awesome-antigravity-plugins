@@ -214,6 +214,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Antigravity Rail](https://github.com/Lynn-zy/antigravity-rail)** — Zero-dependency agent guardrails pairing dynamic `AGENTS.md` rules, fail-open hooks, and an Aux Pane panel for chunked writes (300/500/700 presets), opening & progress replies with file links, and user-language tool summaries. `Cross-Platform · Aux Pane Sidecar + Hooks + Rules`
 - 🟢 **[outfold](https://github.com/pohorg43/outfold)** — Zero-dependency Node.js ESM tool-output compressor for Antigravity, OpenCode, Pi, and Claude Code: structurally compacts CLI, log, and MCP outputs in reversible `lossless` or `smart` modes with file-I/O immutability and optional RTK cascade. `Cross-Platform · Hooks + CLI`
 - 🟢 **[TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/antigravity)** ([Repo](https://github.com/theagentplane/tokenops)) — Local doctor that reads agy, App and IDE transcripts to name the prompts that cost the most, why, and what to change, with no model call; opt-in saver hooks add a resume guard after cache-expiring breaks and a spend cap. `Cross-Platform · Hooks + Skills`
+- 🟢 **[memhole](https://github.com/nanafy/memhole)** — Local SQLite memory plugin (`Apache-2.0`) sharing raw dated chats across Antigravity (`agy`), Claude Code, Codex, Hermes, pi, and opencode via local EmbeddingGemma + FTS5 search (97.4% LongMemEval-S), zero API keys. `Cross-Platform · MCP + Hooks + Skills + Statusline`
 
 ### Spec-Driven Workflows, Swarm & Deep Research
 
