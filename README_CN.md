@@ -341,6 +341,7 @@
 - 🔵 **[USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp)** — 免 API Key 的 MIT 插件与远程/本地 MCP（`https://mcpmails.com/mcp/physical`，17 工具），发 USPS 平信($2.49)、手写信($5.99)、挂号回执($12.99)、明信片($1.99)与 EDDM，走 Stripe/x402 结算。`Remote MCP + Skill + x402`
 - 🔵 **[PackOpt Remote MCP](https://github.com/bittee/packopt-mcp)** — 免鉴权 Streamable HTTP 远程 MCP（`https://packopt.xyz/mcp`，8 工具，官方注册 `xyz.packopt/packopt`），支持 3D 装箱、2027 UPS/FedEx 材积费率、托盘 Ti-Hi、Zebra ZPL 面单及欧盟 PPWR 第 24 条空隙率审计。`Remote MCP`
 - 🔵 **[GiftAnalyzer](https://github.com/theguysaccount/giftanalyzer-mcp)** — MIT 插件、`SKILL.md` 与远程 MCP（`https://giftanalyzer.com/mcp`，8 工具）：分析社交主页，从 eBay/Etsy/Amazon/Open Library 精选礼物（5 免费 + 3 付费 AI，Stripe $9+ 或 USDC）。`Remote MCP + Skill + x402`
+- 🔵 **[QUARE](https://github.com/miguelangelxramirez/quare-mcp/tree/main/antigravity)**（[源码仓库](https://github.com/miguelangelxramirez/quare-mcp)） — MIT 插件（位于 `antigravity/`）：在真机或模拟器中圈选 iOS 应用界面问题，经本地 `stdio` MCP 与 `/quare` 技能交由 `agy` 修复并对比前后效果；需配合付费闭源 QUARE Mac 应用（14 天试用，匿名统计可关闭）。`macOS · MCP + Skill`
 
 ---
 
