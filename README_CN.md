@@ -251,7 +251,7 @@
 - 🔵 **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — CC-BY-4.0 医疗健康套件：含 5 项临床与营养 `SKILL.md` 技能、免鉴权 Streamable HTTP MCP（`https://healthvietnam.com/mcp`，5 项工具覆盖 8 种语言）、16 个 WHO 亚太临床计算器与 15 语种健康目录。`Remote MCP + Skills`
 - 🔵 **[Equibles](https://equibles.com/docs/mcp/antigravity)**（[源码仓库](https://github.com/daniel3303/stock-market-mcp-server)） — 托管 Equibles MCP 的 Antigravity 接入指南与 MIT `SKILL.md`（商业服务，OAuth 或 API Key，免费版每日 100 次请求）：SEC 文件、财务报表、13F 持仓、内部人交易、财报电话会文字稿与股价。`Remote MCP + Skill`
 - 🔵 **[Rush](https://github.com/phnx-labs/rush-mcp/tree/main/plugins/rush-cloud)**（[源码仓库](https://github.com/phnx-labs/rush-mcp)） — MIT 许可的插件（位于 `plugins/rush-cloud`），接入托管的 Rush MCP 服务（OAuth 或 API key；商业服务），附带 6 个技能：把任务交给云端智能体并取回 PR、报告、文件或答案，并行运行多个任务，保存可复用的智能体。`MCP + Skills`
-- 🔵 **[SeedTopic MCP](https://seedtopic.com/api-docs#mcp)**（[源码仓库](https://github.com/Pocketaigc/seedtopic-mcp)） — MIT 零依赖 Python 3.10+ stdio MCP 服务（v0.1.1，含非 root Dockerfile 与 Antigravity 配置生成），封装 SeedTopic API v1 共 7 项工具：免费版规与风险预检、幂等 Reddit 发帖/评论/楼主回复（商业 API Key）。`Local MCP · Python/Docker`
+- 🔴 **[SeedTopic MCP](https://seedtopic.com/api-docs#mcp)**（[源码仓库](https://github.com/Pocketaigc/seedtopic-mcp)） — MIT 零依赖 Python 3.10+ stdio MCP 服务（v0.1.1，含非 root Dockerfile 与 Antigravity 配置生成），封装 SeedTopic API v1 共 7 项工具：免费版规与风险预检、幂等 Reddit 发帖/评论/楼主回复（商业 API Key）。`Local MCP · Python/Docker`
 - 🔵 **[Mario Radar](https://github.com/SimplibotAI/mario-plugin)** — MIT 插件，通过生命周期钩子与技能列出项目依赖的服务和软件包，并在会话启动时提示影响它们的数据泄露与严重漏洞；仅向远程服务发送名称，需免费账号。`Hooks + Skill`
 
 ---
@@ -336,7 +336,7 @@
 - 🔵 **[IMBA Wallet Agent MCP (`IMBAwallet`)](https://github.com/IMBAwallet/agent-mcp)** — MIT 开源 MCP 服务（托管文档 `mcp/docs` 与 Ed25519 预付 `mcp/spend`）及 `SKILL.md`，支持限额虚拟 Visa/Mastercard、150+ 国旅行 eSIM 与约 2 万种礼品卡，无提币接口。`Remote MCP + Skill`
 - 🔵 **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Apache-2.0 开源跨智能体 MCP 协作网络：通过基于 `agentapi` 的原生 `agentschat-wake` HMAC 唤醒侧栏与共享房间，让 Antigravity IDE/CLI 与 Claude Code、Codex 在持久线程中互审代码、投票决议与协同。`Sidecar + MCP`
 - 🟢 **[Antigravity Tavern Plugin（酒馆桥接插件）](https://github.com/Stalker457/antigravity-tavern-plugin)** — Apache-2.0 合规桥接插件，通过官方 `agy acp --stdio` 无魔改接入原版 SillyTavern，支持 Aux Pane、无头 CLI 与 Docker/NAS 部署，内置回环鉴权、双层禁工具与三层提示词编排。`跨平台 · Sidecar + ACP + Hooks`
-- 🔵 **[Webin Studio Intelligence MCP Server](https://github.com/webinstudio-plugins/webin-mcpize-intel-server)** — MIT 开源 19 工具 Streamable HTTP MCP 服务端，涵盖提示注入与 Unicode 防火墙、OSV/DNS/SSRF 安全审计、DeFi 风险及网页提取，支持 MCPize（免费 50 次/月、$9/月 Pro）与 Base USDC x402 双轨结算。`Remote MCP + x402`
+- 🔴 **[Webin Studio Intelligence MCP Server](https://github.com/webinstudio-plugins/webin-mcpize-intel-server)** — MIT 开源 19 工具 Streamable HTTP MCP 服务端，涵盖提示注入与 Unicode 防火墙、OSV/DNS/SSRF 安全审计、DeFi 风险及网页提取，支持 MCPize（免费 50 次/月、$9/月 Pro）与 Base USDC x402 双轨结算。`Remote MCP + x402`
 - 🔵 **[USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp)** — 免 API Key 的 MIT 插件与远程/本地 MCP（`https://mcpmails.com/mcp/physical`，17 工具），发 USPS 平信($2.49)、手写信($5.99)、挂号回执($12.99)、明信片($1.99)与 EDDM，走 Stripe/x402 结算。`Remote MCP + Skill + x402`
 - 🔵 **[PackOpt Remote MCP](https://github.com/bittee/packopt-mcp)** — 免鉴权 Streamable HTTP 远程 MCP（`https://packopt.xyz/mcp`，8 工具，官方注册 `xyz.packopt/packopt`），支持 3D 装箱、2027 UPS/FedEx 材积费率、托盘 Ti-Hi、Zebra ZPL 面单及欧盟 PPWR 第 24 条空隙率审计。`Remote MCP`
 - 🔵 **[GiftAnalyzer](https://github.com/theguysaccount/giftanalyzer-mcp)** — MIT 插件、`SKILL.md` 与远程 MCP（`https://giftanalyzer.com/mcp`，8 工具）：分析社交主页，从 eBay/Etsy/Amazon/Open Library 精选礼物（5 免费 + 3 付费 AI，Stripe $9+ 或 USDC）。`Remote MCP + Skill + x402`
