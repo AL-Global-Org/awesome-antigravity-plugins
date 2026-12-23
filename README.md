@@ -285,6 +285,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Clyde Ad Toolkit](https://github.com/sands321/clyde-ad-toolkit)** — MIT Antigravity plugin and 3 skills connecting hosted Apify MCP servers to turn public video ads into storyboard contact sheets and audit landing pages for CTA visibility, tracking pixels, and runtime errors (pay-per-event on Apify). `MCP + Skills`
 - 🔵 **[Gainflow](https://github.com/gainflow-ai/gainflow-plugin)** — MIT plugin connecting the hosted Gainflow OAuth MCP server (commercial, free monthly credits) with 8 skills to read public pages and PDFs as Markdown or JSON, look up logos, colors and fonts, export a DESIGN.md, and watch pages for changes. `MCP + Skills`
 - 🟢 **[stick-it](https://github.com/byvasu/stick-it)** — MIT dual 2D + Three.js/Rapier3D stick-figure animation engine turning prompts into MP4s, GIFs, posters, and SRT dialogue with multi-POV cameras, contact sync, Verlet cloth, and auto-ducked user audio. `Cross-Platform · Skill + CLI`
+- 🔵 **[ImagineArt](https://github.com/imagine-art/skills)** — MIT Antigravity plugin with 7 skills connecting the hosted ImagineArt MCP over OAuth to make app icons, hero images, game sprites, store screenshots, video loops, voiceovers and sound effects; each skill quotes credits and waits for approval before generating. `MCP + Skills`
 
 ---
 

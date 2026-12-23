@@ -285,6 +285,7 @@
 - 🔵 **[Clyde Ad Toolkit](https://github.com/sands321/clyde-ad-toolkit)** — MIT 开源 Antigravity 插件与 3 项技能，对接托管 Apify MCP 服务，实现公开视频广告分镜拼图拆解与落地页 CTA 可见性、像素埋点及运行时报错巡检（Apify 按事件计费）。`MCP + Skills`
 - 🔵 **[Gainflow](https://github.com/gainflow-ai/gainflow-plugin)** — MIT 插件，连接托管 Gainflow OAuth MCP 服务器（商业服务，每月赠送免费额度），含 8 个技能：将公开网页和 PDF 读取为 Markdown 或 JSON，查询品牌标志、配色与字体，导出 DESIGN.md，并监控网页变化。`MCP + Skills`
 - 🟢 **[stick-it](https://github.com/byvasu/stick-it)** — MIT 双 2D + Three.js/Rapier3D 火柴人动画引擎，将提示词渲染为 MP4、GIF、海报与 SRT 字幕，支持多机位、碰撞同步、布料解算及自动避让音频。`跨平台 · Skill + CLI`
+- 🔵 **[ImagineArt](https://github.com/imagine-art/skills)** — MIT 开源 Antigravity 插件，含 7 项技能，通过 OAuth 连接 ImagineArt 托管 MCP，生成应用图标、主视觉图、游戏精灵、商店截图、视频循环、配音与音效；每项技能先报价并等待确认后才生成。`MCP + Skills`
 
 ---
 
