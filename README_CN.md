@@ -487,7 +487,7 @@
 - 🔵 **[Antigravity Isdou Theme (`isdou`)](https://theme.isdou.dev/?ref=awesome)** ([Repo](https://github.com/isdou/antigravity-isdou-theme)) — 零改包运行时 CDP 注入的 Antigravity 桌面端主题与工作台套件（支持 `macOS` / `Windows` / `Linux`）：含昼夜极简主题、简体中文汉化、5h/周双配额 HUD、UI 资产库与 Skill Token 审计，支持一键无损还原。`Theme + zh-CN + HUD`
 - 🟢 **[Antigravity Spacetime](https://github.com/dellanio/antigravity-spacetime)** — 深色动态宇宙主题：弯曲的青蓝至紫罗兰色时空漏斗、漩涡、发光粒子与漂移小行星，以动态 SVG 壁纸形式用于 Home 与 Chat，支持减少动态效果。 `Theme Plugin · MIT`
 - 🟢 **[Clyde Antigravity Themes](https://clydetools.com/antigravity-themes/?ref=awesome-agy)**（[源码仓库](https://github.com/sands321/clyde-antigravity-themes)） — 4 套 MIT 开源原生 WCAG AA 主题（暖纸昼夜、京都雨夜、深海荧光），含纯 CSS 动态 SVG 主页、对话与栏宽壁纸，适配 Antigravity v2.42+ 与 CLI v1.6.1+，另提供可选付费 Pro 扩展包。`Theme Plugin · MIT`
-- 🟢 **[AGY Shachi Noir Themes](https://github.com/Blacstar7/agy-shachi-noir-themes)** — 6 套暗黑武侠与水墨原生 WCAG AA 主题（杀气塔、庞镇、血夜残寺、月下墨篁、心湖、丝线巨树），含 1600×900 循环动态 WebP 首页壁纸、暗场对话底图与羽化墨纱 chatColumn SVG。`Theme Plugin · MIT`
+- 🟢 **[AGY Shachi Noir Themes](https://github.com/Blacstar7/agy-shachi-noir-themes)** — 10 套暗黑武侠与水墨原生 WCAG AA 主题（9 套深色 + 1 套寒雪红梅浅色），涵盖杀气塔、戏梦山庄、庞镇、紫藤云廊、万刃古炉、正道大营等，含 1600×900 动态 WebP 首页壁纸与羽化 chatColumn SVG。`Theme Plugin · MIT`
 
 ### 多语言本地化与 RTL 排版
 
