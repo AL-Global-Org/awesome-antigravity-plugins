@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Awesome Antigravity Plugins — Google Antigravity 插件、UI Sidecar、MCP App、HUD 与技能精选目录" />
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/已收录-320%2B%20精选插件-f16b36.svg)](#目录导航)
+[![Plugins Curated](https://img.shields.io/badge/已收录-340%2B%20精选插件-f16b36.svg)](#目录导航)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-f59e0b.svg)](./LICENSE)
 
