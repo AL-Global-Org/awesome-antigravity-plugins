@@ -290,6 +290,7 @@
 - 🔵 **[Gainflow](https://github.com/gainflow-ai/gainflow-plugin)** — MIT 插件，连接托管 Gainflow OAuth MCP 服务器（商业服务，每月赠送免费额度），含 8 个技能：将公开网页和 PDF 读取为 Markdown 或 JSON，查询品牌标志、配色与字体，导出 DESIGN.md，并监控网页变化。`MCP + Skills`
 - 🟢 **[stick-it](https://github.com/byvasu/stick-it)** — MIT 双 2D + Three.js/Rapier3D 火柴人动画引擎，将提示词渲染为 MP4、GIF、海报与 SRT 字幕，支持多机位、碰撞同步、布料解算及自动避让音频。`跨平台 · Skill + CLI`
 - 🔵 **[StarVeil AI Comic Studio](https://github.com/gdfsdjj145/starveil-comic-skill)** — MIT 开源的 6 项漫画与条漫 `SKILL.md` 技能、零依赖 `starveil` CLI 及托管 Streamable HTTP MCP（`https://starveilai.com/api/mcp`），支持角色锁脸多页连载、局部框选改字、6 语嵌字翻译与 5 秒有声动画分镜（首漫免费）。`MCP + 6 Skills + CLI`
+- 🔵 **[ImagineArt](https://github.com/imagine-art/skills)** — MIT 开源 Antigravity 插件，含 7 项技能，通过 OAuth 连接 ImagineArt 托管 MCP，生成应用图标、主视觉图、游戏精灵、商店截图、视频循环、配音与音效；每项技能先报价并等待确认后才生成。`MCP + Skills`
 
 ---
 
