@@ -458,6 +458,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — MIT Obsidian second brain with 49 `SKILL.md` skills and 10 agents in `.agents/skills/` plus `.agents/rules/cog.md`, covering braindumps, meeting notes, a people CRM, and an opt-in closed-loop verification harness, stored as Markdown in Git. `49 Skills + 10 Agents`
 - 🟢 **[unslop](https://github.com/seira-14/unslop)** — One anti-slop `SKILL.md` suite for human prose, UI craft, code discipline and honest reasoning, with a dependency-free audit CLI, English and Indonesian prose profiles, and an Antigravity install script. `SKILL.md + Audit CLI`
 - 🟢 **[UI Audit Board (`ui-audit-board`)](https://audit.isdou.dev/)** ([Repo](https://github.com/isdou/ui-audit-board)) — Zero-dependency Python 3 offline HTML canvas & Agent Skill for screenshot-based AI UI audits, 4-column design diffs, pin annotations, JSON feedback export, and post-fix screenshot verification gates. `Cross-Platform · SKILL.md + Offline HTML`
+- 🟢 **[Haqi](https://github.com/Aono255/agy-haqi)** — Zero-dependency Python 3 anti-sycophancy plugin with persistent Spinosaurus mode, one-shot `hiss`/`spino`/`老吴`/`内个` triggers, and a zero-history blind-critic subagent for architecture and design reviews. `Cross-Platform · Hook + Rule + Skill`
 
 ---
 
