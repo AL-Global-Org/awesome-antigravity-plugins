@@ -105,6 +105,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[EazyReader for Antigravity](https://github.com/Chiadok/eazyreader-antigravity-plugin)** — Connects Antigravity to the hosted EazyReader MCP server (Streamable HTTP, no sign-in) with three read-only tools and a `/read-in-eazyreader` skill, so the agent can show Markdown it wrote in a clean reading view or make an Open in EazyReader link. `MCP + Skill`
 - 🔵 **[Antigravity SSH Ops (`ssh-ops`)](https://github.com/uigo624/antigravity-ssh-ops)** — SSH & SFTP sidebar workbench MCP App with multi-server sessions, multi-tab xterm.js PTY terminals, SFTP file browser & inline editor, drag-and-drop folder transfers, `~/.ssh/config` discovery, ProxyJump bastions, and RemoteForward tunnels. `Cross-Platform · MCP App + MCP + Skill`
 - 🟢 **[Workspace Hub (`workspace-hub`)](https://github.com/ruting2819/workspace-hub)** — Local-first MCP App dashboard for multi-project focus flow trees, timeline swimlanes, 3-track catch-up subway maps, token treemaps, and cross-project file box, with an auto-title `SessionStart` hook (file reveal & break popup are Windows-only). `Cross-Platform · MCP App + MCP + Hooks`
+- 🟢 **[Chat to Image (`chat-share-image`)](https://github.com/anbs01/antigravity-chat-share-image)** — Exports local Antigravity conversations into 750px Retina dark/light image cards with syntax highlighting, 4,000px multi-card slicing, clipboard copy, and offline zero-token rendering. `Cross-Platform · Aux Pane Sidecar`
 
 ### Interface Suites & Step Experience
 
