@@ -233,6 +233,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[Code Atlas](https://github.com/gurodino/code-atlas)** — Zero-dependency `Apache-2.0` codebase intelligence plugin generating interactive `<agent-embed>` HTML5 dependency graphs, PageRank hubs, Tarjan cycle checks, reverse-BFS PR blast-radius radars, slide code tours, and `A+`–`F` architecture scorecards. `Skills + Subagent + CLI`
 - 🟢 **[APT (Antigravity Project Threads)](https://github.com/agy-plugins/APT)** — Zero-dependency MIT parallel workspace for Antigravity 2.0 Desktop: a Coordinator dispatches isolated Git worktree, read-only, and review threads across Antigravity, Codex CLI, and Claude Code with Pending Decisions, inline preview, and layered memory. `Aux Pane Sidecar + MCP + Hooks + Skill`
 - 🟢 **[FoxSwarm](https://github.com/YanisYK/foxswarm)** — MIT adaptive multi-agent swarm plugin for Antigravity: reframes prompts, scales 2 to 50+ parallel specialists with a 0-token preflight and 3-judge Jury, and adds a live 4-tab Aux Pane Sidecar and MCP App monitor. `Cross-Platform · Aux Pane Sidecar + MCP App + Skill`
+- 🟢 **[CrewBee](https://github.com/CrewBeeLab/CrewBee/tree/main/integrations/antigravity)** — MIT Agent Team definition and task execution toolkit compiling reusable 4-file Team assets into native Antigravity plugin bundles (Leader, read-only investigators, and independent reviewer). `Subagents + Skills + Rules`
 
 ### Cloud, SRE & Personal Agent Assistants
 
