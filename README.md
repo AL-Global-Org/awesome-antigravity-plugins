@@ -463,6 +463,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🟢 **[unslop](https://github.com/seira-14/unslop)** — One anti-slop `SKILL.md` suite for human prose, UI craft, code discipline and honest reasoning, with a dependency-free audit CLI, English and Indonesian prose profiles, and an Antigravity install script. `SKILL.md + Audit CLI`
 - 🟢 **[UI Audit Board (`ui-audit-board`)](https://audit.isdou.dev/)** ([Repo](https://github.com/isdou/ui-audit-board)) — Zero-dependency Python 3 offline HTML canvas & Agent Skill for screenshot-based AI UI audits, 4-column design diffs, pin annotations, JSON feedback export, and post-fix screenshot verification gates. `Cross-Platform · SKILL.md + Offline HTML`
 - 🟢 **[Haqi](https://github.com/Aono255/agy-haqi)** — Zero-dependency Python 3 anti-sycophancy plugin with persistent Spinosaurus mode, one-shot `hiss`/`spino`/`老吴`/`内个` triggers, and a zero-history blind-critic subagent for architecture and design reviews. `Cross-Platform · Hook + Rule + Skill`
+- 🟢 **[Wondel.ai Skills](https://github.com/wondelai/skills)** — Ten MIT-licensed plugins with 67 skills that apply methods from well-known business, design and engineering books to your own product. No scripts, hooks or MCP servers. `Cross-Platform · 10 Plugins + 67 Skills`
 
 ---
 
