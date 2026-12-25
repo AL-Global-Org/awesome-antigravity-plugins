@@ -106,6 +106,7 @@ Check the icon beside each entry before installing. Plugins can run shell comman
 - 🔵 **[Antigravity SSH Ops (`ssh-ops`)](https://github.com/uigo624/antigravity-ssh-ops)** — SSH & SFTP sidebar workbench MCP App with multi-server sessions, multi-tab xterm.js PTY terminals, SFTP file browser & inline editor, drag-and-drop folder transfers, `~/.ssh/config` discovery, ProxyJump bastions, and RemoteForward tunnels. `Cross-Platform · MCP App + MCP + Skill`
 - 🟢 **[Workspace Hub (`workspace-hub`)](https://github.com/ruting2819/workspace-hub)** — Local-first MCP App dashboard for multi-project focus flow trees, timeline swimlanes, 3-track catch-up subway maps, token treemaps, and cross-project file box, with an auto-title `SessionStart` hook (file reveal & break popup are Windows-only). `Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Chat to Image (`chat-share-image`)](https://github.com/anbs01/antigravity-chat-share-image)** — Exports local Antigravity conversations into 750px Retina dark/light image cards with syntax highlighting, 4,000px multi-card slicing, clipboard copy, and offline zero-token rendering. `Cross-Platform · Aux Pane Sidecar`
+- 🟢 **[Daily Work Summary](https://github.com/shaojiuli/antigravity-daily-work-summary)** — Incremental daily, brief, weekly, and monthly work summary sidecar and browser timeline with late-night logical-day splitting, startup missed-run catch-up, inline editing, bilingual UI, and JSON/Markdown export. `Cross-Platform · Aux Pane Sidecar + Skill`
 
 ### Interface Suites & Step Experience
 

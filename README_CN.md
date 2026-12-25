@@ -106,6 +106,7 @@
 - 🔵 **[Antigravity SSH Ops (`ssh-ops`)](https://github.com/uigo624/antigravity-ssh-ops)** — 侧边栏 SSH 与 SFTP 工作台 MCP App，支持多服务器会话、多标签 xterm.js 终端、SFTP 文件浏览与在线编辑、拖拽上传下载，以及 `~/.ssh/config`、ProxyJump 跳板机与 RemoteForward 端口转发。`Cross-Platform · MCP App + MCP + Skill`
 - 🟢 **[Workspace Hub (`workspace-hub`)](https://github.com/ruting2819/workspace-hub)** — 纯本地运行的 MCP App 看板：支持多项目聚焦流图、时间泳道、三轨前情回溯地铁图、Token 体积树图与跨项目文件盒，含默认 `SessionStart` 自动命名钩子（文件定位与休息弹窗仅限 Windows）。`Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Chat to Image (`chat-share-image`)](https://github.com/anbs01/antigravity-chat-share-image)** — 将本地 Antigravity 会话导出为 750px 暗黑/明亮双模高清长图卡片，支持代码语法高亮、4000px 自动分页切片、剪贴板直写与纯本地零 Token 渲染。`Cross-Platform · Aux Pane Sidecar`
+- 🟢 **[Daily Work Summary（每日工作总结）](https://github.com/shaojiuli/antigravity-daily-work-summary)** — 毫秒秒开的工作总结辅助栏与网页版时间轴：支持跨凌晨作息分天、启动自动补漏、精简/详细日报与周报月报、双语切换、内联编辑及 JSON/Markdown 导出。`Cross-Platform · Aux Pane Sidecar + Skill`
 
 ### 桌面界面套件与步骤交互增强
 
